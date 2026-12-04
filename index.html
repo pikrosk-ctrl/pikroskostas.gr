@@ -237,7 +237,7 @@
     .hero h1 {
       font-size: clamp(2rem, 4.2vw, 2.95rem);
       line-height: 1.16;
-      max-width: 24ch;
+      max-width: 26ch;
       margin: 0 auto 14px;
       font-weight: 800;
     }
@@ -245,7 +245,7 @@
     .hero .subtitle {
       font-size: 1.04rem;
       color: #cbd5e1;
-      max-width: 60ch;
+      max-width: 66ch;
       margin: 0 auto 26px;
     }
 
@@ -314,6 +314,10 @@
       scroll-margin-top: 76px;
     }
 
+    [id] {
+      scroll-margin-top: 84px;
+    }
+
     .sec-head {
       margin-bottom: 22px;
     }
@@ -380,6 +384,15 @@
       text-decoration: underline;
     }
 
+    .media-placeholder {
+      background: var(--surface-alt);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
     .band-alt {
       background: var(--surface-alt);
       border-top: 1px solid var(--border);
@@ -421,6 +434,7 @@
           </button>
           <div class="drop-menu" role="menu">
             <a href="#clinic" role="menuitem">Βιογραφικό σημείωμα</a>
+            <a href="#clinic-space" role="menuitem">Ο χώρος του ιατρείου</a>
             <a href="#services" role="menuitem">Διαγνωστικός Έλεγχος</a>
             <a href="#patient-info" role="menuitem">Οδηγίες Ασθενών</a>
             <a href="#patient-info" role="menuitem">Ιατρικά άρθρα</a>
@@ -534,28 +548,29 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>Ιατρική ενημέρωση &amp; μετεωρολογία στη Σαμαρίνα</h1>
+        <h1>Καρδιολογική φροντίδα στη Λάρισα, Σαμαρίνα &amp; ΑΕΛ</h1>
         <p class="subtitle">
-          Προσωπικός &amp; επαγγελματικός χώρος στο pikroskostas.gr με σαφή διαχωρισμό της ενημέρωσης
-          του ιατρείου και του μετεωρολογικού σταθμού ISAMAR38 (1.450 μ.).
+          Ο προσωπικός και επαγγελματικός χώρος του Κωνσταντίνου Ν. Πικρού στο pikroskostas.gr: υπεύθυνη
+          ενημέρωση για το καρδιολογικό ιατρείο, ξεχωριστή γωνιά αγάπης για τη Σαμαρίνα και τον σταθμό
+          ISAMAR38 στα 1.450 μ., δεσμός με την ΑΕΛ και αναφορές σε τεχνολογία, δίκτυα και όσα με εμπνέουν.
         </p>
         <div class="hero-cta">
-          <a class="btn-hero-main" href="#clinic">Ενότητα Ιατρείου</a>
+          <a class="btn-hero-main" href="#clinic">Το Ιατρείο</a>
           <a class="btn-hero-alt" href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">Σταθμός ISAMAR38</a>
         </div>
 
         <div class="preview-strip">
           <div class="preview-box">
-            <strong>01 • Ιατρείο</strong>
-            <span>Κλινική ενημέρωση, διαγνωστικός έλεγχος και οδηγίες επισκεπτών.</span>
+            <strong>01 • Καρδιολογικό Ιατρείο</strong>
+            <span>Επαγγελματική ενημέρωση, διαγνωστικός έλεγχος και οδηγίες ασθενών στη Λάρισα.</span>
           </div>
           <div class="preview-box">
-            <strong>02 • Σαμαρίνα ISAMAR38</strong>
-            <span>Καταγραφές καιρού στα 1.450 μ., τοπικές ειδήσεις και σύνδεσμοι.</span>
+            <strong>02 • Σαμαρίνα &amp; ISAMAR38</strong>
+            <span>Η αγάπη για τον τόπο στα 1.450 μ., καταγραφές καιρού, κάμερες και τοπικά νέα.</span>
           </div>
           <div class="preview-box">
-            <strong>03 • Επικοινωνία &amp; Σύνδεσμοι</strong>
-            <span>Σταθερό, κινητό, email, χάρτης στη Λάρισα και εξωτερικές πηγές.</span>
+            <strong>03 • ΑΕΛ &amp; Ενδιαφέροντα</strong>
+            <span>Παρουσία της ΑΕΛ, τεχνικές σημειώσεις, δίκτυα, αυτοματισμοί και καθημερινή επικοινωνία.</span>
           </div>
         </div>
       </div>
@@ -589,6 +604,27 @@
               <li>Οδηγίες προετοιμασίας και προσέλευσης κατόπιν ραντεβού</li>
             </ul>
           </article>
+        </div>
+
+        <div id="clinic-space" class="card" style="margin-top: 20px;">
+          <h3>Ο χώρος του ιατρείου — Φωτογραφίες &amp; Βίντεο</h3>
+          <p>
+            Παρουσίαση των χώρων υποδοχής, εξέτασης και διαγνωστικού εξοπλισμού στην Πατρόκλου 17 στη Λάρισα.
+          </p>
+          <div class="grid-2">
+            <div class="media-placeholder">
+              <strong>Φωτογραφίες χώρου</strong>
+              <p style="margin-top: 6px; margin-bottom: 0;">
+                [Εδώ μπορείτε να προσθέσετε εικόνες <code>&lt;img src="..."&gt;</code> από τους χώρους του ιατρείου]
+              </p>
+            </div>
+            <div class="media-placeholder">
+              <strong>Βίντεο παρουσίασης</strong>
+              <p style="margin-top: 6px; margin-bottom: 0;">
+                [Εδώ μπορείτε να ενσωματώσετε βίντεο <code>&lt;video&gt;</code> ή σύνδεσμο βίντεο του ιατρείου]
+              </p>
+            </div>
+          </div>
         </div>
 
         <div id="patient-info" class="card" style="margin-top: 20px;">
