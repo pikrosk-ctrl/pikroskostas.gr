@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Μπάρα Πλοήγησης — pikroskostas.gr</title>
+  <style>
+    :root {
+      --bg: #f6f8f9;
+      --surface: #ffffff;
+      --teal-dark: #072227;
+      --teal-menu: #0c333b;
+      --accent: #5eead4;
+      --text: #0f172a;
+      --border: rgba(255, 255, 255, 0.14);
+    }
+
+    body.dark {
+      --bg: #050d10;
+      --surface: #0b181d;
+      --teal-dark: #041317;
+      --teal-menu: #092229;
+      --text: #f1f5f9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+    }
+
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--teal-dark);
+      color: #f8fafc;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 18px;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.08rem;
+      white-space: nowrap;
+    }
+
+    .brand span {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-left: 6px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link,
+    .drop-btn {
+      background: transparent;
+      border: 0;
+      color: #e2e8f0;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      padding: 7px 9px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .drop-btn:hover,
+    .dropdown.open > .drop-btn {
+      color: var(--accent);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .drop-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 230px;
+      background: var(--teal-menu);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+      z-index: 60;
+    }
+
+    .drop-menu-right {
+      left: auto;
+      right: 0;
+      min-width: 270px;
+    }
+
+    .dropdown.open .drop-menu {
+      display: grid;
+      gap: 3px;
+    }
+
+    .drop-menu a,
+    .copy-item-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      text-decoration: none;
+      color: #f1f5f9;
+      background: transparent;
+      border: 0;
+      font-family: inherit;
+      font-size: 0.85rem;
+      padding: 8px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .drop-menu a:hover,
+    .copy-item-btn:hover {
+      background: rgba(94, 234, 212, 0.14);
+      color: var(--accent);
+    }
+
+    .contact-meta {
+      font-size: 0.78rem;
+      color: #cbd5e1;
+    }
+
+    .copy-status {
+      font-size: 0.76rem;
+      color: var(--accent);
+      padding: 4px 10px 2px;
+      min-height: 20px;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-light {
+      background: #ffffff;
+      color: var(--teal-dark);
+      border: 0;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <header class="nav-bar">
+    <div class="nav-inner">
+      <a class="brand" href="#top">pikroskostas.gr <span>Κωνσταντίνος Ν. Πικρός </span></a>
+
+      <nav class="nav-menu" aria-label="Κύρια πλοήγηση">
+        <!-- ΙΑΤΡΕΙΟ ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            Ιατρείο ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="#clinic" role="menuitem">Βιογραφικό σημείωμα</a>
+            <a href="#services" role="menuitem">Διαγνωστικός Έλεγχος</a>
+            <a href="#patient-info" role="menuitem">Οδηγίες Ασθενών</a>
+            <a href="#patient-info" role="menuitem">Ιατρικά άρθρα</a>
+          </div>
+        </div>
+
+        <!-- ΣΑΜΑΡΙΝΑ ΣΕ ΞΕΧΩΡΙΣΤΗ ΚΑΡΤΕΛΑ -->
+        <a class="nav-link" href="#samarina-isamar38" target="_blank" rel="noopener noreferrer">
+          Σαμαρίνα ↗
+        </a>
+
+        <!-- ΚΟΥΜΠΙ ΑΕΛ -->
+        <a class="nav-link" href="#ael" target="_blank" rel="noopener noreferrer">
+          ΑΕΛ
+        </a>
+
+        <!-- ΕΞΩΤΕΡΙΚΟΙ ΣΥΝΔΕΣΜΟΙ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            Εξωτερικοί Σύνδεσμοι ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" role="menuitem">GitHub ↗</a>
+            <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Google Apps Script ↗</a>
+            <a href="https://www.wunderground.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Weather Underground ↗</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ΕΠΙΚΟΙΝΩΝΙΑ, ΧΑΡΤΗΣ & ΕΛΕΓΧΟΙ -->
+      <div class="nav-controls">
+        <div class="dropdown" data-dropdown>
+          <button class="btn-light drop-btn" type="button" aria-expanded="false" style="color: #072227;">
+            Επικοινωνία ▾
+          </button>
+          <div class="drop-menu drop-menu-right" role="menu">
+            <a href="tel:0000000000">
+              <span>📞 Σταθερό</span>
+              <span class="contact-meta">[Σταθερό]</span>
+            </a>
+            <button class="copy-item-btn" type="button" data-copy="[Σταθερό]" data-label="σταθερό">
+              <span>Αντιγραφή σταθερού</span>
+              <span class="contact-meta">Copy</span>
+            </button>
+
+            <a href="tel:0000000000">
+              <span>📱 Κινητό</span>
+              <span class="contact-meta">[Κινητό]</span>
+            </a>
+            <button class="copy-item-btn" type="button" data-copy="[Κινητό]" data-label="κινητό">
+              <span>Αντιγραφή κινητού</span>
+              <span class="contact-meta">Copy</span>
+            </button>
+
+            <a href="mailto:info@pikroskostas.gr">
+              <span>✉️ Email</span>
+              <span class="contact-meta">info@pikroskostas.gr</span>
+            </a>
+            <button class="copy-item-btn" type="button" data-copy="info@pikroskostas.gr" data-label="email">
+              <span>Αντιγραφή email</span>
+              <span class="contact-meta">Copy</span>
+            </button>
+
+            <div id="navCopyStatus" class="copy-status" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <a
+          class="btn-ghost"
+          href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Χάρτης ↗
+        </a>
+
+        <button id="themeToggle" class="btn-ghost" type="button">Σκούρο θέμα</button>
+      </div>
+    </div>
+  </header>
+
+  <script>
+    // Εναλλαγή θέματος
+    const themeBtn = document.getElementById("themeToggle");
+    const STORAGE_KEY = "pikroskostas_theme";
+
+    function setTheme(isDark, save = true) {
+      document.body.classList.toggle("dark", isDark);
+      if (themeBtn) {
+        themeBtn.textContent = isDark ? "Φωτεινό θέμα" : "Σκούρο θέμα";
+      }
+      if (save) {
+        try { localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light"); } catch (e) {}
+      }
+    }
+
+    let startDark = false;
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved === "dark") startDark = true;
+      else if (saved === "light") startDark = false;
+      else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) startDark = true;
+    } catch (e) {}
+    setTheme(startDark, false);
+
+    themeBtn?.addEventListener("click", () => {
+      setTheme(!document.body.classList.contains("dark"), true);
+    });
+
+    // Αναπτυσσόμενα μενού
+    const dropdowns = Array.from(document.querySelectorAll("[data-dropdown]"));
+
+    function closeAllDropdowns(except = null) {
+      dropdowns.forEach((dd) => {
+        if (dd !== except) {
+          dd.classList.remove("open");
+          dd.querySelector(".drop-btn")?.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+
+    dropdowns.forEach((dd) => {
+      const btn = dd.querySelector(".drop-btn");
+      btn?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const willOpen = !dd.classList.contains("open");
+        closeAllDropdowns(dd);
+        dd.classList.toggle("open", willOpen);
+        btn.setAttribute("aria-expanded", String(willOpen));
+      });
+    });
+
+    document.addEventListener("click", () => closeAllDropdowns());
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllDropdowns();
+    });
+
+    // Αντιγραφή σταθερού / κινητού / email
+    const statusEl = document.getElementById("navCopyStatus");
+    document.querySelectorAll(".copy-item-btn").forEach((btn) => {
+      btn.addEventListener("click", async (e) => {
+        e.stopPropagation();
+        const val = btn.getAttribute("data-copy") || "";
+        const label = btn.getAttribute("data-label") || "στοιχείο";
+        if (!statusEl) return;
+        try {
+          await navigator.clipboard.writeText(val);
+          statusEl.textContent = `Αντιγράφηκε το ${label}: ${val}`;
+        } catch (err) {
+          statusEl.textContent = `Επιλέξτε/αντιγράψτε: ${val}`;
+        }
+      });
+    });
+  </script>
+</body>
+</html>
