@@ -143,7 +143,7 @@
     .drop-menu-right {
       left: auto;
       right: 0;
-      min-width: 270px;
+      min-width: 280px;
     }
 
     .dropdown.open .drop-menu {
@@ -151,8 +151,13 @@
       gap: 3px;
     }
 
-    .drop-menu a,
-    .copy-item-btn {
+    .drop-divider {
+      height: 1px;
+      background: rgba(255, 255, 255, 0.12);
+      margin: 4px 6px;
+    }
+
+    .drop-menu a {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -170,8 +175,7 @@
       cursor: pointer;
     }
 
-    .drop-menu a:hover,
-    .copy-item-btn:hover {
+    .drop-menu a:hover {
       background: rgba(94, 234, 212, 0.14);
       color: var(--accent-bright);
     }
@@ -179,13 +183,6 @@
     .contact-meta {
       font-size: 0.78rem;
       color: #cbd5e1;
-    }
-
-    .copy-status {
-      font-size: 0.76rem;
-      color: var(--accent-bright);
-      padding: 4px 10px 2px;
-      min-height: 20px;
     }
 
     .nav-controls {
@@ -379,37 +376,6 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .copy-actions {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 12px;
-    }
-
-    .copy-btn {
-      background: var(--surface-alt);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 12px;
-      font-size: 0.84rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .copy-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .copy-msg {
-      font-size: 0.84rem;
-      color: var(--accent);
-      font-weight: 600;
-      min-height: 20px;
-      margin-top: 8px;
-    }
-
     .legal-note {
       margin-top: 10px;
       font-size: 0.83rem;
@@ -490,34 +456,31 @@
             Επικοινωνία ▾
           </button>
           <div class="drop-menu drop-menu-right" role="menu">
-            <a href="tel:0000000000">
+            <a href="tel:2410539420" role="menuitem">
               <span>📞 Σταθερό</span>
-              <span class="contact-meta">[Σταθερό]</span>
+              <span class="contact-meta">2410539420</span>
             </a>
-            <button class="copy-item-btn" type="button" data-copy="[Σταθερό]" data-label="σταθερό">
-              <span>Αντιγραφή σταθερού</span>
-              <span class="contact-meta">Copy</span>
-            </button>
 
-            <a href="tel:0000000000">
+            <a href="tel:6974054207" role="menuitem">
               <span>📱 Κινητό</span>
-              <span class="contact-meta">[Κινητό]</span>
+              <span class="contact-meta">6974054207</span>
             </a>
-            <button class="copy-item-btn" type="button" data-copy="[Κινητό]" data-label="κινητό">
-              <span>Αντιγραφή κινητού</span>
-              <span class="contact-meta">Copy</span>
-            </button>
 
-            <a href="mailto:info@pikroskostas.gr">
+            <a href="mailto:pikrosk@gmail.com" role="menuitem">
               <span>✉️ Email</span>
-              <span class="contact-meta">info@pikroskostas.gr</span>
+              <span class="contact-meta">pikrosk@gmail.com</span>
             </a>
-            <button class="copy-item-btn" type="button" data-copy="info@pikroskostas.gr" data-label="email">
-              <span>Αντιγραφή email</span>
-              <span class="contact-meta">Copy</span>
-            </button>
 
-            <div id="navCopyStatus" class="copy-status" role="status" aria-live="polite"></div>
+            <div class="drop-divider" role="separator"></div>
+
+            <a href="https://www.facebook.com/pikroskostas/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              <span>Facebook</span>
+              <span class="contact-meta">/pikroskostas</span>
+            </a>
+            <a href="https://www.facebook.com/pikroskostas1969/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              <span>Facebook</span>
+              <span class="contact-meta">/pikroskostas1969</span>
+            </a>
           </div>
         </div>
 
@@ -649,14 +612,8 @@
         <div class="card">
           <h3>Στοιχεία Επικοινωνίας</h3>
           <p>
-            Διεύθυνση: Πατρόκλου 17, Λάρισα 412 22 • Σταθερό: <span id="contactLandline">[Σταθερό]</span> • Κινητό: <span id="contactMobile">[Κινητό]</span> • Email: <span id="contactEmail">info@pikroskostas.gr</span>
+            Διεύθυνση: Πατρόκλου 17, Λάρισα 412 22 • Σταθερό: 2410539420 • Κινητό: 6974054207 • Email: pikrosk@gmail.com
           </p>
-          <div class="copy-actions">
-            <button id="copyLandlineBtn" class="copy-btn" type="button">Αντιγραφή σταθερού</button>
-            <button id="copyMobileBtn" class="copy-btn" type="button">Αντιγραφή κινητού</button>
-            <button id="copyEmailBtn" class="copy-btn" type="button">Αντιγραφή email</button>
-          </div>
-          <div id="pageCopyMsg" class="copy-msg" role="status" aria-live="polite"></div>
           <p class="legal-note">
             Η σελίδα έχει ενημερωτικό χαρακτήρα· τυχόν cookies/στατιστικά τρίτων πρέπει να συνοδεύονται από κατάλληλη ενημέρωση απορρήτου.
           </p>
@@ -732,40 +689,6 @@
     document.addEventListener("click", () => closeAllDropdowns());
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") closeAllDropdowns();
-    });
-
-    // Αντιγραφή σταθερού / κινητού / email (στο μενού και στην ενότητα επικοινωνίας)
-    const navStatusEl = document.getElementById("navCopyStatus");
-    const pageStatusEl = document.getElementById("pageCopyMsg");
-
-    async function handleCopy(val, label) {
-      const msg = `Αντιγράφηκε το ${label}: ${val}`;
-      const fallback = `Επιλέξτε/αντιγράψτε: ${val}`;
-      try {
-        await navigator.clipboard.writeText(val);
-        if (navStatusEl) navStatusEl.textContent = msg;
-        if (pageStatusEl) pageStatusEl.textContent = msg;
-      } catch (err) {
-        if (navStatusEl) navStatusEl.textContent = fallback;
-        if (pageStatusEl) pageStatusEl.textContent = fallback;
-      }
-    }
-
-    document.querySelectorAll(".copy-item-btn").forEach((btn) => {
-      btn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        handleCopy(btn.getAttribute("data-copy") || "", btn.getAttribute("data-label") || "στοιχείο");
-      });
-    });
-
-    document.getElementById("copyLandlineBtn")?.addEventListener("click", () => {
-      handleCopy(document.getElementById("contactLandline")?.textContent.trim() || "", "σταθερό");
-    });
-    document.getElementById("copyMobileBtn")?.addEventListener("click", () => {
-      handleCopy(document.getElementById("contactMobile")?.textContent.trim() || "", "κινητό");
-    });
-    document.getElementById("copyEmailBtn")?.addEventListener("click", () => {
-      handleCopy(document.getElementById("contactEmail")?.textContent.trim() || "", "email");
     });
   </script>
 </body>
