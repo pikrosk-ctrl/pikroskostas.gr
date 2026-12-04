@@ -131,7 +131,7 @@
       position: absolute;
       top: calc(100% + 6px);
       left: 0;
-      min-width: 245px;
+      min-width: 260px;
       background: var(--teal-menu);
       border: 1px solid var(--menu-border);
       border-radius: 10px;
@@ -370,6 +370,16 @@
       border-radius: 8px;
     }
 
+    .list-clean a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .list-clean a:hover {
+      text-decoration: underline;
+    }
+
     .band-alt {
       background: var(--surface-alt);
       border-top: 1px solid var(--border);
@@ -426,15 +436,38 @@
             <a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer" role="menuitem">
               Σελίδα Σταθμού ISAMAR38
             </a>
-            <a href="#samarina-news" role="menuitem">Νέα &amp; Ειδήσεις Σαμαρίνας</a>
-            <a href="#samarina-links" role="menuitem">Σύνδεσμοι Σαμαρίνας</a>
+            <a href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Νέα &amp; Ειδήσεις (samarina.gr)
+            </a>
+            <a href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Live Κάμερες Σαμαρίνας
+            </a>
+            <a href="https://www.dimosgrevenon.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Δήμος Γρεβενών
+            </a>
+            <a href="https://el.wikipedia.org/wiki/%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Πληροφορίες &amp; Ιστορία (Wikipedia)
+            </a>
           </div>
         </div>
 
-        <!-- ΚΟΥΜΠΙ ΑΕΛ -->
-        <a class="nav-link" href="#ael" target="_blank" rel="noopener noreferrer">
-          ΑΕΛ
-        </a>
+        <!-- ΑΕΛ ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            ΑΕΛ ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              ΠΑΕ ΑΕΛ (Επίσημη Ιστοσελίδα)
+            </a>
+            <a href="https://www.aelole.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              AEL Ole (Νέα &amp; Ιστορία)
+            </a>
+            <a href="https://el.wikipedia.org/wiki/%CE%91.%CE%95.%CE%9B._(%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD)" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Α.Ε.Λ. — Ιστορικό Αρχείο
+            </a>
+          </div>
+        </div>
 
         <!-- ΕΞΩΤΕΡΙΚΟΙ ΣΥΝΔΕΣΜΟΙ -->
         <div class="dropdown" data-dropdown>
@@ -580,23 +613,24 @@
           <article id="samarina-news" class="card">
             <h3>Σταθμός ISAMAR38 &amp; Νέα Σαμαρίνας</h3>
             <p>
-              Ζωντανή/πρόσφατη εικόνα από τη σελίδα του σταθμού στη Σαμαρίνα (1.450 μ.), σημειώσεις καιρού
-              και επιλεγμένα νέα ή ανακοινώσεις για την περιοχή.
+              Ζωντανή εικόνα από τον μετεωρολογικό σταθμό στη Σαμαρίνα (1.450 μ.) και τοπική ειδησεογραφία.
             </p>
             <ul class="list-clean">
-              <li>Σελίδα σταθμού: <a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">samarinaliveweather</a></li>
-              <li>[Προσθέστε εδώ επιλεγμένα νέα / ειδήσεις για τη Σαμαρίνα]</li>
+              <li><a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">Σελίδα Μετεωρολογικού Σταθμού ISAMAR38</a></li>
+              <li><a href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer">Ειδησεογραφία &amp; Ανακοινώσεις — samarina.gr</a></li>
+              <li><a href="https://www.dimosgrevenon.gr/" target="_blank" rel="noopener noreferrer">Δήμος Γρεβενών — Επίσημη Πύλη</a></li>
             </ul>
           </article>
 
           <article id="samarina-links" class="card">
             <h3>Σύνδεσμοι Σαμαρίνας &amp; Ενδιαφέροντα</h3>
             <p>
-              Χρήσιμοι σύνδεσμοι για τη Σαμαρίνα, τα ορεινά φαινόμενα και λοιπά προσωπικά/τεχνικά ενδιαφέροντα.
+              Χρήσιμοι σύνδεσμοι για τον καιρό, την εικόνα του χωριού και τα προσωπικά ενδιαφέροντα.
             </p>
             <ul class="list-clean">
-              <li>[Προσθέστε εδώ χρήσιμους συνδέσμους για τη Σαμαρίνα]</li>
-              <li>Αυτοματισμοί δεδομένων, τεκμηρίωση και σταδιακή εξέλιξη στο GitHub</li>
+              <li><a href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer">Live Κάμερες Σαμαρίνας — ForecastWeather</a></li>
+              <li><a href="https://el.wikipedia.org/wiki/%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1" target="_blank" rel="noopener noreferrer">Σαμαρίνα — Ιστορία &amp; Γεωγραφία (Wikipedia)</a></li>
+              <li><a href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer">ΠΑΕ ΑΕΛ — Επίσημη Ιστοσελίδα</a></li>
             </ul>
           </article>
         </div>
