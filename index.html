@@ -3,35 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Μπάρα Πλοήγησης — pikroskostas.gr</title>
+  <title>pikroskostas.gr — Κωνσταντίνος Ν. Πικρός | Ιατρείο &amp; ISAMAR38</title>
   <style>
     :root {
       --bg: #f6f8f9;
       --surface: #ffffff;
+      --surface-alt: #eef2f5;
       --teal-dark: #072227;
       --teal-menu: #0c333b;
-      --accent: #5eead4;
+      --teal: #0b3942;
+      --accent: #0f766e;
+      --accent-bright: #5eead4;
       --text: #0f172a;
-      --border: rgba(255, 255, 255, 0.14);
+      --muted: #475569;
+      --border: #dce4e8;
+      --menu-border: rgba(255, 255, 255, 0.14);
+      --shadow: 0 12px 30px rgba(7, 34, 39, 0.08);
     }
 
     body.dark {
       --bg: #050d10;
       --surface: #0b181d;
+      --surface-alt: #11232a;
       --teal-dark: #041317;
       --teal-menu: #092229;
+      --teal: #082930;
+      --accent: #2dd4bf;
+      --accent-bright: #5eead4;
       --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.2);
+      --menu-border: rgba(255, 255, 255, 0.14);
+      --shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
       background: var(--bg);
       color: var(--text);
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      min-height: 100vh;
+      line-height: 1.6;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ΜΠΑΡΑ ΠΛΟΗΓΗΣΗΣ */
     .nav-bar {
       position: sticky;
       top: 0;
@@ -42,15 +65,13 @@
     }
 
     .nav-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 18px;
       min-height: 64px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
       flex-wrap: wrap;
+      padding: 8px 0;
     }
 
     .brand {
@@ -62,7 +83,7 @@
     }
 
     .brand span {
-      color: var(--accent);
+      color: var(--accent-bright);
       font-weight: 600;
       font-size: 0.85rem;
       margin-left: 6px;
@@ -94,9 +115,10 @@
     }
 
     .nav-link:hover,
+    .nav-link.active,
     .drop-btn:hover,
     .dropdown.open > .drop-btn {
-      color: var(--accent);
+      color: var(--accent-bright);
       background: rgba(255, 255, 255, 0.06);
     }
 
@@ -109,9 +131,9 @@
       position: absolute;
       top: calc(100% + 6px);
       left: 0;
-      min-width: 230px;
+      min-width: 245px;
       background: var(--teal-menu);
-      border: 1px solid var(--border);
+      border: 1px solid var(--menu-border);
       border-radius: 10px;
       padding: 6px;
       box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
@@ -151,7 +173,7 @@
     .drop-menu a:hover,
     .copy-item-btn:hover {
       background: rgba(94, 234, 212, 0.14);
-      color: var(--accent);
+      color: var(--accent-bright);
     }
 
     .contact-meta {
@@ -161,7 +183,7 @@
 
     .copy-status {
       font-size: 0.76rem;
-      color: var(--accent);
+      color: var(--accent-bright);
       padding: 4px 10px 2px;
       min-height: 20px;
     }
@@ -201,13 +223,219 @@
       border-radius: 7px;
       cursor: pointer;
       white-space: nowrap;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ΚΕΝΤΡΑΡΙΣΜΕΝΟ HERO */
+    .hero {
+      background: radial-gradient(circle at top, #104b56 0%, var(--teal-dark) 72%);
+      color: #ffffff;
+      text-align: center;
+      padding: 64px 0 54px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 2.95rem);
+      line-height: 1.16;
+      max-width: 24ch;
+      margin: 0 auto 14px;
+      font-weight: 800;
+    }
+
+    .hero .subtitle {
+      font-size: 1.04rem;
+      color: #cbd5e1;
+      max-width: 60ch;
+      margin: 0 auto 26px;
+    }
+
+    .hero-cta {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 38px;
+    }
+
+    .btn-hero-main {
+      background: #ffffff;
+      color: var(--teal-dark);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-size: 0.94rem;
+    }
+
+    .btn-hero-alt {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-size: 0.94rem;
+    }
+
+    .preview-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      text-align: left;
+    }
+
+    @media (max-width: 820px) {
+      .preview-strip { grid-template-columns: 1fr; }
+    }
+
+    .preview-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .preview-box strong {
+      display: block;
+      font-size: 0.98rem;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .preview-box span {
+      font-size: 0.86rem;
+      color: #cbd5e1;
+    }
+
+    /* ΕΝΟΤΗΤΕΣ */
+    section.section-block {
+      padding: 48px 0;
+      scroll-margin-top: 76px;
+    }
+
+    .sec-head {
+      margin-bottom: 22px;
+    }
+
+    .sec-head h2 {
+      font-size: 1.5rem;
+      margin-bottom: 4px;
+    }
+
+    .sec-head p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 780px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 12px;
+    }
+
+    .list-clean {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .list-clean li {
+      background: var(--surface-alt);
+      padding: 9px 12px;
+      border-radius: 8px;
+    }
+
+    .band-alt {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .copy-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .copy-btn {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .copy-msg {
+      font-size: 0.84rem;
+      color: var(--accent);
+      font-weight: 600;
+      min-height: 20px;
+      margin-top: 8px;
+    }
+
+    .legal-note {
+      margin-top: 10px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 22px 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
     }
   </style>
 </head>
-<body>
+<body id="top">
   <header class="nav-bar">
-    <div class="nav-inner">
-      <a class="brand" href="#top">pikroskostas.gr <span>Κωνσταντίνος Ν. Πικρός </span></a>
+    <div class="container nav-inner">
+      <a class="brand" href="#top">pikroskostas.gr <span>Κωνσταντίνος Ν. Πικρός</span></a>
 
       <nav class="nav-menu" aria-label="Κύρια πλοήγηση">
         <!-- ΙΑΤΡΕΙΟ ΜΕ ΥΠΟΜΕΝΟΥ -->
@@ -223,10 +451,19 @@
           </div>
         </div>
 
-        <!-- ΣΑΜΑΡΙΝΑ ΣΕ ΞΕΧΩΡΙΣΤΗ ΚΑΡΤΕΛΑ -->
-        <a class="nav-link" href="#samarina-isamar38" target="_blank" rel="noopener noreferrer">
-          Σαμαρίνα ↗
-        </a>
+        <!-- ΣΑΜΑΡΙΝΑ ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            Σαμαρίνα ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Σελίδα Σταθμού ISAMAR38
+            </a>
+            <a href="#samarina-news" role="menuitem">Νέα &amp; Ειδήσεις Σαμαρίνας</a>
+            <a href="#samarina-links" role="menuitem">Σύνδεσμοι Σαμαρίνας</a>
+          </div>
+        </div>
 
         <!-- ΚΟΥΜΠΙ ΑΕΛ -->
         <a class="nav-link" href="#ael" target="_blank" rel="noopener noreferrer">
@@ -239,9 +476,9 @@
             Εξωτερικοί Σύνδεσμοι ▾
           </button>
           <div class="drop-menu" role="menu">
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" role="menuitem">GitHub ↗</a>
-            <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Google Apps Script ↗</a>
-            <a href="https://www.wunderground.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Weather Underground ↗</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" role="menuitem">GitHub</a>
+            <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Google Apps Script</a>
+            <a href="https://www.wunderground.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Weather Underground</a>
           </div>
         </div>
       </nav>
@@ -290,7 +527,7 @@
           target="_blank"
           rel="noopener noreferrer"
         >
-          Χάρτης ↗
+          Χάρτης
         </a>
 
         <button id="themeToggle" class="btn-ghost" type="button">Σκούρο θέμα</button>
@@ -298,7 +535,149 @@
     </div>
   </header>
 
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Ιατρική ενημέρωση &amp; μετεωρολογία στη Σαμαρίνα</h1>
+        <p class="subtitle">
+          Προσωπικός &amp; επαγγελματικός χώρος στο pikroskostas.gr με σαφή διαχωρισμό της ενημέρωσης
+          του ιατρείου και του μετεωρολογικού σταθμού ISAMAR38 (1.450 μ.).
+        </p>
+        <div class="hero-cta">
+          <a class="btn-hero-main" href="#clinic">Ενότητα Ιατρείου</a>
+          <a class="btn-hero-alt" href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">Σταθμός ISAMAR38</a>
+        </div>
+
+        <div class="preview-strip">
+          <div class="preview-box">
+            <strong>01 • Ιατρείο</strong>
+            <span>Κλινική ενημέρωση, διαγνωστικός έλεγχος και οδηγίες επισκεπτών.</span>
+          </div>
+          <div class="preview-box">
+            <strong>02 • Σαμαρίνα ISAMAR38</strong>
+            <span>Καταγραφές καιρού στα 1.450 μ., τοπικές ειδήσεις και σύνδεσμοι.</span>
+          </div>
+          <div class="preview-box">
+            <strong>03 • Επικοινωνία &amp; Σύνδεσμοι</strong>
+            <span>Σταθερό, κινητό, email, χάρτης στη Λάρισα και εξωτερικές πηγές.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="clinic" class="section-block">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Ιατρείο</h2>
+          <p>Σοβαρή και εύληπτη ενημέρωση χωρίς συλλογή ευαίσθητων δεδομένων υγείας μέσω της σελίδας.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Φροντίδα &amp; Βιογραφικό Σημείωμα</h3>
+            <p>
+              Ενημερωτική παρουσίαση της κλινικής φιλοσοφίας, της εμπειρίας και της προσέγγισης προς τον ασθενή.
+            </p>
+            <ul class="list-clean">
+              <li>Ενημερωτικό υλικό — δεν υποκαθιστά προσωπική ιατρική εξέταση</li>
+              <li>[Συμπληρώστε εδώ βιογραφικό σημείωμα / στοιχεία ιατρείου]</li>
+            </ul>
+          </article>
+
+          <article id="services" class="card">
+            <h3>Διαγνωστικός Έλεγχος</h3>
+            <p>
+              Βασικές καρδιολογικές εξετάσεις και διαδικασίες ελέγχου στο ιατρείο.
+            </p>
+            <ul class="list-clean">
+              <li>Ηλεκτροκαρδιογράφημα (ΗΚΓ), δοκιμασία κόπωσης &amp; υπερηχογράφημα</li>
+              <li>Οδηγίες προετοιμασίας και προσέλευσης κατόπιν ραντεβού</li>
+            </ul>
+          </article>
+        </div>
+
+        <div id="patient-info" class="card" style="margin-top: 20px;">
+          <h3>Οδηγίες Ασθενών &amp; Ιατρικά Άρθρα</h3>
+          <p>
+            Χώρος για γενικές οδηγίες ενημέρωσης και σύντομα ενημερωτικά κείμενα, με σαφή όρια ασφάλειας δεδομένων.
+          </p>
+          <p class="legal-note">
+            Παρακαλούμε μην αποστέλλετε ιατρικά ιστορικά, εξετάσεις ή προσωπικά δεδομένα υγείας σε απλά μηνύματα.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="samarina-isamar38" class="section-block band-alt">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Σαμαρίνα — Μετεωρολογικός Σταθμός ISAMAR38</h2>
+          <p>Διακριτή ενότητα για τις μετεωρολογικές καταγραφές στα 1.450 μ. στην Πίνδο, τοπικά νέα και συνδέσμους.</p>
+        </div>
+        <div class="grid-2">
+          <article id="samarina-news" class="card">
+            <h3>Σταθμός ISAMAR38 &amp; Νέα Σαμαρίνας</h3>
+            <p>
+              Ζωντανή/πρόσφατη εικόνα από τη σελίδα του σταθμού στη Σαμαρίνα (1.450 μ.), σημειώσεις καιρού
+              και επιλεγμένα νέα ή ανακοινώσεις για την περιοχή.
+            </p>
+            <ul class="list-clean">
+              <li>Σελίδα σταθμού: <a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">samarinaliveweather</a></li>
+              <li>[Προσθέστε εδώ επιλεγμένα νέα / ειδήσεις για τη Σαμαρίνα]</li>
+            </ul>
+          </article>
+
+          <article id="samarina-links" class="card">
+            <h3>Σύνδεσμοι Σαμαρίνας &amp; Ενδιαφέροντα</h3>
+            <p>
+              Χρήσιμοι σύνδεσμοι για τη Σαμαρίνα, τα ορεινά φαινόμενα και λοιπά προσωπικά/τεχνικά ενδιαφέροντα.
+            </p>
+            <ul class="list-clean">
+              <li>[Προσθέστε εδώ χρήσιμους συνδέσμους για τη Σαμαρίνα]</li>
+              <li>Αυτοματισμοί δεδομένων, τεκμηρίωση και σταδιακή εξέλιξη στο GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Επικοινωνία</h2>
+          <p>Βασικά στοιχεία επικοινωνίας και σημείωση προστασίας δεδομένων.</p>
+        </div>
+        <div class="card">
+          <h3>Στοιχεία Επικοινωνίας</h3>
+          <p>
+            Διεύθυνση: Πατρόκλου 17, Λάρισα 412 22 • Σταθερό: <span id="contactLandline">[Σταθερό]</span> • Κινητό: <span id="contactMobile">[Κινητό]</span> • Email: <span id="contactEmail">info@pikroskostas.gr</span>
+          </p>
+          <div class="copy-actions">
+            <button id="copyLandlineBtn" class="copy-btn" type="button">Αντιγραφή σταθερού</button>
+            <button id="copyMobileBtn" class="copy-btn" type="button">Αντιγραφή κινητού</button>
+            <button id="copyEmailBtn" class="copy-btn" type="button">Αντιγραφή email</button>
+          </div>
+          <div id="pageCopyMsg" class="copy-msg" role="status" aria-live="polite"></div>
+          <p class="legal-note">
+            Η σελίδα έχει ενημερωτικό χαρακτήρα· τυχόν cookies/στατιστικά τρίτων πρέπει να συνοδεύονται από κατάλληλη ενημέρωση απορρήτου.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> pikroskostas.gr — Κωνσταντίνος Ν. Πικρός</span>
+      <span>Ιατρείο &amp; Μετεωρολογικός Σταθμός ISAMAR38</span>
+    </div>
+  </footer>
+
   <script>
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+
     // Εναλλαγή θέματος
     const themeBtn = document.getElementById("themeToggle");
     const STORAGE_KEY = "pikroskostas_theme";
@@ -307,6 +686,7 @@
       document.body.classList.toggle("dark", isDark);
       if (themeBtn) {
         themeBtn.textContent = isDark ? "Φωτεινό θέμα" : "Σκούρο θέμα";
+        themeBtn.setAttribute("aria-pressed", String(isDark));
       }
       if (save) {
         try { localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light"); } catch (e) {}
@@ -354,21 +734,38 @@
       if (e.key === "Escape") closeAllDropdowns();
     });
 
-    // Αντιγραφή σταθερού / κινητού / email
-    const statusEl = document.getElementById("navCopyStatus");
+    // Αντιγραφή σταθερού / κινητού / email (στο μενού και στην ενότητα επικοινωνίας)
+    const navStatusEl = document.getElementById("navCopyStatus");
+    const pageStatusEl = document.getElementById("pageCopyMsg");
+
+    async function handleCopy(val, label) {
+      const msg = `Αντιγράφηκε το ${label}: ${val}`;
+      const fallback = `Επιλέξτε/αντιγράψτε: ${val}`;
+      try {
+        await navigator.clipboard.writeText(val);
+        if (navStatusEl) navStatusEl.textContent = msg;
+        if (pageStatusEl) pageStatusEl.textContent = msg;
+      } catch (err) {
+        if (navStatusEl) navStatusEl.textContent = fallback;
+        if (pageStatusEl) pageStatusEl.textContent = fallback;
+      }
+    }
+
     document.querySelectorAll(".copy-item-btn").forEach((btn) => {
-      btn.addEventListener("click", async (e) => {
+      btn.addEventListener("click", (e) => {
         e.stopPropagation();
-        const val = btn.getAttribute("data-copy") || "";
-        const label = btn.getAttribute("data-label") || "στοιχείο";
-        if (!statusEl) return;
-        try {
-          await navigator.clipboard.writeText(val);
-          statusEl.textContent = `Αντιγράφηκε το ${label}: ${val}`;
-        } catch (err) {
-          statusEl.textContent = `Επιλέξτε/αντιγράψτε: ${val}`;
-        }
+        handleCopy(btn.getAttribute("data-copy") || "", btn.getAttribute("data-label") || "στοιχείο");
       });
+    });
+
+    document.getElementById("copyLandlineBtn")?.addEventListener("click", () => {
+      handleCopy(document.getElementById("contactLandline")?.textContent.trim() || "", "σταθερό");
+    });
+    document.getElementById("copyMobileBtn")?.addEventListener("click", () => {
+      handleCopy(document.getElementById("contactMobile")?.textContent.trim() || "", "κινητό");
+    });
+    document.getElementById("copyEmailBtn")?.addEventListener("click", () => {
+      handleCopy(document.getElementById("contactEmail")?.textContent.trim() || "", "email");
     });
   </script>
 </body>
