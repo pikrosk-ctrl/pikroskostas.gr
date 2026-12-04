@@ -46,6 +46,7 @@
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
       line-height: 1.6;
       transition: background-color 0.2s ease, color 0.2s ease;
+      overflow-x: clip;
     }
 
     .container {
@@ -132,6 +133,7 @@
       top: calc(100% + 6px);
       left: 0;
       min-width: 260px;
+      max-width: calc(100vw - 32px);
       background: var(--teal-menu);
       border: 1px solid var(--menu-border);
       border-radius: 10px;
@@ -143,7 +145,7 @@
     .drop-menu-right {
       left: auto;
       right: 0;
-      min-width: 280px;
+      min-width: 290px;
     }
 
     .dropdown.open .drop-menu {
@@ -173,6 +175,7 @@
       padding: 8px 10px;
       border-radius: 7px;
       cursor: pointer;
+      line-height: 1.35;
     }
 
     .drop-menu a:hover {
@@ -183,11 +186,12 @@
     .contact-meta {
       font-size: 0.78rem;
       color: #cbd5e1;
+      flex-shrink: 0;
     }
 
     .hours-pop-box {
-      padding: 8px 10px;
-      font-size: 0.82rem;
+      padding: 9px 11px;
+      font-size: 0.84rem;
       color: #e2e8f0;
       line-height: 1.45;
     }
@@ -210,7 +214,7 @@
 
     .hours-pop-sub {
       color: #cbd5e1;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
     }
 
     .nav-controls {
@@ -272,6 +276,69 @@
       box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
     }
 
+    /* ΔΙΟΡΘΩΣΗ ΕΜΦΑΝΙΣΗΣ ΣΕ ΚΙΝΗΤΑ (ΕΠΙΚΟΙΝΩΝΙΑ, ΩΡΑΡΙΟ & ΛΟΙΠΑ ΜΕΝΟΥ) */
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .nav-inner {
+        gap: 8px;
+      }
+
+      .brand {
+        font-size: 0.98rem;
+        white-space: normal;
+      }
+
+      .brand span {
+        display: inline-block;
+        margin-left: 4px;
+        font-size: 0.8rem;
+      }
+
+      .nav-menu {
+        gap: 4px;
+        width: 100%;
+      }
+
+      .nav-link,
+      .drop-btn {
+        font-size: 0.82rem;
+        padding: 6px 8px;
+      }
+
+      .nav-controls {
+        width: 100%;
+        gap: 6px;
+        justify-content: flex-start;
+      }
+
+      .btn-light,
+      .btn-ghost {
+        font-size: 0.78rem;
+        padding: 6px 9px;
+      }
+
+      .drop-menu,
+      .drop-menu-right {
+        position: fixed;
+        top: auto;
+        left: 14px;
+        right: 14px;
+        width: auto;
+        min-width: 0;
+        max-width: none;
+        margin-top: 8px;
+        z-index: 80;
+      }
+
+      .drop-menu a {
+        flex-wrap: wrap;
+        gap: 4px 10px;
+      }
+    }
+
     /* ΚΕΝΤΡΑΡΙΣΜΕΝΟ HERO */
     .hero {
       background: radial-gradient(circle at top, #104b56 0%, var(--teal-dark) 72%);
@@ -302,7 +369,7 @@
     }
 
     [id] {
-      scroll-margin-top: 84px;
+      scroll-margin-top: 115px;
     }
 
     .sec-head {
@@ -911,6 +978,22 @@
       });
     }
 
+    function positionMobileMenu(dd) {
+      const menu = dd.querySelector(".drop-menu");
+      const btn = dd.querySelector(".drop-btn");
+      if (!menu || !btn) return;
+      if (window.innerWidth <= 768) {
+        const rect = btn.getBoundingClientRect();
+        menu.style.top = `${Math.round(rect.bottom + 6)}px`;
+        menu.style.left = "14px";
+        menu.style.right = "14px";
+      } else {
+        menu.style.top = "";
+        menu.style.left = "";
+        menu.style.right = "";
+      }
+    }
+
     dropdowns.forEach((dd) => {
       const btn = dd.querySelector(".drop-btn");
       btn?.addEventListener("click", (e) => {
@@ -919,7 +1002,15 @@
         closeAllDropdowns(dd);
         dd.classList.toggle("open", willOpen);
         btn.setAttribute("aria-expanded", String(willOpen));
+        if (willOpen) {
+          positionMobileMenu(dd);
+        }
       });
+    });
+
+    window.addEventListener("resize", () => {
+      const openDd = document.querySelector("[data-dropdown].open");
+      if (openDd) positionMobileMenu(openDd);
     });
 
     document.addEventListener("click", () => closeAllDropdowns());
@@ -929,8 +1020,6 @@
 
     // Δυναμικό ωράριο με ώρα Ελλάδας (Europe/Athens)
     (function initAthensHours() {
-      // 0 = Κυριακή, 1 = Δευτέρα, ..., 6 = Σάββατο
-      // Λεπτά από τα μεσάνυχτα: 09:00 = 540, 13:00 = 780, 18:00 = 1080, 21:00 = 1260
       const schedule = [
         { day: 1, name: "Δευτέρα", intervals: [[540, 780], [1080, 1260]], label: "09:00–13:00 & 18:00–21:00" },
         { day: 2, name: "Τρίτη", intervals: [[540, 780]], label: "09:00–13:00" },
