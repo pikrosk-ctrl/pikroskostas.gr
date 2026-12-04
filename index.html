@@ -185,6 +185,34 @@
       color: #cbd5e1;
     }
 
+    .hours-pop-box {
+      padding: 8px 10px;
+      font-size: 0.82rem;
+      color: #e2e8f0;
+      line-height: 1.45;
+    }
+
+    .hours-pop-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .hours-pop-status.is-open {
+      color: #5eead4;
+    }
+
+    .hours-pop-status.is-closed {
+      color: #fca5a5;
+    }
+
+    .hours-pop-sub {
+      color: #cbd5e1;
+      font-size: 0.78rem;
+    }
+
     .nav-controls {
       display: flex;
       align-items: center;
@@ -224,6 +252,24 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .status-dot.open {
+      background: #22c55e;
+      box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.25);
+    }
+
+    .status-dot.closed {
+      background: #ef4444;
+      box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
     }
 
     /* ΚΕΝΤΡΑΡΙΣΜΕΝΟ HERO */
@@ -273,16 +319,6 @@
       font-size: 0.95rem;
     }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    @media (max-width: 780px) {
-      .grid-2 { grid-template-columns: 1fr; }
-    }
-
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -315,14 +351,83 @@
       border-radius: 8px;
     }
 
-    .list-clean a {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
+    /* ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ */
+    .hours-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
     }
 
-    .list-clean a:hover {
-      text-decoration: underline;
+    .hours-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .hours-badge.is-open {
+      background: rgba(22, 163, 74, 0.15);
+      color: #15803d;
+      border: 1px solid rgba(22, 163, 74, 0.35);
+    }
+
+    .hours-badge.is-closed {
+      background: rgba(220, 38, 38, 0.13);
+      color: #dc2626;
+      border: 1px solid rgba(220, 38, 38, 0.3);
+    }
+
+    body.dark .hours-badge.is-open {
+      color: #4ade80;
+    }
+
+    body.dark .hours-badge.is-closed {
+      color: #f87171;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 0.92rem;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .hours-table td {
+      padding: 10px 10px;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+    }
+
+    .hours-table tr.is-today {
+      background: var(--surface-alt);
+      font-weight: 700;
+    }
+
+    .today-pill {
+      margin-left: 8px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--accent);
+      color: #ffffff;
     }
 
     /* ΣΥΛΛΟΓΗ ΦΩΤΟΓΡΑΦΙΩΝ & ΒΙΝΤΕΟ ΙΑΤΡΕΙΟΥ */
@@ -403,12 +508,6 @@
       color: var(--muted);
     }
 
-    .band-alt {
-      background: var(--surface-alt);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
     .legal-note {
       margin-top: 10px;
       font-size: 0.83rem;
@@ -447,6 +546,7 @@
             <a href="#clinic-space" role="menuitem">Ο χώρος του ιατρείου</a>
             <a href="#services" role="menuitem">Διαγνωστικός Έλεγχος</a>
             <a href="#patient-info" role="menuitem">Ιατρικά άρθρα</a>
+            <a href="#schedule" role="menuitem">Ωράριο λειτουργίας</a>
           </div>
         </div>
 
@@ -505,7 +605,7 @@
         </div>
       </nav>
 
-      <!-- ΕΠΙΚΟΙΝΩΝΙΑ, ΧΑΡΤΗΣ & ΕΛΕΓΧΟΙ -->
+      <!-- ΕΠΙΚΟΙΝΩΝΙΑ, ΩΡΑΡΙΟ, ΧΑΡΤΗΣ & ΕΛΕΓΧΟΙ -->
       <div class="nav-controls">
         <div class="dropdown" data-dropdown>
           <button class="btn-light drop-btn" type="button" aria-expanded="false" style="color: #072227;">
@@ -536,6 +636,26 @@
             <a href="https://www.facebook.com/pikroskostas1969/" target="_blank" rel="noopener noreferrer" role="menuitem">
               <span>Facebook</span>
               <span class="contact-meta">/pikroskostas1969</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ΚΟΥΜΠΙ ΩΡΑΡΙΟΥ ΑΝΑΜΕΣΑ ΣΤΗΝ ΕΠΙΚΟΙΝΩΝΙΑ ΚΑΙ ΤΟΝ ΧΑΡΤΗ -->
+        <div class="dropdown" data-dropdown>
+          <button id="navHoursBtn" class="btn-ghost drop-btn" type="button" aria-expanded="false">
+            <span id="navHoursDot" class="status-dot closed"></span>
+            <span id="navHoursText">Ωράριο</span>
+            <span>▾</span>
+          </button>
+          <div class="drop-menu drop-menu-right" role="menu">
+            <div class="hours-pop-box">
+              <div id="navHoursStatus" class="hours-pop-status is-closed">Έλεγχος ωραρίου...</div>
+              <div id="navHoursDetail" class="hours-pop-sub"></div>
+            </div>
+            <div class="drop-divider" role="separator"></div>
+            <a href="#schedule" role="menuitem">
+              <span>Αναλυτικό εβδομαδιαίο ωράριο</span>
+              <span class="contact-meta">→</span>
             </a>
           </div>
         </div>
@@ -701,6 +821,26 @@
             Παρακαλούμε μην αποστέλλετε ιατρικά ιστορικά, εξετάσεις ή προσωπικά δεδομένα υγείας σε απλά μηνύματα.
           </p>
         </div>
+
+        <!-- ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ ΛΕΙΤΟΥΡΓΙΑΣ (ΩΡΑ ΕΛΛΑΔΑΣ: Europe/Athens) -->
+        <article id="schedule" class="card" style="margin-top: 20px;">
+          <div class="hours-header">
+            <h3>Ωράριο Λειτουργίας</h3>
+            <span id="sectionHoursBadge" class="hours-badge is-closed">
+              <span id="sectionHoursDot" class="status-dot closed"></span>
+              <span id="sectionHoursText">Έλεγχος...</span>
+            </span>
+          </div>
+          <p id="sectionHoursDetail"></p>
+
+          <table class="hours-table" aria-label="Εβδομαδιαίο ωράριο λειτουργίας">
+            <tbody id="scheduleBody"></tbody>
+          </table>
+
+          <p class="legal-note">
+            Οι ώρες υπολογίζονται αυτόματα με ώρα Ελλάδας (Europe/Athens). Η εξυπηρέτηση γίνεται κατόπιν συνεννόησης/ραντεβού.
+          </p>
+        </article>
       </div>
     </section>
 
@@ -786,6 +926,137 @@
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") closeAllDropdowns();
     });
+
+    // Δυναμικό ωράριο με ώρα Ελλάδας (Europe/Athens)
+    (function initAthensHours() {
+      // 0 = Κυριακή, 1 = Δευτέρα, ..., 6 = Σάββατο
+      // Λεπτά από τα μεσάνυχτα: 09:00 = 540, 13:00 = 780, 18:00 = 1080, 21:00 = 1260
+      const schedule = [
+        { day: 1, name: "Δευτέρα", intervals: [[540, 780], [1080, 1260]], label: "09:00–13:00 & 18:00–21:00" },
+        { day: 2, name: "Τρίτη", intervals: [[540, 780]], label: "09:00–13:00" },
+        { day: 3, name: "Τετάρτη", intervals: [[540, 780], [1080, 1260]], label: "09:00–13:00 & 18:00–21:00" },
+        { day: 4, name: "Πέμπτη", intervals: [[540, 780], [1080, 1260]], label: "09:00–13:00 & 18:00–21:00" },
+        { day: 5, name: "Παρασκευή", intervals: [[540, 780]], label: "09:00–13:00" },
+        { day: 6, name: "Σάββατο", intervals: [], label: "Κλειστά" },
+        { day: 0, name: "Κυριακή", intervals: [], label: "Κλειστά" }
+      ];
+
+      const dayIndexMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+
+      function getAthensTimeInfo(date = new Date()) {
+        const parts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "Europe/Athens",
+          weekday: "short",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false
+        }).formatToParts(date);
+
+        let wk = "Mon";
+        let hh = 0;
+        let mm = 0;
+        for (const p of parts) {
+          if (p.type === "weekday") wk = p.value;
+          if (p.type === "hour") hh = Number(p.value) % 24;
+          if (p.type === "minute") mm = Number(p.value);
+        }
+        return {
+          today: dayIndexMap[wk] ?? 1,
+          currentMinutes: hh * 60 + mm
+        };
+      }
+
+      function formatMinutes(mins) {
+        const h = String(Math.floor(mins / 60)).padStart(2, "0");
+        const m = String(mins % 60).padStart(2, "0");
+        return `${h}:${m}`;
+      }
+
+      function updateHoursUI() {
+        const { today, currentMinutes } = getAthensTimeInfo(new Date());
+        const tbody = document.getElementById("scheduleBody");
+        if (!tbody) return;
+
+        tbody.innerHTML = "";
+        let isOpen = false;
+        let closesAt = null;
+
+        schedule.forEach((item) => {
+          const tr = document.createElement("tr");
+          if (item.day === today) {
+            tr.classList.add("is-today");
+            item.intervals.forEach(([start, end]) => {
+              if (currentMinutes >= start && currentMinutes < end) {
+                isOpen = true;
+                closesAt = end;
+              }
+            });
+          }
+
+          const tdDay = document.createElement("td");
+          tdDay.textContent = item.name;
+          if (item.day === today) {
+            const pill = document.createElement("span");
+            pill.className = "today-pill";
+            pill.textContent = "Σήμερα";
+            tdDay.appendChild(pill);
+          }
+
+          const tdHours = document.createElement("td");
+          tdHours.textContent = item.label;
+
+          tr.appendChild(tdDay);
+          tr.appendChild(tdHours);
+          tbody.appendChild(tr);
+        });
+
+        function getNextOpeningMessage() {
+          for (let offset = 0; offset < 7; offset++) {
+            const checkDay = (today + offset) % 7;
+            const entry = schedule.find((d) => d.day === checkDay);
+            for (const [start] of entry.intervals) {
+              if (offset > 0 || start > currentMinutes) {
+                if (offset === 0) return `Ανοίγει σήμερα στις ${formatMinutes(start)} (ώρα Ελλάδας).`;
+                if (offset === 1) return `Ανοίγει αύριο στις ${formatMinutes(start)} (ώρα Ελλάδας).`;
+                return `Ανοίγει ${entry.name} στις ${formatMinutes(start)} (ώρα Ελλάδας).`;
+              }
+            }
+          }
+          return "";
+        }
+
+        const statusLabel = isOpen ? "Ανοιχτό τώρα" : "Κλειστό τώρα";
+        const detailText = isOpen && closesAt !== null
+          ? `Κλείνει σήμερα στις ${formatMinutes(closesAt)} (ώρα Ελλάδας).`
+          : getNextOpeningMessage();
+
+        const navText = document.getElementById("navHoursText");
+        const navDot = document.getElementById("navHoursDot");
+        const navStatus = document.getElementById("navHoursStatus");
+        const navDetail = document.getElementById("navHoursDetail");
+
+        const secBadge = document.getElementById("sectionHoursBadge");
+        const secDot = document.getElementById("sectionHoursDot");
+        const secText = document.getElementById("sectionHoursText");
+        const secDetail = document.getElementById("sectionHoursDetail");
+
+        if (navText) navText.textContent = isOpen ? "Ανοιχτό" : "Ωράριο";
+        if (navDot) navDot.className = `status-dot ${isOpen ? "open" : "closed"}`;
+        if (navStatus) {
+          navStatus.textContent = statusLabel;
+          navStatus.className = `hours-pop-status ${isOpen ? "is-open" : "is-closed"}`;
+        }
+        if (navDetail) navDetail.textContent = detailText;
+
+        if (secText) secText.textContent = statusLabel;
+        if (secDot) secDot.className = `status-dot ${isOpen ? "open" : "closed"}`;
+        if (secBadge) secBadge.className = `hours-badge ${isOpen ? "is-open" : "is-closed"}`;
+        if (secDetail) secDetail.textContent = detailText;
+      }
+
+      updateHoursUI();
+      setInterval(updateHoursUI, 60000);
+    })();
   </script>
 </body>
 </html>
