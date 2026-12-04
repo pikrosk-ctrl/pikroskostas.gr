@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pikroskostas.gr — Κωνσταντίνος Ν. Πικρός | Ιατρείο &amp; ISAMAR38</title>
+  <style>
+    :root {
+      --bg: #f6f8f9;
+      --surface: #ffffff;
+      --surface-alt: #eef2f5;
+      --teal-dark: #072227;
+      --teal-menu: #0c333b;
+      --teal: #0b3942;
+      --accent: #0f766e;
+      --accent-bright: #5eead4;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #dce4e8;
+      --menu-border: rgba(255, 255, 255, 0.14);
+      --shadow: 0 12px 30px rgba(7, 34, 39, 0.08);
+    }
+
+    body.dark {
+      --bg: #050d10;
+      --surface: #0b181d;
+      --surface-alt: #11232a;
+      --teal-dark: #041317;
+      --teal-menu: #092229;
+      --teal: #082930;
+      --accent: #2dd4bf;
+      --accent-bright: #5eead4;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.2);
+      --menu-border: rgba(255, 255, 255, 0.14);
+      --shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ΜΠΑΡΑ ΠΛΟΗΓΗΣΗΣ */
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--teal-dark);
+      color: #f8fafc;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-inner {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+
+    .brand {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.08rem;
+      white-space: nowrap;
+    }
+
+    .brand span {
+      color: var(--accent-bright);
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-left: 6px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link,
+    .drop-btn {
+      background: transparent;
+      border: 0;
+      color: #e2e8f0;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      padding: 7px 9px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .nav-link.active,
+    .drop-btn:hover,
+    .dropdown.open > .drop-btn {
+      color: var(--accent-bright);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .drop-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 260px;
+      background: var(--teal-menu);
+      border: 1px solid var(--menu-border);
+      border-radius: 10px;
+      padding: 6px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+      z-index: 60;
+    }
+
+    .drop-menu-right {
+      left: auto;
+      right: 0;
+      min-width: 280px;
+    }
+
+    .dropdown.open .drop-menu {
+      display: grid;
+      gap: 3px;
+    }
+
+    .drop-divider {
+      height: 1px;
+      background: rgba(255, 255, 255, 0.12);
+      margin: 4px 6px;
+    }
+
+    .drop-menu a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      text-decoration: none;
+      color: #f1f5f9;
+      background: transparent;
+      border: 0;
+      font-family: inherit;
+      font-size: 0.85rem;
+      padding: 8px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .drop-menu a:hover {
+      background: rgba(94, 234, 212, 0.14);
+      color: var(--accent-bright);
+    }
+
+    .contact-meta {
+      font-size: 0.78rem;
+      color: #cbd5e1;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-light {
+      background: #ffffff;
+      color: var(--teal-dark);
+      border: 0;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ΚΕΝΤΡΑΡΙΣΜΕΝΟ HERO */
+    .hero {
+      background: radial-gradient(circle at top, #104b56 0%, var(--teal-dark) 72%);
+      color: #ffffff;
+      text-align: center;
+      padding: 64px 0 54px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 2.95rem);
+      line-height: 1.16;
+      max-width: 26ch;
+      margin: 0 auto 14px;
+      font-weight: 800;
+    }
+
+    .hero .subtitle {
+      font-size: 1.04rem;
+      color: #cbd5e1;
+      max-width: 66ch;
+      margin: 0 auto;
+    }
+
+    /* ΕΝΟΤΗΤΕΣ */
+    section.section-block {
+      padding: 48px 0;
+      scroll-margin-top: 76px;
+    }
+
+    [id] {
+      scroll-margin-top: 84px;
+    }
+
+    .sec-head {
+      margin-bottom: 22px;
+    }
+
+    .sec-head h2 {
+      font-size: 1.5rem;
+      margin-bottom: 4px;
+    }
+
+    .sec-head p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 780px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 12px;
+    }
+
+    .list-clean {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .list-clean li {
+      background: var(--surface-alt);
+      padding: 9px 12px;
+      border-radius: 8px;
+    }
+
+    .list-clean a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .list-clean a:hover {
+      text-decoration: underline;
+    }
+
+    /* ΣΥΛΛΟΓΗ ΦΩΤΟΓΡΑΦΙΩΝ & ΒΙΝΤΕΟ ΙΑΤΡΕΙΟΥ */
+    .clinic-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .clinic-gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    .clinic-gallery img:hover {
+      transform: scale(1.02);
+    }
+
+    .clinic-video-wrap {
+      margin-top: 20px;
+    }
+
+    .clinic-video-wrap video {
+      width: 100%;
+      max-height: 480px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #000;
+      display: block;
+    }
+
+    /* ΠΤΥΣΣΟΜΕΝΑ ΙΑΤΡΙΚΑ ΑΡΘΡΑ */
+    .articles-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .article-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .article-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .article-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .article-item[open] summary::after {
+      content: "−";
+    }
+
+    .article-item p {
+      margin-top: 10px;
+      margin-bottom: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .band-alt {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .legal-note {
+      margin-top: 10px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 22px 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="nav-bar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">pikroskostas.gr <span>Κωνσταντίνος Ν. Πικρός</span></a>
+
+      <nav class="nav-menu" aria-label="Κύρια πλοήγηση">
+        <!-- ΙΑΤΡΕΙΟ ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            Ιατρείο ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="#clinic" role="menuitem">Βιογραφικό σημείωμα</a>
+            <a href="#clinic-space" role="menuitem">Ο χώρος του ιατρείου</a>
+            <a href="#services" role="menuitem">Διαγνωστικός Έλεγχος</a>
+            <a href="#patient-info" role="menuitem">Ιατρικά άρθρα</a>
+          </div>
+        </div>
+
+        <!-- ΣΑΜΑΡΙΝΑ ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            Σαμαρίνα ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Σελίδα Σταθμού ISAMAR38
+            </a>
+            <a href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Νέα &amp; Ειδήσεις (samarina.gr)
+            </a>
+            <a href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Live Κάμερες Σαμαρίνας
+            </a>
+            <a href="https://www.dimosgrevenon.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Δήμος Γρεβενών
+            </a>
+            <a href="https://el.wikipedia.org/wiki/%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Πληροφορίες &amp; Ιστορία (Wikipedia)
+            </a>
+          </div>
+        </div>
+
+        <!-- ΑΕΛ ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            ΑΕΛ ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              ΠΑΕ ΑΕΛ (Επίσημη Ιστοσελίδα)
+            </a>
+            <a href="https://www.aelole.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              AEL Ole (Νέα &amp; Ιστορία)
+            </a>
+            <a href="https://el.wikipedia.org/wiki/%CE%91.%CE%95.%CE%9B._(%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD)" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Α.Ε.Λ. — Ιστορικό Αρχείο
+            </a>
+          </div>
+        </div>
+
+        <!-- ΕΞΩΤΕΡΙΚΟΙ ΣΥΝΔΕΣΜΟΙ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            Εξωτερικοί Σύνδεσμοι ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" role="menuitem">GitHub</a>
+            <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Google Apps Script</a>
+            <a href="https://www.wunderground.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Weather Underground</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ΕΠΙΚΟΙΝΩΝΙΑ, ΧΑΡΤΗΣ & ΕΛΕΓΧΟΙ -->
+      <div class="nav-controls">
+        <div class="dropdown" data-dropdown>
+          <button class="btn-light drop-btn" type="button" aria-expanded="false" style="color: #072227;">
+            Επικοινωνία ▾
+          </button>
+          <div class="drop-menu drop-menu-right" role="menu">
+            <a href="tel:2410539420" role="menuitem">
+              <span>📞 Σταθερό</span>
+              <span class="contact-meta">2410539420</span>
+            </a>
+
+            <a href="tel:6974054207" role="menuitem">
+              <span>📱 Κινητό</span>
+              <span class="contact-meta">6974054207</span>
+            </a>
+
+            <a href="mailto:pikrosk@gmail.com" role="menuitem">
+              <span>✉️ Email</span>
+              <span class="contact-meta">pikrosk@gmail.com</span>
+            </a>
+
+            <div class="drop-divider" role="separator"></div>
+
+            <a href="https://www.facebook.com/pikroskostas/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              <span>Facebook</span>
+              <span class="contact-meta">/pikroskostas</span>
+            </a>
+            <a href="https://www.facebook.com/pikroskostas1969/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              <span>Facebook</span>
+              <span class="contact-meta">/pikroskostas1969</span>
+            </a>
+          </div>
+        </div>
+
+        <a
+          class="btn-ghost"
+          href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Χάρτης
+        </a>
+
+        <button id="themeToggle" class="btn-ghost" type="button">Σκούρο θέμα</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Ουκ ένι ιατρικήν ειδέναι, όστις μη οίδεν ό τί εστίν άνθρωπος.</h1>
+        <p class="subtitle">
+          Ο προσωπικός και επαγγελματικός χώρος του Κωνσταντίνου Ν. Πικρού στο pikroskostas.gr: ενημέρωση για το καρδιολογικό ιατρείο, ξεχωριστή γωνιά αγάπης για τη Σαμαρίνα και την ΑΕΛ και αναφορές επί παντός επιστητού.
+        </p>
+      </div>
+    </section>
+
+    <section id="clinic" class="section-block">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Ιατρείο</h2>
+        </div>
+
+        <article class="card">
+          <h3>Βιογραφικό Σημείωμα</h3>
+          <p>
+            Γεννήθηκα στα Δελέρια Τυρνάβου το 1969 από αγροτική και κτηνοτροφική οικογένεια. Από το 2008
+            ασκώ το ελεύθερο επάγγελμα του ειδικού καρδιολόγου στη Λάρισα (Πατρόκλου 17).
+          </p>
+          <ul class="list-clean">
+            <li><strong>Σπουδές:</strong> Εισαγωγή στην Ιατρική Σχολή του ΑΠΘ το 1989 και αποφοίτηση το 1996.</li>
+            <li><strong>Υπηρεσία &amp; Θητεία:</strong> Αγροτικός ιατρός (1996–1998) και στρατιωτική θητεία έως το 1999.</li>
+            <li><strong>Ειδικότητα:</strong> Ειδικότητα Παθολογίας στο Αχιλλοπούλειο Γενικό Νοσοκομείο Βόλου (έως το 2003) και βασικό μέρος Καρδιολογίας στο Γενικό Νοσοκομείο Λάρισας (2003–2007).</li>
+          </ul>
+        </article>
+
+        <div id="clinic-space" class="card" style="margin-top: 20px;">
+          <h3>Ο χώρος του ιατρείου — Φωτογραφίες &amp; Βίντεο</h3>
+          <p>
+            Παρουσίαση των χώρων υποδοχής, εξέτασης και διαγνωστικού εξοπλισμού στην Πατρόκλου 17 στη Λάρισα.
+          </p>
+
+          <div class="clinic-gallery">
+            <img src="media/space-1.jpg" alt="Χώρος ιατρείου 1" loading="lazy">
+            <img src="media/space-2.jpg" alt="Χώρος ιατρείου 2" loading="lazy">
+            <img src="media/space-3.jpg" alt="Χώρος ιατρείου 3" loading="lazy">
+            <img src="media/space-4.jpg" alt="Χώρος ιατρείου 4" loading="lazy">
+            <img src="media/space-5.jpg" alt="Χώρος ιατρείου 5" loading="lazy">
+            <img src="media/space-6.jpg" alt="Χώρος ιατρείου 6" loading="lazy">
+            <img src="media/space-7.jpg" alt="Χώρος ιατρείου 7" loading="lazy">
+            <img src="media/space-8.jpg" alt="Χώρος ιατρείου 8" loading="lazy">
+            <img src="media/space-9.jpg" alt="Χώρος ιατρείου 9" loading="lazy">
+            <img src="media/space-10.jpg" alt="Χώρος ιατρείου 10" loading="lazy">
+            <img src="media/space-11.jpg" alt="Χώρος ιατρείου 11" loading="lazy">
+            <img src="media/space-12.jpg" alt="Χώρος ιατρείου 12" loading="lazy">
+          </div>
+
+          <div class="clinic-video-wrap">
+            <video controls preload="metadata">
+              <source src="media/clinic-tour.mp4" type="video/mp4">
+              Ο browser σας δεν υποστηρίζει την αναπαραγωγή βίντεο.
+            </video>
+          </div>
+        </div>
+
+        <article id="services" class="card" style="margin-top: 20px;">
+          <h3>Διαγνωστικός Έλεγχος</h3>
+          <p>
+            Στο ιατρείο πραγματοποιείται πλήρης κλινικός και εργαστηριακός καρδιολογικός έλεγχος,
+            κατόπιν ραντεβού, με σύγχρονο διαγνωστικό εξοπλισμό.
+          </p>
+          <ul class="list-clean">
+            <li>
+              <strong>Κλινική Καρδιολογική Εξέταση:</strong> Λήψη αναλυτικού ιατρικού ιστορικού,
+              φυσική εξέταση, μέτρηση αρτηριακής πίεσης και εκτίμηση καρδιαγγειακού κινδύνου.
+            </li>
+            <li>
+              <strong>Ηλεκτροκαρδιογράφημα (ΗΚΓ):</strong> Καταγραφή της ηλεκτρικής δραστηριότητας
+              της καρδιάς για τον έλεγχο αρρυθμιών, ισχαιμίας και διαταραχών αγωγιμότητας.
+            </li>
+            <li>
+              <strong>Έγχρωμο Υπερηχογράφημα Καρδιάς (Triplex):</strong> Λεπτομερής απεικόνιση
+              των καρδιακών κοιλοτήτων, των βαλβίδων και της συσταλτικότητας του μυοκαρδίου.
+            </li>
+            <li>
+              <strong>Δοκιμασία Κόπωσης (Τεστ Κόπωσης):</strong> Έλεγχος της καρδιακής λειτουργίας
+              υπό ελεγχόμενη σωματική άσκηση σε κυλιόμενο τάπητα για τη διάγνωση στεφανιαίας νόσου
+              και την εκτίμηση της αντοχής.
+            </li>
+            <li>
+              <strong>Holter Ρυθμού &amp; Holter Πίεσης:</strong> 24ωρη (ή πολυήμερη) καταγραφή
+              καρδιακού ρυθμού και αρτηριακής πίεσης στις συνθήκες της καθημερινότητας.
+            </li>
+            <li>
+              <strong>Προληπτικός &amp; Προαθλητικός Έλεγχος:</strong> Καρδιολογικό check-up,
+              ρύθμιση αρτηριακής υπέρτασης και δυσλιπιδαιμίας, καθώς και χορήγηση βεβαιώσεων άθλησης.
+            </li>
+          </ul>
+          <p class="legal-note">
+            Για τη δοκιμασία κόπωσης συνιστάται άνετη ένδυση, αθλητικά παπούτσια και αποφυγή βαριού γεύματος, καφέ ή καπνίσματος 2–3 ώρες πριν την εξέταση.
+          </p>
+        </article>
+
+        <div id="patient-info" class="card" style="margin-top: 20px;">
+          <h3>Ιατρικά Άρθρα</h3>
+          <p>
+            Σύντομα ενημερωτικά κείμενα για την πρόληψη και την καθημερινή φροντίδα της καρδιάς.
+            Πατήστε σε κάθε τίτλο για να διαβάσετε περισσότερα.
+          </p>
+
+          <div class="articles-list">
+            <details class="article-item">
+              <summary>Αρτηριακή Υπέρταση: Πώς να μετράτε σωστά την πίεση στο σπίτι</summary>
+              <p>
+                Η μέτρηση πρέπει να γίνεται σε ήρεμο περιβάλλον, μετά από 5 λεπτά ανάπαυσης, σε καθιστή
+                θέση με την πλάτη στηριγμένη και το χέρι στο ύψος της καρδιάς. Αποφύγετε καφέ, κάπνισμα
+                και άσκηση 30 λεπτά πριν. Συνιστώνται δύο μετρήσεις με διαφορά 1–2 λεπτών και καταγραφή
+                του μέσου όρου.
+              </p>
+            </details>
+
+            <details class="article-item">
+              <summary>Πότε χρειάζεται προληπτικός καρδιολογικός έλεγχος</summary>
+              <p>
+                Ένας βασικός προληπτικός έλεγχος συνιστάται σε όλους τους ενήλικες άνω των 40 ετών,
+                καθώς και νωρίτερα εάν υπάρχει οικογενειακό ιστορικό καρδιοπάθειας, αυξημένη χοληστερίνη,
+                σακχαρώδης διαβήτης, υπέρταση, κάπνισμα ή έναρξη έντονης αθλητικής δραστηριότητας.
+              </p>
+            </details>
+
+            <details class="article-item">
+              <summary>Συμπτώματα που δεν πρέπει να αγνοείτε</summary>
+              <p>
+                Πόνος, βάρος ή σφίξιμο στο στήθος (ιδίως στην προσπάθεια), ανεξήγητη δύσπνοια, έντονο
+                αίσθημα παλμών, ζάλη ή λιποθυμικό επεισόδιο απαιτούν άμεση ιατρική αξιολόγηση. Σε οξεία
+                και έντονα συμπτώματα απευθυνθείτε αμέσως σε επείγουσα ιατρική βοήθεια.
+              </p>
+            </details>
+
+            <details class="article-item">
+              <summary>Καρδιοπροστατευτική διατροφή &amp; καθημερινή άσκηση</summary>
+              <p>
+                Η μεσογειακή διατροφή με περιορισμό του αλατιού και των κορεσμένων λιπαρών, σε συνδυασμό
+                με τουλάχιστον 150 λεπτά μέτριας αερόβιας άσκησης την εβδομάδα (π.χ. γρήγορο περπάτημα),
+                μειώνουν σημαντικά τον καρδιαγγειακό κίνδυνο και βελτιώνουν την αρτηριακή πίεση.
+              </p>
+            </details>
+          </div>
+
+          <p class="legal-note">
+            Το περιεχόμενο έχει αποκλειστικά ενημερωτικό χαρακτήρα και δεν υποκαθιστά την ιατρική εξέταση.
+            Παρακαλούμε μην αποστέλλετε ιατρικά ιστορικά, εξετάσεις ή προσωπικά δεδομένα υγείας σε απλά μηνύματα.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="card">
+          <h3>Στοιχεία Επικοινωνίας</h3>
+          <p>
+            Διεύθυνση: Πατρόκλου 17, Λάρισα 412 23 • Σταθερό: 2410539420 • Κινητό: 6974054207 • Email: pikrosk@gmail.com
+          </p>
+          <p class="legal-note">
+            Η σελίδα έχει ενημερωτικό χαρακτήρα· τυχόν cookies/στατιστικά τρίτων πρέπει να συνοδεύονται από κατάλληλη ενημέρωση απορρήτου.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> pikroskostas.gr — Κωνσταντίνος Ν. Πικρός</span>
+    </div>
+  </footer>
+
+  <script>
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+
+    // Εναλλαγή θέματος
+    const themeBtn = document.getElementById("themeToggle");
+    const STORAGE_KEY = "pikroskostas_theme";
+
+    function setTheme(isDark, save = true) {
+      document.body.classList.toggle("dark", isDark);
+      if (themeBtn) {
+        themeBtn.textContent = isDark ? "Φωτεινό θέμα" : "Σκούρο θέμα";
+        themeBtn.setAttribute("aria-pressed", String(isDark));
+      }
+      if (save) {
+        try { localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light"); } catch (e) {}
+      }
+    }
+
+    let startDark = false;
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved === "dark") startDark = true;
+      else if (saved === "light") startDark = false;
+      else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) startDark = true;
+    } catch (e) {}
+    setTheme(startDark, false);
+
+    themeBtn?.addEventListener("click", () => {
+      setTheme(!document.body.classList.contains("dark"), true);
+    });
+
+    // Αναπτυσσόμενα μενού
+    const dropdowns = Array.from(document.querySelectorAll("[data-dropdown]"));
+
+    function closeAllDropdowns(except = null) {
+      dropdowns.forEach((dd) => {
+        if (dd !== except) {
+          dd.classList.remove("open");
+          dd.querySelector(".drop-btn")?.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+
+    dropdowns.forEach((dd) => {
+      const btn = dd.querySelector(".drop-btn");
+      btn?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const willOpen = !dd.classList.contains("open");
+        closeAllDropdowns(dd);
+        dd.classList.toggle("open", willOpen);
+        btn.setAttribute("aria-expanded", String(willOpen));
+      });
+    });
+
+    document.addEventListener("click", () => closeAllDropdowns());
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllDropdowns();
+    });
+  </script>
+</body>
+</html>
