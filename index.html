@@ -191,7 +191,7 @@
       position: absolute;
       top: calc(100% + 6px);
       left: 0;
-      min-width: 280px;
+      min-width: 290px;
       max-width: calc(100vw - 32px);
       max-height: 75vh;
       overflow-y: auto;
@@ -252,6 +252,22 @@
     .drop-menu a:hover {
       background: rgba(251, 113, 133, 0.18);
       color: var(--accent-bright);
+    }
+
+    .drop-article-title {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .drop-menu a:hover .drop-article-title {
+      color: var(--accent-bright);
+    }
+
+    .drop-article-date {
+      font-size: 0.75rem;
+      color: #dfc2cb;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .contact-meta {
@@ -743,6 +759,14 @@
     body.dark .article-item summary::after { color: var(--accent-bright); }
     .article-item[open] summary::after { content: "−"; }
 
+    .article-meta-badge {
+      display: inline-block;
+      margin-left: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
     .article-item p {
       margin-top: 10px;
       margin-bottom: 0;
@@ -1027,6 +1051,22 @@
           </div>
         </div>
 
+        <!-- ΓΕΝΙΚΑ ΜΙΛΩΝΤΑΣ... ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">
+            Γενικά μιλώντας... ▾
+          </button>
+          <div class="drop-menu" role="menu">
+            <div class="drop-group-label">Χρονολογική λίστα άρθρων</div>
+            <div id="generalNavList"></div>
+            <div class="drop-divider" role="separator"></div>
+            <a href="#general-speaking" role="menuitem">
+              <span>Όλα τα κείμενα της ενότητας</span>
+              <span class="contact-meta">→</span>
+            </a>
+          </div>
+        </div>
+
         <!-- ΣΑΜΑΡΙΝΑ ΜΕ ΥΠΟΜΕΝΟΥ -->
         <div class="dropdown" data-dropdown>
           <button class="drop-btn" type="button" aria-expanded="false">
@@ -1068,7 +1108,7 @@
             </a>
             <a href="https://www.youtube.com/@vissini-tv" target="_blank" rel="noopener noreferrer" role="menuitem">
               VISSINI TV (YouTube)
-           </a>
+            </a>
           </div>
         </div>
 
@@ -1556,6 +1596,42 @@
           </p>
         </div>
 
+        <!-- ΓΕΝΙΚΑ ΜΙΛΩΝΤΑΣ... -->
+        <div id="general-speaking" class="card" style="margin-top: 20px;">
+          <div class="hours-header">
+            <h3>Γενικά μιλώντας...</h3>
+            <div class="filter-pills">
+              <button type="button" class="filter-pill active" data-sort="desc">Νεότερα πρώτα</button>
+              <button type="button" class="filter-pill" data-sort="asc">Παλαιότερα πρώτα</button>
+            </div>
+          </div>
+          <p>
+            Κείμενα, σκέψεις και σημειώσεις επί παντός επιστητού, δημοσιευμένα σε τακτικά ή άτακτα χρονικά διαστήματα.
+          </p>
+
+          <div class="articles-list" id="generalSpeakingList">
+            <!-- ΠΡΟΤΥΠΟ ΝΕΟΥ ΚΕΙΜΕΝΟΥ: Αντιγράψτε αυτό το <details> μπλοκ για κάθε νέο άρθρο -->
+            <details id="gen-2026-12-05-arxi" class="article-item" data-category="general" data-date="2026-12-05">
+              <summary>
+                <span>Αρχή της ενότητας «Γενικά μιλώντας...» <span class="article-meta-badge">05/12/2026</span></span>
+              </summary>
+              <p>
+                [Εισαγωγική παράγραφος: το θέμα, η αφορμή ή η σκέψη που θέλετε να μοιραστείτε.]
+              </p>
+              <p>
+                [Κύριο μέρος: ανάπτυξη σε σύντομες, ευανάγνωστες παραγράφους.]
+              </p>
+              <p>
+                [Καταληκτική σκέψη ή συμπέρασμα.]
+              </p>
+            </details>
+          </div>
+
+          <p class="legal-note">
+            Τα κείμενα αυτής της ενότητας εκφράζουν προσωπικές σκέψεις και γενική ενημέρωση και δεν αποτελούν ιατρική οδηγία.
+          </p>
+        </div>
+
         <!-- ΔΙΑΔΡΑΣΤΙΚΑ ΕΡΓΑΛΕΙΑ ΥΓΕΙΑΣ -->
         <article id="health-tools" class="card" style="margin-top: 20px;">
           <h3>Διαδραστικά Εργαλεία Αυτοελέγχου</h3>
@@ -1797,6 +1873,84 @@
 
     document.addEventListener("click", () => closeAllDropdowns());
 
+    // Χρονολογική ταξινόμηση & υπομενού «Γενικά μιλώντας...»
+    (function initGeneralSpeaking() {
+      const listEl = document.getElementById("generalSpeakingList");
+      const navListEl = document.getElementById("generalNavList");
+      const sortButtons = Array.from(document.querySelectorAll("#general-speaking [data-sort]"));
+      if (!listEl || !navListEl) return;
+
+      function formatGreekDate(isoDate) {
+        if (!isoDate) return "";
+        const parts = isoDate.split("-");
+        if (parts.length !== 3) return isoDate;
+        return `${parts[2]}/${parts[1]}/${parts[0]}`;
+      }
+
+      function renderChronological(order = "desc") {
+        const items = Array.from(listEl.querySelectorAll(".article-item"));
+        items.sort((a, b) => {
+          const da = a.getAttribute("data-date") || "0000-00-00";
+          const db = b.getAttribute("data-date") || "0000-00-00";
+          return order === "desc" ? db.localeCompare(da) : da.localeCompare(db);
+        });
+
+        listEl.innerHTML = "";
+        navListEl.innerHTML = "";
+
+        items.forEach((item, index) => {
+          if (!item.id) {
+            item.id = `gen-item-${index + 1}`;
+          }
+          listEl.appendChild(item);
+
+          const summarySpan = item.querySelector("summary > span");
+          const fullTitleText = summarySpan ? summarySpan.textContent.trim() : `Κείμενο ${index + 1}`;
+          const badgeEl = summarySpan?.querySelector(".article-meta-badge");
+          const dateLabel = badgeEl ? badgeEl.textContent.trim() : formatGreekDate(item.getAttribute("data-date"));
+          const cleanTitle = badgeEl
+            ? fullTitleText.replace(badgeEl.textContent, "").trim()
+            : fullTitleText;
+
+          const link = document.createElement("a");
+          link.href = `#${item.id}`;
+          link.setAttribute("role", "menuitem");
+
+          const titleSpan = document.createElement("span");
+          titleSpan.className = "drop-article-title";
+          titleSpan.textContent = cleanTitle;
+
+          link.appendChild(titleSpan);
+
+          if (dateLabel) {
+            const dateSpan = document.createElement("span");
+            dateSpan.className = "drop-article-date";
+            dateSpan.textContent = dateLabel;
+            link.appendChild(dateSpan);
+          }
+
+          link.addEventListener("click", (e) => {
+            e.preventDefault();
+            closeAllDropdowns();
+            item.open = true;
+            item.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+
+          navListEl.appendChild(link);
+        });
+      }
+
+      sortButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          sortButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderChronological(btn.getAttribute("data-sort") || "desc");
+        });
+      });
+
+      renderChronological("desc");
+    })();
+
     // Lightbox φωτογραφιών ιατρείου
     (function initLightbox() {
       const imgs = Array.from(document.querySelectorAll("#clinicGallery img"));
@@ -1862,7 +2016,7 @@
     // Αναζήτηση & φίλτρο κατηγοριών στα Ιατρικά Άρθρα
     (function initArticlesFilter() {
       const searchInput = document.getElementById("articleSearch");
-      const pills = Array.from(document.querySelectorAll(".filter-pill"));
+      const pills = Array.from(document.querySelectorAll("#patient-info .filter-pill"));
       const articles = Array.from(document.querySelectorAll("#articlesList .article-item"));
       let activeCat = "all";
 
