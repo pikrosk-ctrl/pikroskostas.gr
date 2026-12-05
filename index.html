@@ -96,7 +96,7 @@
     .nav-menu {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
@@ -219,18 +219,9 @@
       margin-bottom: 4px;
     }
 
-    .hours-pop-status.is-open {
-      color: #fda4af;
-    }
-
-    .hours-pop-status.is-closed {
-      color: #fca5a5;
-    }
-
-    .hours-pop-sub {
-      color: #dfc2cb;
-      font-size: 0.8rem;
-    }
+    .hours-pop-status.is-open { color: #fda4af; }
+    .hours-pop-status.is-closed { color: #fca5a5; }
+    .hours-pop-sub { color: #dfc2cb; font-size: 0.8rem; }
 
     .nav-controls {
       display: flex;
@@ -296,15 +287,576 @@
       box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
     }
 
+    /* HERO */
+    .hero {
+      background: radial-gradient(circle at top, #5c0d24 0%, #240711 45%, #070305 85%);
+      color: #ffffff;
+      text-align: center;
+      padding: 64px 0 54px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 2.95rem);
+      line-height: 1.16;
+      max-width: 26ch;
+      margin: 0 auto 14px;
+      font-weight: 800;
+    }
+
+    .hero .subtitle {
+      font-size: 1.04rem;
+      color: #ead4dc;
+      max-width: 66ch;
+      margin: 0 auto;
+    }
+
+    /* ΕΝΟΤΗΤΕΣ & ΚΑΡΤΕΣ */
+    section.section-block {
+      padding: 44px 0;
+      scroll-margin-top: 76px;
+    }
+
+    [id] { scroll-margin-top: 115px; }
+
+    .sec-head { margin-bottom: 20px; }
+
+    .sec-head h2 {
+      font-size: 1.5rem;
+      margin-bottom: 4px;
+      color: var(--accent);
+    }
+
+    body.dark .sec-head h2 { color: var(--accent-bright); }
+
+    .sec-head p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-alt) 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    body.dark .card {
+      background: linear-gradient(165deg, #14090f 0%, #0b0508 100%);
+    }
+
+    .card h3 {
+      font-size: 1.14rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 12px;
+    }
+
+    .list-clean {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .list-clean li {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      border-radius: 8px;
+    }
+
+    body.dark .list-clean li { background: rgba(68, 12, 31, 0.22); }
+
+    /* ΔΙΑΔΡΑΣΤΙΚΗ ΠΡΟΕΤΟΙΜΑΣΙΑ ΕΞΕΤΑΣΕΩΝ (TABS) */
+    .prep-box {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .prep-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .prep-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .prep-tab {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .prep-tab.active,
+    .prep-tab:hover {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    body.dark .prep-tab.active,
+    body.dark .prep-tab:hover {
+      background: #881337;
+      color: #fff1f4;
+      border-color: var(--accent-bright);
+    }
+
+    .prep-panel {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    body.dark .prep-panel { background: rgba(68, 12, 31, 0.24); }
+
+    /* ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ */
+    .hours-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .hours-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .hours-badge.is-open {
+      background: rgba(22, 163, 74, 0.15);
+      color: #15803d;
+      border: 1px solid rgba(22, 163, 74, 0.35);
+    }
+
+    .hours-badge.is-closed {
+      background: rgba(136, 19, 55, 0.14);
+      color: #881337;
+      border: 1px solid rgba(136, 19, 55, 0.32);
+    }
+
+    body.dark .hours-badge.is-open { color: #4ade80; }
+
+    body.dark .hours-badge.is-closed {
+      color: #fda4af;
+      background: rgba(136, 19, 55, 0.32);
+      border-color: rgba(251, 113, 133, 0.38);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 0.92rem;
+    }
+
+    .hours-table tr { border-bottom: 1px solid var(--border); }
+    .hours-table tr:last-child { border-bottom: none; }
+    .hours-table td { padding: 10px 10px; }
+    .hours-table td:last-child { text-align: right; font-weight: 600; }
+
+    .hours-table tr.is-today {
+      background: var(--surface-alt);
+      font-weight: 700;
+    }
+
+    body.dark .hours-table tr.is-today { background: rgba(136, 19, 55, 0.25); }
+
+    .today-pill {
+      margin-left: 8px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    body.dark .today-pill {
+      background: #881337;
+      color: #ffe4e9;
+    }
+
+    /* ΣΥΛΛΟΓΗ ΦΩΤΟΓΡΑΦΙΩΝ + LIGHTBOX */
+    .clinic-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .clinic-gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+      cursor: zoom-in;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .clinic-gallery img:hover {
+      transform: scale(1.02);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 3, 5, 0.94);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 82vh;
+      border-radius: 12px;
+      border: 1px solid rgba(253, 164, 175, 0.3);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+    }
+
+    .lb-btn {
+      position: fixed;
+      background: rgba(43, 9, 20, 0.85);
+      color: #fff1f4;
+      border: 1px solid rgba(253, 164, 175, 0.35);
+      border-radius: 999px;
+      width: 44px;
+      height: 44px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-btn:hover { background: #881337; }
+    .lb-close { top: 18px; right: 20px; }
+    .lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
+
+    .lb-caption {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #ead4dc;
+      font-size: 0.88rem;
+      background: rgba(20, 5, 10, 0.8);
+      padding: 5px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(253, 164, 175, 0.2);
+    }
+
+    .clinic-video-wrap { margin-top: 20px; }
+
+    .clinic-video-wrap video {
+      width: 100%;
+      max-height: 480px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #000;
+      display: block;
+    }
+
+    /* ΑΝΑΖΗΤΗΣΗ & ΦΙΛΤΡΑ ΑΡΘΡΩΝ */
+    .articles-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 12px;
+      margin-bottom: 14px;
+    }
+
+    .article-search {
+      flex: 1 1 240px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-pill.active,
+    .filter-pill:hover {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    body.dark .filter-pill.active,
+    body.dark .filter-pill:hover {
+      background: #881337;
+      border-color: var(--accent-bright);
+    }
+
+    /* ΠΤΥΣΣΟΜΕΝΑ ΙΑΤΡΙΚΑ ΑΡΘΡΑ & FAQ */
+    .articles-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .article-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    body.dark .article-item { background: rgba(68, 12, 31, 0.22); }
+
+    .article-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .article-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 1.15rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    body.dark .article-item summary::after { color: var(--accent-bright); }
+    .article-item[open] summary::after { content: "−"; }
+
+    .article-item p {
+      margin-top: 10px;
+      margin-bottom: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* ΔΙΑΔΡΑΣΤΙΚΑ ΕΡΓΑΛΕΙΑ ΥΓΕΙΑΣ */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .tool-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    body.dark .tool-box { background: rgba(68, 12, 31, 0.22); }
+
+    .tool-box h4 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+
+    body.dark .tool-box h4 { color: var(--accent-bright); }
+
+    .tool-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .tool-input {
+      flex: 1 1 100px;
+      min-width: 90px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+      border: 0;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    body.dark .btn-accent {
+      background: #881337;
+      border: 1px solid rgba(253, 164, 175, 0.35);
+    }
+
+    .tool-result {
+      font-size: 0.88rem;
+      padding: 9px 11px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      display: none;
+    }
+
+    .tool-result.show { display: block; }
+
+    /* ΓΩΝΙΑ ΣΑΜΑΡΙΝΑ & ΑΕΛ */
+    .passions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .passion-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .passion-link {
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 7px;
+      background: var(--surface-alt);
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+
+    body.dark .passion-link {
+      background: rgba(68, 12, 31, 0.28);
+      color: var(--accent-bright);
+    }
+
+    .passion-link:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .legal-note {
+      margin-top: 10px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    /* BACK TO TOP & MOBILE QUICK BAR */
+    .back-to-top {
+      position: fixed;
+      right: 18px;
+      bottom: 20px;
+      z-index: 90;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: #240711;
+      color: #fff1f4;
+      border: 1px solid rgba(253, 164, 175, 0.35);
+      font-size: 1.1rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .back-to-top.show { display: inline-flex; }
+
+    .mobile-quick-bar {
+      display: none;
+    }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 22px 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    body.dark footer { background: #070305; }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
     /* ΔΙΟΡΘΩΣΗ ΕΜΦΑΝΙΣΗΣ ΣΕ ΚΙΝΗΤΑ */
     @media (max-width: 768px) {
-      .container {
-        padding: 0 14px;
-      }
-
-      .nav-inner {
-        gap: 8px;
-      }
+      body { padding-bottom: 58px; }
+      .container { padding: 0 14px; }
+      .nav-inner { gap: 8px; }
 
       .brand {
         font-size: 0.98rem;
@@ -358,303 +910,42 @@
         flex-wrap: wrap;
         gap: 4px 10px;
       }
-    }
 
-    /* ΚΕΝΤΡΑΡΙΣΜΕΝΟ HERO */
-    .hero {
-      background: radial-gradient(circle at top, #5c0d24 0%, #240711 45%, #070305 85%);
-      color: #ffffff;
-      text-align: center;
-      padding: 64px 0 54px;
-      border-bottom: 1px solid var(--border);
-    }
+      .back-to-top { bottom: 68px; right: 14px; }
 
-    .hero h1 {
-      font-size: clamp(2rem, 4.2vw, 2.95rem);
-      line-height: 1.16;
-      max-width: 26ch;
-      margin: 0 auto 14px;
-      font-weight: 800;
-    }
+      .mobile-quick-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 95;
+        background: linear-gradient(90deg, #070305 0%, #240711 50%, #070305 100%);
+        border-top: 1px solid rgba(253, 164, 175, 0.25);
+        padding: 8px 12px;
+      }
 
-    .hero .subtitle {
-      font-size: 1.04rem;
-      color: #ead4dc;
-      max-width: 66ch;
-      margin: 0 auto;
-    }
+      .mobile-quick-bar a {
+        text-align: center;
+        text-decoration: none;
+        font-size: 0.84rem;
+        font-weight: 700;
+        padding: 8px 10px;
+        border-radius: 8px;
+      }
 
-    /* ΕΝΟΤΗΤΕΣ */
-    section.section-block {
-      padding: 48px 0;
-      scroll-margin-top: 76px;
-    }
+      .mq-call {
+        background: #fff1f4;
+        color: #240610;
+      }
 
-    [id] {
-      scroll-margin-top: 115px;
-    }
-
-    .sec-head {
-      margin-bottom: 22px;
-    }
-
-    .sec-head h2 {
-      font-size: 1.5rem;
-      margin-bottom: 4px;
-      color: var(--accent);
-    }
-
-    body.dark .sec-head h2 {
-      color: var(--accent-bright);
-    }
-
-    .sec-head p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .card {
-      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-alt) 100%);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-      box-shadow: var(--shadow);
-    }
-
-    body.dark .card {
-      background: linear-gradient(165deg, #14090f 0%, #0b0508 100%);
-    }
-
-    .card h3 {
-      font-size: 1.12rem;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.94rem;
-      margin-bottom: 12px;
-    }
-
-    .list-clean {
-      list-style: none;
-      display: grid;
-      gap: 8px;
-      font-size: 0.9rem;
-    }
-
-    .list-clean li {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      padding: 9px 12px;
-      border-radius: 8px;
-    }
-
-    body.dark .list-clean li {
-      background: rgba(68, 12, 31, 0.22);
-    }
-
-    /* ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ */
-    .hours-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .hours-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 700;
-    }
-
-    .hours-badge.is-open {
-      background: rgba(22, 163, 74, 0.15);
-      color: #15803d;
-      border: 1px solid rgba(22, 163, 74, 0.35);
-    }
-
-    .hours-badge.is-closed {
-      background: rgba(136, 19, 55, 0.14);
-      color: #881337;
-      border: 1px solid rgba(136, 19, 55, 0.32);
-    }
-
-    body.dark .hours-badge.is-open {
-      color: #4ade80;
-    }
-
-    body.dark .hours-badge.is-closed {
-      color: #fda4af;
-      background: rgba(136, 19, 55, 0.32);
-      border-color: rgba(251, 113, 133, 0.38);
-    }
-
-    .hours-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 8px;
-      font-size: 0.92rem;
-    }
-
-    .hours-table tr {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hours-table tr:last-child {
-      border-bottom: none;
-    }
-
-    .hours-table td {
-      padding: 10px 10px;
-    }
-
-    .hours-table td:last-child {
-      text-align: right;
-      font-weight: 600;
-    }
-
-    .hours-table tr.is-today {
-      background: var(--surface-alt);
-      font-weight: 700;
-    }
-
-    body.dark .hours-table tr.is-today {
-      background: rgba(136, 19, 55, 0.25);
-    }
-
-    .today-pill {
-      margin-left: 8px;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    body.dark .today-pill {
-      background: #881337;
-      color: #ffe4e9;
-    }
-
-    /* ΣΥΛΛΟΓΗ ΦΩΤΟΓΡΑΦΙΩΝ & ΒΙΝΤΕΟ ΙΑΤΡΕΙΟΥ */
-    .clinic-gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .clinic-gallery img {
-      width: 100%;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      display: block;
-      transition: transform 0.2s ease;
-    }
-
-    .clinic-gallery img:hover {
-      transform: scale(1.02);
-    }
-
-    .clinic-video-wrap {
-      margin-top: 20px;
-    }
-
-    .clinic-video-wrap video {
-      width: 100%;
-      max-height: 480px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: #000;
-      display: block;
-    }
-
-    /* ΠΤΥΣΣΟΜΕΝΑ ΙΑΤΡΙΚΑ ΑΡΘΡΑ */
-    .articles-list {
-      display: grid;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .article-item {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
-    }
-
-    body.dark .article-item {
-      background: rgba(68, 12, 31, 0.22);
-    }
-
-    .article-item summary {
-      cursor: pointer;
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--text);
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .article-item summary::after {
-      content: "+";
-      color: var(--accent);
-      font-size: 1.15rem;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    body.dark .article-item summary::after {
-      color: var(--accent-bright);
-    }
-
-    .article-item[open] summary::after {
-      content: "−";
-    }
-
-    .article-item p {
-      margin-top: 10px;
-      margin-bottom: 0;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .legal-note {
-      margin-top: 10px;
-      font-size: 0.83rem;
-      color: var(--muted);
-    }
-
-    footer {
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      padding: 22px 0;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    body.dark footer {
-      background: #070305;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      .mq-map {
+        background: rgba(251, 113, 133, 0.16);
+        color: #fff1f4;
+        border: 1px solid rgba(253, 164, 175, 0.35);
+      }
     }
   </style>
 </head>
@@ -674,6 +965,8 @@
             <a href="#clinic-space" role="menuitem">Ο χώρος του ιατρείου</a>
             <a href="#services" role="menuitem">Διαγνωστικός Έλεγχος</a>
             <a href="#patient-info" role="menuitem">Ιατρικά άρθρα</a>
+            <a href="#health-tools" role="menuitem">Εργαλεία Υγείας (BMI &amp; Πίεση)</a>
+            <a href="#faq" role="menuitem">Συχνές Ερωτήσεις (FAQ)</a>
             <a href="#schedule" role="menuitem">Ωράριο λειτουργίας</a>
           </div>
         </div>
@@ -866,7 +1159,6 @@
           </div>
         </div>
 
-        <!-- ΚΟΥΜΠΙ ΩΡΑΡΙΟΥ ΑΝΑΜΕΣΑ ΣΤΗΝ ΕΠΙΚΟΙΝΩΝΙΑ ΚΑΙ ΤΟΝ ΧΑΡΤΗ -->
         <div class="dropdown" data-dropdown>
           <button id="navHoursBtn" class="btn-ghost drop-btn" type="button" aria-expanded="false">
             <span id="navHoursDot" class="status-dot closed"></span>
@@ -932,22 +1224,22 @@
         <div id="clinic-space" class="card" style="margin-top: 20px;">
           <h3>Ο χώρος του ιατρείου — Φωτογραφίες &amp; Βίντεο</h3>
           <p>
-            Παρουσίαση των χώρων υποδοχής, εξέτασης και διαγνωστικού εξοπλισμού στην Πατρόκλου 17 στη Λάρισα.
+            Παρουσίαση των χώρων υποδοχής, εξέτασης και διαγνωστικού εξοπλισμού στην Πατρόκλου 17 στη Λάρισα. Πατήστε σε οποιαδήποτε φωτογραφία για μεγέθυνση.
           </p>
 
-          <div class="clinic-gallery">
-            <img src="media/space-1.jpg" alt="Χώρος ιατρείου 1" loading="lazy">
-            <img src="media/space-2.jpg" alt="Χώρος ιατρείου 2" loading="lazy">
-            <img src="media/space-3.jpg" alt="Χώρος ιατρείου 3" loading="lazy">
-            <img src="media/space-4.jpg" alt="Χώρος ιατρείου 4" loading="lazy">
-            <img src="media/space-5.jpg" alt="Χώρος ιατρείου 5" loading="lazy">
-            <img src="media/space-6.jpg" alt="Χώρος ιατρείου 6" loading="lazy">
-            <img src="media/space-7.jpg" alt="Χώρος ιατρείου 7" loading="lazy">
-            <img src="media/space-8.jpg" alt="Χώρος ιατρείου 8" loading="lazy">
-            <img src="media/space-9.jpg" alt="Χώρος ιατρείου 9" loading="lazy">
-            <img src="media/space-10.jpg" alt="Χώρος ιατρείου 10" loading="lazy">
-            <img src="media/space-11.jpg" alt="Χώρος ιατρείου 11" loading="lazy">
-            <img src="media/space-12.jpg" alt="Χώρος ιατρείου 12" loading="lazy">
+          <div class="clinic-gallery" id="clinicGallery">
+            <img src="media/space-1.jpg" alt="Χώρος ιατρείου — Υποδοχή και αναμονή 1" loading="lazy">
+            <img src="media/space-2.jpg" alt="Χώρος ιατρείου — Υποδοχή και αναμονή 2" loading="lazy">
+            <img src="media/space-3.jpg" alt="Χώρος ιατρείου — Εξεταστήριο 1" loading="lazy">
+            <img src="media/space-4.jpg" alt="Χώρος ιατρείου — Εξεταστήριο 2" loading="lazy">
+            <img src="media/space-5.jpg" alt="Χώρος ιατρείου — Διαγνωστικός εξοπλισμός 1" loading="lazy">
+            <img src="media/space-6.jpg" alt="Χώρος ιατρείου — Διαγνωστικός εξοπλισμός 2" loading="lazy">
+            <img src="media/space-7.jpg" alt="Χώρος ιατρείου — Υπερηχογράφος καρδιάς" loading="lazy">
+            <img src="media/space-8.jpg" alt="Χώρος ιατρείου — Δοκιμασία κόπωσης" loading="lazy">
+            <img src="media/space-9.jpg" alt="Χώρος ιατρείου — Γραφείο ιατρού 1" loading="lazy">
+            <img src="media/space-10.jpg" alt="Χώρος ιατρείου — Γραφείο ιατρού 2" loading="lazy">
+            <img src="media/space-11.jpg" alt="Χώρος ιατρείου — Εσωτερικός χώρος 1" loading="lazy">
+            <img src="media/space-12.jpg" alt="Χώρος ιατρείου — Εσωτερικός χώρος 2" loading="lazy">
           </div>
 
           <div class="clinic-video-wrap">
@@ -991,20 +1283,41 @@
               ρύθμιση αρτηριακής υπέρτασης και δυσλιπιδαιμίας, καθώς και χορήγηση βεβαιώσεων άθλησης.
             </li>
           </ul>
-          <p class="legal-note">
-            Για τη δοκιμασία κόπωσης συνιστάται άνετη ένδυση, αθλητικά παπούτσια και αποφυγή βαριού γεύματος, καφέ ή καπνίσματος 2–3 ώρες πριν την εξέταση.
-          </p>
+
+          <!-- ΔΙΑΔΡΑΣΤΙΚΗ ΠΡΟΕΤΟΙΜΑΣΙΑ ΕΞΕΤΑΣΕΩΝ -->
+          <div class="prep-box">
+            <div class="prep-title">Οδηγίες Προετοιμασίας ανά Εξέταση (επιλέξτε εξέταση):</div>
+            <div class="prep-tabs" role="tablist">
+              <button type="button" class="prep-tab active" data-prep="stress">Δοκιμασία Κόπωσης</button>
+              <button type="button" class="prep-tab" data-prep="triplex">Triplex Καρδιάς &amp; ΗΚΓ</button>
+              <button type="button" class="prep-tab" data-prep="holter">Holter Ρυθμού</button>
+              <button type="button" class="prep-tab" data-prep="checkup">Πλήρες Check-up</button>
+            </div>
+            <div id="prepPanel" class="prep-panel">
+              <strong>Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.
+            </div>
+          </div>
         </article>
 
         <div id="patient-info" class="card" style="margin-top: 20px;">
           <h3>Ιατρικά Άρθρα</h3>
           <p>
-            Σύντομα ενημερωτικά κείμενα για την πρόληψη και την καθημερινή φροντίδα της καρδιάς.
-            Πατήστε σε κάθε τίτλο για να διαβάσετε περισσότερα.
+            Ενημερωτικά κείμενα για την πρόληψη, τις παθήσεις και την αντιμετώπιση επειγόντων περιστατικών.
+            Αναζητήστε θέμα ή φιλτράρετε ανά κατηγορία.
           </p>
 
-          <div class="articles-list">
-            <details class="article-item">
+          <!-- ΑΝΑΖΗΤΗΣΗ & ΦΙΛΤΡΑ ΑΡΘΡΩΝ -->
+          <div class="articles-toolbar">
+            <input id="articleSearch" class="article-search" type="search" placeholder="Αναζήτηση άρθρου (π.χ. πίεση, αορτή, έμφραγμα, διατροφή)..." aria-label="Αναζήτηση ιατρικών άρθρων">
+            <div class="filter-pills">
+              <button type="button" class="filter-pill active" data-cat="all">Όλα</button>
+              <button type="button" class="filter-pill" data-cat="prevention">Πρόληψη</button>
+              <button type="button" class="filter-pill" data-cat="emergencies">Επείγοντα &amp; Αορτή</button>
+            </div>
+          </div>
+
+          <div class="articles-list" id="articlesList">
+            <details class="article-item" data-category="prevention">
               <summary>Αρτηριακή Υπέρταση: Πώς να μετράτε σωστά την πίεση στο σπίτι</summary>
               <p>
                 Η μέτρηση πρέπει να γίνεται σε ήρεμο περιβάλλον, μετά από 5 λεπτά ανάπαυσης, σε καθιστή
@@ -1014,7 +1327,7 @@
               </p>
             </details>
 
-            <details class="article-item">
+            <details class="article-item" data-category="prevention">
               <summary>Πότε χρειάζεται προληπτικός καρδιολογικός έλεγχος</summary>
               <p>
                 Ένας βασικός προληπτικός έλεγχος συνιστάται σε όλους τους ενήλικες άνω των 40 ετών,
@@ -1023,7 +1336,7 @@
               </p>
             </details>
 
-            <details class="article-item">
+            <details class="article-item" data-category="prevention emergencies">
               <summary>Συμπτώματα που δεν πρέπει να αγνοείτε</summary>
               <p>
                 Πόνος, βάρος ή σφίξιμο στο στήθος (ιδίως στην προσπάθεια), ανεξήγητη δύσπνοια, έντονο
@@ -1032,7 +1345,7 @@
               </p>
             </details>
 
-            <details class="article-item">
+            <details class="article-item" data-category="prevention">
               <summary>Καρδιοπροστατευτική διατροφή &amp; καθημερινή άσκηση</summary>
               <p>
                 Η μεσογειακή διατροφή με περιορισμό του αλατιού και των κορεσμένων λιπαρών, σε συνδυασμό
@@ -1041,7 +1354,7 @@
               </p>
             </details>
 
-            <details class="article-item">
+            <details class="article-item" data-category="emergencies">
               <summary>Ανεύρυσμα Θωρακικής Αορτής: Διάγνωση, Παρακολούθηση και Αντιμετώπιση</summary>
               <p>
                 Το <strong>ανεύρυσμα της θωρακικής αορτής</strong> είναι η εντοπισμένη, μόνιμη διάταση του τοιχώματος
@@ -1086,7 +1399,7 @@
               </ul>
             </details>
 
-            <details class="article-item">
+            <details class="article-item" data-category="emergencies">
               <summary>Επείγοντα στην Καρδιολογία: Πώς αναγνωρίζονται, πώς διαγιγνώσκονται και πώς αντιμετωπίζονται</summary>
               <p>
                 Ορισμένες καρδιολογικές καταστάσεις απαιτούν <strong>άμεση ιατρική παρέμβαση (κλήση στο 166 ή 112)</strong>,
@@ -1150,6 +1463,72 @@
           </p>
         </div>
 
+        <!-- ΔΙΑΔΡΑΣΤΙΚΑ ΕΡΓΑΛΕΙΑ ΥΓΕΙΑΣ -->
+        <article id="health-tools" class="card" style="margin-top: 20px;">
+          <h3>Διαδραστικά Εργαλεία Αυτοελέγχου</h3>
+          <p>
+            Ενδεικτικοί υπολογισμοί για την καθημερινή ενημέρωση των ασθενών. Τα αποτελέσματα δεν αποτελούν ιατρική διάγνωση.
+          </p>
+
+          <div class="tools-grid">
+            <div class="tool-box">
+              <h4>1. Υπολογιστής Δείκτη Μάζας Σώματος (BMI)</h4>
+              <div class="tool-row">
+                <input id="bmiHeight" class="tool-input" type="number" min="100" max="240" placeholder="Ύψος (cm) π.χ. 175">
+                <input id="bmiWeight" class="tool-input" type="number" min="30" max="250" placeholder="Βάρος (kg) π.χ. 78">
+                <button id="calcBmiBtn" class="btn-accent" type="button">Υπολογισμός</button>
+              </div>
+              <div id="bmiResult" class="tool-result"></div>
+            </div>
+
+            <div class="tool-box">
+              <h4>2. Εκτίμηση Αρτηριακής Πίεσης (ESC)</h4>
+              <div class="tool-row">
+                <input id="bpSys" class="tool-input" type="number" min="60" max="260" placeholder="Συστολική (μεγάλη)">
+                <input id="bpDia" class="tool-input" type="number" min="40" max="160" placeholder="Διαστολική (μικρή)">
+                <button id="calcBpBtn" class="btn-accent" type="button">Αξιολόγηση</button>
+              </div>
+              <div id="bpResult" class="tool-result"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ΣΥΧΝΕΣ ΕΡΩΤΗΣΕΙΣ (FAQ) -->
+        <article id="faq" class="card" style="margin-top: 20px;">
+          <h3>Συχνές Ερωτήσεις (FAQ)</h3>
+          <p>Χρήσιμες πληροφορίες για την επίσκεψή σας στο ιατρείο.</p>
+
+          <div class="articles-list">
+            <details class="article-item">
+              <summary>Χρειάζεται προγραμματισμένο ραντεβού για εξέταση;</summary>
+              <p>
+                Ναι, η εξυπηρέτηση γίνεται κατόπιν τηλεφωνικού ραντεβού (2410 539420 ή 6974 054207) ώστε να αποφεύγεται η αναμονή και να αφιερώνεται ο απαραίτητος χρόνος σε κάθε ασθενή. Έκτακτα περιστατικά αξιολογούνται κατά προτεραιότητα κατόπιν τηλεφωνικής συνεννόησης.
+              </p>
+            </details>
+
+            <details class="article-item">
+              <summary>Τι να έχω μαζί μου στην πρώτη επίσκεψη;</summary>
+              <p>
+                Καλό είναι να έχετε μαζί σας τον ΑΜΚΑ σας, πρόσφατες αιματολογικές ή βιοχημικές εξετάσεις, προηγούμενα ηλεκτροκαρδιογραφήματα ή υπερηχογραφήματα καρδιάς, καθώς και τη λίστα των φαρμάκων που λαμβάνετε καθημερινά.
+              </p>
+            </details>
+
+            <details class="article-item">
+              <summary>Πόσο διαρκεί ένας πλήρης καρδιολογικός έλεγχος;</summary>
+              <p>
+                Η κλινική εξέταση μαζί με το ηλεκτροκαρδιογράφημα και το έγχρωμο Triplex καρδιάς διαρκούν συνήθως περίπου 30–40 λεπτά. Εάν περιλαμβάνεται και δοκιμασία κόπωσης, υπολογίστε συνολικά περίπου 45–60 λεπτά.
+              </p>
+            </details>
+
+            <details class="article-item">
+              <summary>Πραγματοποιείται ηλεκτρονική συνταγογράφηση φαρμάκων και εξετάσεων;</summary>
+              <p>
+                Ναι, στο ιατρείο εκδίδονται κανονικά ηλεκτρονικές συνταγές φαρμάκων και παραπεμπτικά διαγνωστικών εξετάσεων μέσω του συστήματος ΗΔΙΚΑ / ΕΟΠΥΥ.
+              </p>
+            </details>
+          </div>
+        </article>
+
         <!-- ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ ΛΕΙΤΟΥΡΓΙΑΣ (ΩΡΑ ΕΛΛΑΔΑΣ: Europe/Athens) -->
         <article id="schedule" class="card" style="margin-top: 20px;">
           <div class="hours-header">
@@ -1172,17 +1551,71 @@
       </div>
     </section>
 
-    <section id="contact" class="section-block">
+    <!-- ΞΕΧΩΡΙΣΤΗ ΓΩΝΙΑ ΑΓΑΠΗΣ: ΣΑΜΑΡΙΝΑ & ΑΕΛ -->
+    <section id="passions" class="section-block" style="padding-top: 0;">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Ξεχωριστή Γωνιά Αγάπης</h2>
+                  
+        </div>
+
+        <div class="passions-grid">
+          <article class="card">
+            <h3>Σαμαρίνα Πίνδου (1.450 μ.)</h3>
+            <p>
+              Το ψηλότερο κεφαλοχώρι της Ελλάδας στις πλαγιές του Σμόλικα, τόπος ριζών, παράδοσης και καθαρού βουνίσιου αέρα. Παρακολούθηση ζωντανών μετεωρολογικών δεδομένων από τον τοπικό σταθμό <strong>ISAMAR38</strong>.
+            </p>
+            <div class="passion-links">
+              <a class="passion-link" href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">🌡️ Live Σταθμός ISAMAR38</a>
+              <a class="passion-link" href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer">📷 Live Κάμερες</a>
+              <a class="passion-link" href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer">📰 Νέα Σαμαρίνας</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Α.Ε.Λ. — Αθλητική Ένωση Λάρισας</h3>
+            <p>
+              Η «Βασίλισσα του Κάμπου», σύμβολο της Λάρισας και μοναδική επαρχιακή ομάδα που κατέκτησε το Πρωτάθλημα Ελλάδας (1988) και δύο Κύπελλα Ελλάδας (1985, 2007).
+            </p>
+            <div class="passion-links">
+              <a class="passion-link" href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer">🐴 ΠΑΕ ΑΕΛ</a>
+              <a class="passion-link" href="https://www.aelole.gr/" target="_blank" rel="noopener noreferrer">⚽ AEL Ole</a>
+              <a class="passion-link" href="https://el.wikipedia.org/wiki/%CE%91.%CE%95.%CE%9B._(%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD)" target="_blank" rel="noopener noreferrer">📜 Ιστορικό Αρχείο</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block" style="padding-top: 0;">
       <div class="container">
         <div class="card">
           <h3>Στοιχεία Επικοινωνίας</h3>
           <p>
-            Διεύθυνση: Πατρόκλου 17, Λάρισα 412 23 • Σταθερό: 2410539420 • Κινητό: 6974054207 • Email: pikrosk@gmail.com
+            Διεύθυνση: Πατρόκλου 17, Λάρισα 412 23 • Σταθερό: <a href="tel:2410539420" style="color: inherit;">2410539420</a> • Κινητό: <a href="tel:6974054207" style="color: inherit;">6974054207</a> • Email: <a href="mailto:pikrosk@gmail.com" style="color: inherit;">pikrosk@gmail.com</a>
           </p>
         </div>
       </div>
     </section>
   </main>
+
+  <!-- LIGHTBOX ΠΡΟΒΟΛΗΣ ΦΩΤΟΓΡΑΦΙΩΝ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Προβολή φωτογραφίας">
+    <button id="lbClose" class="lb-btn lb-close" type="button" aria-label="Κλείσιμο">✕</button>
+    <button id="lbPrev" class="lb-btn lb-prev" type="button" aria-label="Προηγούμενη">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button id="lbNext" class="lb-btn lb-next" type="button" aria-label="Επόμενη">›</button>
+    <div id="lbCaption" class="lb-caption"></div>
+  </div>
+
+  <!-- ΚΟΥΜΠΙ ΕΠΙΣΤΡΟΦΗΣ ΣΤΗΝ ΚΟΡΥΦΗ -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Επιστροφή στην κορυφή">↑</button>
+
+  <!-- ΜΠΑΡΑ ΓΡΗΓΟΡΗΣ ΕΠΙΚΟΙΝΩΝΙΑΣ ΣΕ ΚΙΝΗΤΑ -->
+  <div class="mobile-quick-bar">
+    <a class="mq-call" href="tel:2410539420">📞 Κλήση Ιατρείου</a>
+    <a class="mq-map" href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">📍 Οδηγίες Χάρτη</a>
+  </div>
 
   <footer>
     <div class="container footer-inner">
@@ -1260,9 +1693,7 @@
         closeAllDropdowns(dd);
         dd.classList.toggle("open", willOpen);
         btn.setAttribute("aria-expanded", String(willOpen));
-        if (willOpen) {
-          positionMobileMenu(dd);
-        }
+        if (willOpen) positionMobileMenu(dd);
       });
     });
 
@@ -1272,9 +1703,146 @@
     });
 
     document.addEventListener("click", () => closeAllDropdowns());
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeAllDropdowns();
+
+    // Lightbox φωτογραφιών ιατρείου
+    (function initLightbox() {
+      const imgs = Array.from(document.querySelectorAll("#clinicGallery img"));
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbCaption = document.getElementById("lbCaption");
+      let currentIdx = 0;
+
+      if (!imgs.length || !lb || !lbImg) return;
+
+      function showPhoto(idx) {
+        currentIdx = (idx + imgs.length) % imgs.length;
+        lbImg.src = imgs[currentIdx].src;
+        lbImg.alt = imgs[currentIdx].alt;
+        if (lbCaption) {
+          lbCaption.textContent = `${imgs[currentIdx].alt} (${currentIdx + 1} / ${imgs.length})`;
+        }
+        lb.classList.add("open");
+      }
+
+      imgs.forEach((img, idx) => {
+        img.addEventListener("click", () => showPhoto(idx));
+      });
+
+      document.getElementById("lbClose")?.addEventListener("click", () => lb.classList.remove("open"));
+      document.getElementById("lbPrev")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx - 1); });
+      document.getElementById("lbNext")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx + 1); });
+      lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("open"); });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeAllDropdowns();
+          lb.classList.remove("open");
+        } else if (lb.classList.contains("open") && e.key === "ArrowLeft") {
+          showPhoto(currentIdx - 1);
+        } else if (lb.classList.contains("open") && e.key === "ArrowRight") {
+          showPhoto(currentIdx + 1);
+        }
+      });
+    })();
+
+    // Καρτέλες προετοιμασίας εξετάσεων
+    (function initPrepTabs() {
+      const texts = {
+        stress: "<strong>Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.",
+        triplex: "<strong>Έγχρωμο Triplex Καρδιάς &amp; ΗΚΓ:</strong> Δεν απαιτείται νηστεία ή ιδιαίτερη προετοιμασία. Λαμβάνετε κανονικά τα φάρμακά σας και προτιμήστε άνετα ρούχα που αφαιρούνται εύκολα από τη μέση και πάνω.",
+        holter: "<strong>Holter Ρυθμού (24ωρο / 48ωρο):</strong> Κάντε μπάνιο πριν την τοποθέτηση της συσκευής, καθώς κατά τη διάρκεια της καταγραφής δεν επιτρέπεται να βραχεί το μηχάνημα. Φορέστε άνετη, φαρδιά μπλούζα.",
+        checkup: "<strong>Πλήρες Καρδιολογικό Check-up:</strong> Φέρτε μαζί σας πρόσφατες εξετάσεις αίματος (χοληστερίνη, σάκχαρο, κρεατινίνη, θυρεοειδή) και τη λίστα των φαρμάκων σας."
+      };
+
+      const tabs = Array.from(document.querySelectorAll(".prep-tab"));
+      const panel = document.getElementById("prepPanel");
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          const key = tab.getAttribute("data-prep");
+          if (panel && texts[key]) panel.innerHTML = texts[key];
+        });
+      });
+    })();
+
+    // Αναζήτηση & φίλτρο κατηγοριών στα Ιατρικά Άρθρα
+    (function initArticlesFilter() {
+      const searchInput = document.getElementById("articleSearch");
+      const pills = Array.from(document.querySelectorAll(".filter-pill"));
+      const articles = Array.from(document.querySelectorAll("#articlesList .article-item"));
+      let activeCat = "all";
+
+      function filterArticles() {
+        const q = (searchInput?.value || "").trim().toLowerCase();
+        articles.forEach((item) => {
+          const cats = item.getAttribute("data-category") || "";
+          const text = item.textContent.toLowerCase();
+          const matchCat = activeCat === "all" || cats.includes(activeCat);
+          const matchText = !q || text.includes(q);
+          item.style.display = matchCat && matchText ? "" : "none";
+        });
+      }
+
+      searchInput?.addEventListener("input", filterArticles);
+      pills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+          pills.forEach((p) => p.classList.remove("active"));
+          pill.classList.add("active");
+          activeCat = pill.getAttribute("data-cat") || "all";
+          filterArticles();
+        });
+      });
+    })();
+
+    // Υπολογιστής BMI & Εκτίμησης Πίεσης
+    document.getElementById("calcBmiBtn")?.addEventListener("click", () => {
+      const h = Number(document.getElementById("bmiHeight")?.value);
+      const w = Number(document.getElementById("bmiWeight")?.value);
+      const out = document.getElementById("bmiResult");
+      if (!out) return;
+      if (!h || !w || h < 100 || h > 240 || w < 30 || w > 250) {
+        out.innerHTML = "Παρακαλώ εισάγετε έγκυρο ύψος (cm) και βάρος (kg).";
+        out.classList.add("show");
+        return;
+      }
+      const bmi = w / ((h / 100) * (h / 100));
+      let cat = "Φυσιολογικό βάρος";
+      if (bmi < 18.5) cat = "Ελλιποβαρής";
+      else if (bmi >= 25 && bmi < 30) cat = "Υπέρβαρος";
+      else if (bmi >= 30) cat = "Παχυσαρκία";
+      out.innerHTML = `<strong>BMI: ${bmi.toFixed(1)} kg/m²</strong> — Κατηγορία: <strong>${cat}</strong>.`;
+      out.classList.add("show");
     });
+
+    document.getElementById("calcBpBtn")?.addEventListener("click", () => {
+      const sys = Number(document.getElementById("bpSys")?.value);
+      const dia = Number(document.getElementById("bpDia")?.value);
+      const out = document.getElementById("bpResult");
+      if (!out) return;
+      if (!sys || !dia || sys < 60 || dia < 40) {
+        out.innerHTML = "Παρακαλώ εισάγετε έγκυρες τιμές συστολικής και διαστολικής πίεσης.";
+        out.classList.add("show");
+        return;
+      }
+      let status = "";
+      if (sys < 90 || dia < 60) status = "Χαμηλή αρτηριακή πίεση (Υπόταση)";
+      else if (sys < 120 && dia < 70) status = "Μη αυξημένη / Βέλτιστη αρτηριακή πίεση";
+      else if (sys < 140 && dia < 90) status = "Αυξημένη αρτηριακή πίεση (Απαιτεί παρακολούθηση)";
+      else if (sys >= 180 || dia >= 110) status = "Πολύ υψηλή πίεση — Επικοινωνήστε άμεσα με ιατρό";
+      else status = "Εύρος Αρτηριακής Υπέρτασης — Συνιστάται καρδιολογική εκτίμηση";
+
+      out.innerHTML = `<strong>${sys}/${dia} mmHg:</strong> ${status}.`;
+      out.classList.add("show");
+    });
+
+    // Κουμπί επιστροφής στην κορυφή
+    const backTopBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      if (!backTopBtn) return;
+      backTopBtn.classList.toggle("show", window.scrollY > 450);
+    }, { passive: true });
+    backTopBtn?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
     // Δυναμικό ωράριο με ώρα Ελλάδας (Europe/Athens)
     (function initAthensHours() {
