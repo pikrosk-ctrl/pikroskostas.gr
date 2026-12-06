@@ -12,11 +12,10 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="el_GR">
   <meta property="og:site_name" content="pikroskostas.gr">
-  <meta property="og:title" content="Καρδιολογικό Ιατρείο — Κωνσταντίνος Ν. Πικρός | Λάρισα">
-  <meta property="og:description" content="Πλήρης καρδιολογικός έλεγχος, ηλεκτροκαρδιογράφημα, triplex καρδιάς, δοκιμασία κόπωσης και Holter ρυθμού στην Πατρόκλου 17, Λάρισα.">
+  <meta property="og:title" content="pikroskostas.gr — Καρδιολογικό ιατρείο Κωνσταντίνος Ν. Πικρός">
+  <meta property="og:description" content="Καρδιολογικό ιατρείο Κωνσταντίνου Ν. Πικρού στη Λάρισα. Πλήρης καρδιολογικός έλεγχος, ηλεκτροκαρδιογράφημα, triplex καρδιάς, δοκιμασία κόπωσης και Holter ρυθμού.">
   <meta property="og:url" content="https://pikroskostas.gr/">
   <meta property="og:image" content="https://pikroskostas.gr/media/space-1.jpg">
-
   <!-- Schema.org MedicalClinic (Τοπικό SEO & Google) -->
   <script type="application/ld+json">
   {
@@ -62,7 +61,6 @@
     ]
   }
   </script>
-
   <style>
     :root {
       --bg: #faf7f8;
@@ -182,9 +180,7 @@
       background: rgba(251, 113, 133, 0.12);
     }
 
-    .dropdown {
-      position: relative;
-    }
+    .dropdown { position: relative; }
 
     .drop-menu {
       display: none;
@@ -259,9 +255,7 @@
       color: #ffffff;
     }
 
-    .drop-menu a:hover .drop-article-title {
-      color: var(--accent-bright);
-    }
+    .drop-menu a:hover .drop-article-title { color: var(--accent-bright); }
 
     .drop-article-date {
       font-size: 0.75rem;
@@ -368,8 +362,12 @@
       border-bottom: 1px solid var(--border);
     }
 
+    .hero.hero-sub {
+      padding: 44px 0 38px;
+    }
+
     .hero h1 {
-      font-size: clamp(2rem, 4.2vw, 2.95rem);
+      font-size: clamp(1.85rem, 4vw, 2.85rem);
       line-height: 1.16;
       max-width: 26ch;
       margin: 0 auto 14px;
@@ -377,10 +375,30 @@
     }
 
     .hero .subtitle {
-      font-size: 1.04rem;
+      font-size: 1.02rem;
       color: #ead4dc;
       max-width: 66ch;
       margin: 0 auto;
+    }
+
+    .breadcrumb-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 14px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(253, 164, 175, 0.3);
+      color: #fff1f4;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .breadcrumb-back:hover {
+      background: rgba(251, 113, 133, 0.22);
+      color: var(--accent-bright);
     }
 
     /* ΕΝΟΤΗΤΕΣ & ΚΑΡΤΕΣ */
@@ -444,6 +462,48 @@
     }
 
     body.dark .list-clean li { background: rgba(68, 12, 31, 0.22); }
+
+    /* ΚΑΡΤΕΣ-ΣΥΝΔΕΣΜΟΙ ΓΙΑ ΥΠΟΣΕΛΙΔΕΣ ΣΤΗΝ ΑΡΧΙΚΗ */
+    .subpages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .subpage-teaser {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+      border: 0;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      align-self: flex-start;
+    }
+
+    .btn-accent:hover {
+      opacity: 0.92;
+    }
+
+    body.dark .btn-accent {
+      background: #881337;
+      border: 1px solid rgba(253, 164, 175, 0.35);
+    }
 
     /* ΔΙΑΔΡΑΣΤΙΚΗ ΠΡΟΕΤΟΙΜΑΣΙΑ ΕΞΕΤΑΣΕΩΝ (TABS) */
     .prep-box {
@@ -818,23 +878,6 @@
       font-size: 0.9rem;
     }
 
-    .btn-accent {
-      background: var(--accent);
-      color: #ffffff;
-      border: 0;
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 700;
-      padding: 8px 14px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    body.dark .btn-accent {
-      background: #881337;
-      border: 1px solid rgba(253, 164, 175, 0.35);
-    }
-
     .tool-result {
       font-size: 0.88rem;
       padding: 9px 11px;
@@ -911,9 +954,7 @@
 
     .back-to-top.show { display: inline-flex; }
 
-    .mobile-quick-bar {
-      display: none;
-    }
+    .mobile-quick-bar { display: none; }
 
     footer {
       background: var(--surface);
@@ -1037,14 +1078,14 @@
       <nav class="nav-menu" aria-label="Κύρια πλοήγηση">
         <!-- ΙΑΤΡΕΙΟ ΜΕ ΥΠΟΜΕΝΟΥ -->
         <div class="dropdown" data-dropdown>
-          <button class="drop-btn" type="button" aria-expanded="false">
+          <button class="drop-btn active" type="button" aria-expanded="false">
             Ιατρείο ▾
           </button>
           <div class="drop-menu" role="menu">
             <a href="#clinic" role="menuitem">Βιογραφικό σημείωμα</a>
             <a href="#clinic-space" role="menuitem">Ο χώρος του ιατρείου</a>
             <a href="#services" role="menuitem">Διαγνωστικός Έλεγχος</a>
-            <a href="#patient-info" role="menuitem">Ιατρικά άρθρα</a>
+            <a href="iatrika-arthra.html" role="menuitem">Ιατρικά άρθρα (Σελίδα)</a>
             <a href="#health-tools" role="menuitem">Εργαλεία Υγείας (BMI &amp; Πίεση)</a>
             <a href="#faq" role="menuitem">Συχνές Ερωτήσεις (FAQ)</a>
             <a href="#schedule" role="menuitem">Ωράριο λειτουργίας</a>
@@ -1058,9 +1099,14 @@
           </button>
           <div class="drop-menu" role="menu">
             <div class="drop-group-label">Χρονολογική λίστα άρθρων</div>
-            <div id="generalNavList"></div>
+            <div id="generalNavList">
+              <a href="genika.html#gen-2026-12-05-kalosorisma" role="menuitem">
+                <span class="drop-article-title">Καλώς ήρθατε στο pikroskostas.gr</span>
+                <span class="drop-article-date">05/12/2026</span>
+              </a>
+            </div>
             <div class="drop-divider" role="separator"></div>
-            <a href="#general-speaking" role="menuitem">
+            <a href="genika.html" role="menuitem">
               <span>Όλα τα κείμενα της ενότητας</span>
               <span class="contact-meta">→</span>
             </a>
@@ -1119,54 +1165,26 @@
           </button>
           <div class="drop-menu" role="menu">
             <div class="drop-group-label">Ελληνικοί Οργανισμοί &amp; Εταιρείες</div>
-            <a href="https://www.hcs.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Ελληνική Καρδιολογική Εταιρεία (ΕΚΕ)
-            </a>
-            <a href="https://www.elikar.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Ελληνικό Ίδρυμα Καρδιολογίας (ΕΛ.Ι.ΚΑΡ.)
-            </a>
-            <a href="https://eody.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Εθνικός Οργανισμός Δημόσιας Υγείας (ΕΟΔΥ)
-            </a>
-            <a href="https://www.eof.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Εθνικός Οργανισμός Φαρμάκων (ΕΟΦ)
-            </a>
-            <a href="https://www.moh.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Υπουργείο Υγείας
-            </a>
+            <a href="https://www.hcs.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ελληνική Καρδιολογική Εταιρεία (ΕΚΕ)</a>
+            <a href="https://www.elikar.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ελληνικό Ίδρυμα Καρδιολογίας (ΕΛ.Ι.ΚΑΡ.)</a>
+            <a href="https://eody.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Εθνικός Οργανισμός Δημόσιας Υγείας (ΕΟΔΥ)</a>
+            <a href="https://www.eof.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Εθνικός Οργανισμός Φαρμάκων (ΕΟΦ)</a>
+            <a href="https://www.moh.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Υπουργείο Υγείας</a>
 
             <div class="drop-divider" role="separator"></div>
             <div class="drop-group-label">Ελληνικά Ιατρικά Portals</div>
-            <a href="https://www.iatronet.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Iatronet.gr
-            </a>
-            <a href="https://www.onmed.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Onmed.gr
-            </a>
-            <a href="https://www.healthreport.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              HealthReport.gr
-            </a>
-            <a href="https://www.ygeiamou.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Ygeiamou.gr
-            </a>
+            <a href="https://www.iatronet.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Iatronet.gr</a>
+            <a href="https://www.onmed.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Onmed.gr</a>
+            <a href="https://www.healthreport.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">HealthReport.gr</a>
+            <a href="https://www.ygeiamou.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ygeiamou.gr</a>
 
             <div class="drop-divider" role="separator"></div>
             <div class="drop-group-label">Διεθνείς Οργανισμοί &amp; Βάσεις</div>
-            <a href="https://www.escardio.org/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              European Society of Cardiology (ESC)
-            </a>
-            <a href="https://www.heart.org/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              American Heart Association (AHA)
-            </a>
-            <a href="https://www.mayoclinic.org/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Mayo Clinic
-            </a>
-            <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              World Health Organization (WHO)
-            </a>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              PubMed (NIH)
-            </a>
+            <a href="https://www.escardio.org/" target="_blank" rel="noopener noreferrer" role="menuitem">European Society of Cardiology (ESC)</a>
+            <a href="https://www.heart.org/" target="_blank" rel="noopener noreferrer" role="menuitem">American Heart Association (AHA)</a>
+            <a href="https://www.mayoclinic.org/" target="_blank" rel="noopener noreferrer" role="menuitem">Mayo Clinic</a>
+            <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer" role="menuitem">World Health Organization (WHO)</a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" role="menuitem">PubMed (NIH)</a>
           </div>
         </div>
 
@@ -1177,42 +1195,22 @@
           </button>
           <div class="drop-menu" role="menu">
             <div class="drop-group-label">Υγεία &amp; Φαρμακεία — Ν. Λάρισας</div>
-            <a href="https://www.dypethessaly.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              5η Υ.ΠΕ. Θεσσαλίας &amp; Στερεάς Ελλάδας
-            </a>
-            <a href="https://civil.dypethessaly.gr/hospitals/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Νοσοκομεία &amp; Εφημερίες (5η Υ.ΠΕ.)
-            </a>
-            <a href="http://www.ghl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Γενικό Νοσοκομείο Λάρισας (ΓΝΛ)
-            </a>
-            <a href="https://www.uhl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Πανεπιστημιακό Νοσοκομείο Λάρισας (ΠΓΝΛ)
-            </a>
-            <a href="https://www.isli.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Ιατρικός Σύλλογος Λάρισας
-            </a>
-            <a href="https://larisa.efhmeries.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Εφημερίες Φαρμακείων Λάρισας
-            </a>
+            <a href="https://www.dypethessaly.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">5η Υ.ΠΕ. Θεσσαλίας &amp; Στερεάς Ελλάδας</a>
+            <a href="https://civil.dypethessaly.gr/hospitals/" target="_blank" rel="noopener noreferrer" role="menuitem">Νοσοκομεία &amp; Εφημερίες (5η Υ.ΠΕ.)</a>
+            <a href="http://www.ghl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Γενικό Νοσομείο Λάρισας (ΓΝΛ)</a>
+            <a href="https://www.uhl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Πανεπιστημιακό Νοσοκομείο Λάρισας (ΠΓΝΛ)</a>
+            <a href="https://www.isli.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ιατρικός Σύλλογος Λάρισας</a>
+            <a href="https://larisa.efhmeries.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Εφημερίες Φαρμακείων Λάρισας</a>
 
             <div class="drop-divider" role="separator"></div>
             <div class="drop-group-label">Ενημέρωση &amp; Δήμοι</div>
-            <a href="https://www.larissa.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Δήμος Λαρισαίων
-            </a>
-            <a href="https://www.tirnavos.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Δήμος Τυρνάβου
-            </a>
-            <a href="https://www.elassona.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Δήμος Ελασσόνας
-            </a>
+            <a href="https://www.larissa.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Δήμος Λαρισαίων</a>
+            <a href="https://www.tirnavos.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Δήμος Τυρνάβου</a>
+            <a href="https://www.elassona.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Δήμος Ελασσόνας</a>
 
             <div class="drop-divider" role="separator"></div>
             <div class="drop-group-label">Ασφάλεια &amp; Πολιτική Προστασία</div>
-            <a href="https://www.thessaly.gov.gr/enimerosi/Civilprotect" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Πολιτική Προστασία — Περιφέρεια Θεσσαλίας
-            </a>
+            <a href="https://www.thessaly.gov.gr/enimerosi/Civilprotect" target="_blank" rel="noopener noreferrer" role="menuitem">Πολιτική Προστασία — Περιφέρεια Θεσσαλίας</a>
 
             <div class="drop-divider" role="separator"></div>
             <div class="drop-group-label">Εργαλεία &amp; Υπηρεσίες</div>
@@ -1234,19 +1232,15 @@
               <span>📞 Σταθερό</span>
               <span class="contact-meta">2410539420</span>
             </a>
-
             <a href="tel:6974054207" role="menuitem">
               <span>📱 Κινητό</span>
               <span class="contact-meta">6974054207</span>
             </a>
-
             <a href="mailto:pikrosk@gmail.com" role="menuitem">
               <span>✉️ Email</span>
               <span class="contact-meta">pikrosk@gmail.com</span>
             </a>
-
             <div class="drop-divider" role="separator"></div>
-
             <a href="https://www.facebook.com/pikroskostas/" target="_blank" rel="noopener noreferrer" role="menuitem">
               <span>Facebook</span>
               <span class="contact-meta">/pikroskostas</span>
@@ -1290,7 +1284,6 @@
       </div>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="container">
@@ -1398,249 +1391,27 @@
           </div>
         </article>
 
-        <div id="patient-info" class="card" style="margin-top: 20px;">
-          <h3>Ιατρικά Άρθρα</h3>
-          <p>
-            Ενημερωτικά κείμενα για την πρόληψη, τις παθήσεις και την αντιμετώπιση επειγόντων περιστατικών.
-            Αναζητήστε θέμα ή φιλτράρετε ανά κατηγορία.
-          </p>
-
-          <!-- ΑΝΑΖΗΤΗΣΗ & ΦΙΛΤΡΑ ΑΡΘΡΩΝ -->
-          <div class="articles-toolbar">
-            <input id="articleSearch" class="article-search" type="search" placeholder="Αναζήτηση άρθρου (π.χ. πίεση, αορτή, έμφραγμα, παιδιά, διατροφή)..." aria-label="Αναζήτηση ιατρικών άρθρων">
-            <div class="filter-pills">
-              <button type="button" class="filter-pill active" data-cat="all">Όλα</button>
-              <button type="button" class="filter-pill" data-cat="prevention">Πρόληψη</button>
-              <button type="button" class="filter-pill" data-cat="emergencies">Επείγοντα &amp; Αορτή</button>
+        <!-- ΣΥΝΔΕΣΜΟΙ ΠΡΟΣ ΤΙΣ ΥΠΟΣΕΛΙΔΕΣ ΑΡΘΡΩΝ -->
+        <div class="subpages-grid">
+          <article class="card subpage-teaser">
+            <div>
+              <h3>Ιατρικά Άρθρα</h3>
+              <p>
+                Ενημερωτικά κείμενα για την αρτηριακή υπέρταση, τον προαθλητικό έλεγχο στα παιδιά, το ανεύρυσμα θωρακικής αορτής και τα επείγοντα στην καρδιολογία.
+              </p>
             </div>
-          </div>
+            <a class="btn-accent" href="iatrika-arthra.html">Ανάγνωση Ιατρικών Άρθρων →</a>
+          </article>
 
-          <div class="articles-list" id="articlesList">
-            <details class="article-item" data-category="prevention">
-              <summary>Αρτηριακή Υπέρταση: Πώς να μετράτε σωστά την πίεση στο σπίτι</summary>
+          <article class="card subpage-teaser">
+            <div>
+              <h3>Γενικά μιλώντας...</h3>
               <p>
-                Η μέτρηση πρέπει να γίνεται σε ήρεμο περιβάλλον, μετά από 5 λεπτά ανάπαυσης, σε καθιστή
-                θέση με την πλάτη στηριγμένη και το χέρι στο ύψος της καρδιάς. Αποφύγετε καφέ, κάπνισμα
-                και άσκηση 30 λεπτά πριν. Συνιστώνται δύο μετρήσεις με διαφορά 1–2 λεπτών και καταγραφή
-                του μέσου όρου.
+                Κείμενα, σκέψεις και σημειώσεις επί παντός επιστητού, δημοσιευμένα σε τακτικά ή άτακτα χρονικά διαστήματα.
               </p>
-            </details>
-
-            <details class="article-item" data-category="prevention">
-              <summary>Πότε χρειάζεται προληπτικός καρδιολογικός έλεγχος</summary>
-              <p>
-                Ένας βασικός προληπτικός έλεγχος συνιστάται σε όλους τους ενήλικες άνω των 40 ετών,
-                καθώς και νωρίτερα εάν υπάρχει οικογενειακό ιστορικό καρδιοπάθειας, αυξημένη χοληστερίνη,
-                σακχαρώδης διαβήτης, υπέρταση, κάπνισμα ή έναρξη έντονης αθλητικής δραστηριότητας.
-              </p>
-            </details>
-
-            <details class="article-item" data-category="prevention">
-              <summary>Προαθλητικός Έλεγχος στα Παιδιά: Τι Χρειάζεται και Πότε Γίνεται</summary>
-              <p>
-                Ο προαθλητικός καρδιολογικός έλεγχος αποτελεί βασικό βήμα πρόληψης πριν ένα παιδί ή έφηβος
-                ξεκινήσει οργανωμένη άθληση, σύλλογο ή εντατικότερη σωματική δραστηριότητα, αλλά και σε τακτική
-                βάση όσο μεγαλώνει και αυξάνεται η ένταση της άσκησης. Στόχος είναι να διασφαλιστεί ότι
-                συμμετέχει με ασφάλεια και να εντοπιστούν έγκαιρα τυχόν συγγενείς ή επίκτητες καρδιαγγειακές
-                ιδιαιτερότητες.
-              </p>
-              <ul class="list-clean" style="margin-top: 10px;">
-                <li>
-                  <strong>Τι περιλαμβάνει συνήθως η εκτίμηση:</strong><br>
-                  Λήψη αναλυτικού ατομικού και οικογενειακού ιστορικού, κλινική εξέταση (ακρόαση καρδιάς για
-                  εκτίμηση τυχόν φυσημάτων, συμπεριλαμβανομένων των αθώων/λειτουργικών φυσημάτων της παιδικής
-                  ηλικίας, έλεγχος σφίξεων και αρτηριακής πίεσης), <strong>ηλεκτροκαρδιογράφημα (ΗΚΓ) ηρεμίας</strong>
-                  και, όπου κρίνεται σκόπιμο από το ιστορικό, την κλινική εικόνα ή το ΗΚΓ,
-                  <strong>υπερηχοκαρδιογράφημα (Triplex καρδιάς)</strong>.
-                </li>
-                <li>
-                  <strong>Συμπτώματα που χρειάζονται άμεση καρδιολογική αξιολόγηση:</strong><br>
-                  Ζάλη, σκοτοδίνη, τάση λιποθυμίας ή επεισόδιο συγκοπής, πόνος, βάρος ή σφίξιμο στο στήθος,
-                  δυσκολία στην αναπνοή ή κόπωση δυσανάλογη με την άσκηση, καθώς και έντονο αίσθημα παλμών
-                  ή ακανόνιστοι χτύποι κατά την άσκηση ή αμέσως μετά από αυτή.
-                </li>
-                <li>
-                  <strong>Πρακτικές συμβουλές για τους γονείς:</strong><br>
-                  Μην ανησυχείτε προκαταβολικά για ένα φύσημα καθώς πολλά παιδικά φυσήματα είναι αθώα,
-                  κρατήστε ενημερωμένο τον ιατρικό φάκελο του παιδιού (προηγούμενα ΗΚΓ ή γνωματεύσεις),
-                  ενημερώστε τον ιατρό αν αλλάξει το άθλημα ή η ένταση των προπονήσεων και σημειώστε ότι τα
-                  εργαλεία αυτοελέγχου (BMI / πίεση) της σελίδας αφορούν ενήλικες.
-                </li>
-              </ul>
-            </details>
-
-            <details class="article-item" data-category="prevention emergencies">
-              <summary>Συμπτώματα που δεν πρέπει να αγνοείτε</summary>
-              <p>
-                Πόνος, βάρος ή σφίξιμο στο στήθος (ιδίως στην προσπάθεια), ανεξήγητη δύσπνοια, έντονο
-                αίσθημα παλμών, ζάλη ή λιποθυμικό επεισόδιο απαιτούν άμεση ιατρική αξιολόγηση. Σε οξεία
-                και έντονα συμπτώματα απευθυνθείτε αμέσως σε επείγουσα ιατρική βοήθεια.
-              </p>
-            </details>
-
-            <details class="article-item" data-category="prevention">
-              <summary>Καρδιοπροστατευτική διατροφή &amp; καθημερινή άσκηση</summary>
-              <p>
-                Η μεσογειακή διατροφή με περιορισμό του αλατιού και των κορεσμένων λιπαρών, σε συνδυασμό
-                με τουλάχιστον 150 λεπτά μέτριας αερόβιας άσκησης την εβδομάδα (π.χ. γρήγορο περπάτημα),
-                μειώνουν σημαντικά τον καρδιαγγειακό κίνδυνο και βελτιώνουν την αρτηριακή πίεση.
-              </p>
-            </details>
-
-            <details class="article-item" data-category="emergencies">
-              <summary>Ανεύρυσμα Θωρακικής Αορτής: Διάγνωση, Παρακολούθηση και Αντιμετώπιση</summary>
-              <p>
-                Το <strong>ανεύρυσμα της θωρακικής αορτής</strong> είναι η εντοπισμένη, μόνιμη διάταση του τοιχώματος
-                της αορτής μέσα στον θώρακα (ανιούσα αορτή, αορτικό τόξο ή κατιούσα θωρακική αορτή) σε διάμετρο
-                μεγαλύτερη κατά τουλάχιστον 50% από τη φυσιολογική (συνήθως &gt; 4,0–4,5 cm). Στη μεγάλη πλειονότητα
-                των περιπτώσεων εξελίσσεται <strong>σιωπηλά χωρίς συμπτώματα</strong> και ανακαλύπτεται τυχαία
-                σε καρδιολογικό υπέρηχο ή αξονική τομογραφία.
-              </p>
-              <ul class="list-clean" style="margin-top: 10px;">
-                <li>
-                  <strong>Αίτια &amp; Παράγοντες Κινδύνου:</strong><br>
-                  Η χρόνια αρτηριακή υπέρταση, η αθηροσκλήρωση, το κάπνισμα, η προχωρημένη ηλικία, η δίπτυχη αορτική βαλβίδα
-                  (συγγενής παραλλαγή που συνοδεύεται συχνά από αορτοπάθεια), καθώς και κληρονομικά σύνδρομα συνδετικού ιστού
-                  (όπως τα σύνδρομα Marfan, Loeys-Dietz ή Ehlers-Danlos) ή οικογενειακό ιστορικό ανευρύσματος/διαχωρισμού αορτής.
-                </li>
-                <li>
-                  <strong>Πιθανά Συμπτώματα (όταν το ανεύρυσμα μεγαλώσει):</strong><br>
-                  Βύθιος πόνος στο στήθος ή ανάμεσα στις ωμοπλάτες, βράγχος φωνής (από πίεση του παλίνδρομου λαρυγγικού νεύρου),
-                  επίμονος βήχας, δύσπνοια ή δυσκολία στην κατάποση. Ο <em>αιφνίδιος, έντονος «σχιστικός» πόνος</em> αποτελεί
-                  σημείο οξέος αορτικού διαχωρισμού και απαιτεί άμεση διακομιδή στο νοσοκομείο (166 / 112).
-                </li>
-                <li>
-                  <strong>Διάγνωση &amp; Απεικόνιση:</strong><br>
-                  Το <strong>διαθωρακικό υπερηχογράφημα καρδιάς (Triplex)</strong> ελέγχει αξιόπιστα την αορτική ρίζα και την ανιούσα αορτή,
-                  ενώ η <strong>αξονική αγγειογραφία θώρακος (CTA)</strong> ή η μαγνητική αγγειογραφία (MRA) χαρτογραφούν με ακρίβεια χιλιοστού
-                  ολόκληρη τη θωρακική αορτή και τον ρυθμό αύξησης της διαμέτρου της.
-                </li>
-                <li>
-                  <strong>Συντηρητική Αντιμετώπιση &amp; Καθημερινότητα:</strong><br>
-                  <em>1. Αυστηρή ρύθμιση αρτηριακής πίεσης:</em> Στόχος συνήθως &lt; 130/80 mmHg, κατά προτίμηση με β-αποκλειστές ή ανταγωνιστές υποδοχέων αγγειοτενσίνης (π.χ. λοσαρτάνη).<br>
-                  <em>2. Διακοπή καπνίσματος &amp; έλεγχος λιπιδίων:</em> Πλήρης διακοπή καπνίσματος και χορήγηση στατινών όπου υπάρχει αθηρωμάτωση.<br>
-                  <em>3. Άσκηση με ασφάλεια:</em> Επιτρέπεται η ήπια έως μέτρια αερόβια άσκηση (περπάτημα, στατικό ποδήλατο), ενώ <strong>αποφεύγεται η άρση μεγάλων βαρών</strong> και η έντονη ισομετρική προσπάθεια που προκαλούν απότομες αιχμές πίεσης.<br>
-                  <em>4. Τακτική παρακολούθηση &amp; οικογενειακός έλεγχος:</em> Επανέλεγχος κάθε 6–12 μήνες ανάλογα με το μέγεθος, καθώς και προληπτικό Triplex στους συγγενείς πρώτου βαθμού.
-                </li>
-                <li>
-                  <strong>Πότε ενδείκνυται Επεμβατική / Χειρουργική Αποκατάσταση:</strong><br>
-                  Σύμφωνα με τις κατευθυντήριες οδηγίες της Ευρωπαϊκής Καρδιολογικής Εταιρείας (ESC), προγραμματισμένη αποκατάσταση
-                  (ανοικτή χειρουργική αντικατάσταση με συνθετικό μόσχευμα ή ενδαγγειακή αποκατάσταση TEVAR στην κατιούσα αορτή)
-                  εξετάζεται γενικά όταν η διάμετρος φτάσει τα <strong>5,5 cm</strong> (ή νωρίτερα, στα <strong>4,5–5,0 cm</strong>, σε ασθενείς με σύνδρομο Marfan,
-                  δίπτυχη αορτική βαλβίδα με επιβαρυντικούς παράγοντες, ταχεία αύξηση &gt; 0,3–0,5 cm/έτος ή ταυτόχρονη ένδειξη χειρουργείου αορτικής βαλβίδας).
-                </li>
-              </ul>
-            </details>
-
-            <details class="article-item" data-category="emergencies">
-              <summary>Επείγοντα στην Καρδιολογία: Πώς αναγνωρίζονται, πώς διαγιγνώσκονται και πώς αντιμετωπίζονται</summary>
-              <p>
-                Ορισμένες καρδιολογικές καταστάσεις απαιτούν <strong>άμεση ιατρική παρέμβαση (κλήση στο 166 ή 112)</strong>,
-                καθώς ο χρόνος είναι καθοριστικός για τη διάσωση του μυοκαρδίου και της ζωής του ασθενούς:
-              </p>
-              <ul class="list-clean" style="margin-top: 10px;">
-                <li>
-                  <strong>Οξύ Έμφραγμα του Μυοκαρδίου (Οξύ Στεφανιαίο Σύνδρομο):</strong><br>
-                  <em>Συμπτώματα:</em> Έντονος πόνος, πίεση, βάρος ή κάψιμο στο κέντρο του θώρακα που διαρκεί πάνω από 10–15 λεπτά και μπορεί να αντανακλά στον αριστερό ώμο/χέρι, τον λαιμό, την κάτω γνάθο ή την πλάτη, συχνά με κρύο ιδρώτα, ναυτία ή δύσπνοια.<br>
-                  <em>Διάγνωση:</em> Ηλεκτροκαρδιογράφημα 12 απαγωγών (ΗΚΓ), καρδιακοί βιοδείκτες στο αίμα (τροπονίνη υψηλής ευαισθησίας) και υπερηχογράφημα καρδιάς (Triplex).<br>
-                  <em>Αντιμετώπιση:</em> Άμεση διακομιδή με ασθενοφόρο, χορήγηση αντιαιμοπεταλιακής αγωγής (ασπιρίνη) και επείγουσα επαναιμάτωση (πρωτογενής αγγειοπλαστική / στεφανιογραφία ή θρομβόλυση).
-                </li>
-                <li>
-                  <strong>Οξύ Πνευμονικό Οίδημα (Οξεία Απορρύθμιση Καρδιακής Ανεπάρκειας):</strong><br>
-                  <em>Συμπτώματα:</em> Αιφνίδια, έντονη δύσπνοια (ιδίως στην κατάκλιση — ορθόπνοια), αίσθημα πνιγμού, ταχύπνοια, βήχας (ενίοτε με αφρώδη ροζ πτύελα) και ανησυχία.<br>
-                  <em>Διάγνωση:</em> Κλινική εξέταση (ακρόαση πνευμόνων, οξυμετρία), ΗΚΓ, Triplex καρδιάς, ακτινογραφία θώρακος και μέτρηση νατριουρητικών πεπτιδίων (BNP / NT-proBNP).<br>
-                  <em>Αντιμετώπιση:</em> Καθιστή θέση του ασθενούς, χορήγηση οξυγόνου (ή μη επεμβατικού αερισμού), ενδοφλέβια διουρητικά και αγγειοδιασταλτικά φάρμακα για άμεση αποσυμφόρηση.
-                </li>
-                <li>
-                  <strong>Κακοήθεις Αρρυθμίες &amp; Συγκοπτικό Επεισόδιο (Κοιλιακή Ταχυκαρδία / Μαρμαρυγή / Πλήρης Κολποκοιλιακός Αποκλεισμός):</strong><br>
-                  <em>Συμπτώματα:</em> Ξαφνική απώλεια συνείδησης (λιποθυμία χωρίς προειδοποίηση), έντονο αίσθημα ταχύτατων ή ακανόνιστων παλμών, ζάλη, θόλωση όρασης ή καρδιακή ανακοπή.<br>
-                  <em>Διάγνωση:</em> ΗΚΓ, συνεχής παρακολούθηση ρυθμού (monitor), αιματολογικός έλεγχος ηλεκτρολυτών και υπερηχογράφημα καρδιάς.<br>
-                  <em>Αντιμετώπιση:</em> Σε απώλεια σφυγμού/αναπνοής: άμεση έναρξη Καρδιοπνευμονικής Αναζωογόνησης (ΚΑΡΠΑ) και χρήση Αυτόματου Εξωτερικού Απινιδωτή (AED). Νοσοκομειακά: ηλεκτρική ανάταξη, αντιαρρυθμικά φάρμακα ή τοποθέτηση προσωρινού/μόνιμου βηματοδότη ή απινιδωτή (ICD).
-                </li>
-                <li>
-                  <strong>Οξύς Διαχωρισμός Θωρακικής Αορτής:</strong><br>
-                  <em>Συμπτώματα:</em> Αιφνίδιος, εξαιρετικά οξύς («σχιστικός») πόνος στο στήθος ή ανάμεσα στις ωμοπλάτες που φτάνει αμέσως στη μέγιστη έντασή του, ενίοτε με διαφορά πίεσης στα δύο χέρια.<br>
-                  <em>Διάγνωση:</em> Επείγουσα αξονική αγγειογραφία θώρακος (CTA) και διοισοφάγειο/διαθωρακικό Triplex καρδιάς.<br>
-                  <em>Αντιμετώπιση:</em> Άμεσος αυστηρός έλεγχος αρτηριακής πίεσης και καρδιακής συχνότητας ενδοφλεβίως και επείγουσα καρδιοχειρουργική ή ενδαγγειακή αποκατάσταση.
-                </li>
-                <li>
-                  <strong>Οξεία Πνευμονική Εμβολή:</strong><br>
-                  <em>Συμπτώματα:</em> Ξαφνική ανεξήγητη δύσπνοια, πλευριτικός πόνος στον θώρακα (επιδεινώνεται στην εισπνοή), ταχυκαρδία, αιμόπτυση ή προηγούμενο οίδημα/πόνος στη γάμπα.<br>
-                  <em>Διάγνωση:</em> Αξονική αγγειογραφία πνευμονικών αρτηριών (CTPA), D-dimers αίματος, Triplex καρδιάς και φλεβών κάτω άκρων.<br>
-                  <em>Αντιμετώπιση:</em> Άμεση έναρξη αντιπηκτικής αγωγής (ηπαρίνη χαμηλού μοριακού βάρους ή νεότερα αντιπηκτικά) και, σε βαριές περιπτώσεις με υπόταση, θρομβόλυση.
-                </li>
-                <li>
-                  <strong>Υπερτασική Επείγουσα Κατάσταση (Hypertensive Emergency):</strong><br>
-                  <em>Συμπτώματα:</em> Πολύ υψηλή αρτηριακή πίεση (συνήθως &gt; 180/120 mmHg) που συνοδεύεται από συμπτώματα βλάβης οργάνων-στόχων (θωρακικό άλγος, δύσπνοια, έντονος πονοκέφαλος, διαταραχές όρασης ή νευρολογικά ελλείμματα).<br>
-                  <em>Διάγνωση:</em> Μέτρηση πίεσης και στα δύο άκρα, ΗΚΓ, βυθοσκόπηση, εξετάσεις νεφρικής λειτουργίας/τροπονίνης και απεικονιστικός έλεγχος κατά περίπτωση.<br>
-                  <em>Αντιμετώπιση:</em> Ελεγχόμενη, σταδιακή μείωση της αρτηριακής πίεσης με ενδοφλέβια αντιυπερτασικά φάρμακα σε νοσοκομειακό περιβάλλον (αποφεύγεται η απότομη πτώση στο σπίτι).
-                </li>
-                <li>
-                  <strong>Καρδιακός Επιπωματισμός (Οξεία Περικαρδιακή Συλλογή):</strong><br>
-                  <em>Συμπτώματα:</em> Προοδευτική ή αιφνίδια δύσπνοια, υπόταση, ταχυκαρδία, διάταση φλεβών του τραχήλου και αίσθημα λιποθυμίας.<br>
-                  <em>Διάγνωση:</em> Διαθωρακικό υπερηχογράφημα καρδιάς (Triplex) που αποκαλύπτει μεγάλη συλλογή υγρού στο περικάρδιο με πίεση των καρδιακών κοιλοτήτων.<br>
-                  <em>Αντιμετώπιση:</em> Επείγουσα περικαρδιοκέντηση (παροχέτευση του υγρού υπό υπερηχογραφική καθοδήγηση) και αντιμετώπιση της υποκείμενης αιτίας.
-                </li>
-              </ul>
-              <p style="margin-top: 10px;">
-                <strong>Τι να κάνετε μέχρι να φτάσει βοήθεια:</strong> Καλέστε αμέσως το <strong>166 (ΕΚΑΒ)</strong> ή το <strong>112</strong>,
-                μην οδηγήσετε οι ίδιοι, παραμείνετε σε ήρεμη καθιστή ή ημικαθιστή θέση (εκτός αν υπάρχει λιποθυμική τάση οπότε ξαπλώστε με ανυψωμένα πόδια)
-                και μην λάβετε φάρμακα χωρίς ιατρική οδηγία.
-              </p>
-            </details>
-          </div>
-
-          <p class="legal-note">
-            Το περιεχόμενο έχει αποκλειστικά ενημερωτικό χαρακτήρα και δεν υποκαθιστά την ιατρική εξέταση.
-            Παρακαλούμε μην αποστέλλετε ιατρικά ιστορικά, εξετάσεις ή προσωπικά δεδομένα υγείας σε απλά μηνύματα.
-          </p>
-        </div>
-
-        <!-- ΓΕΝΙΚΑ ΜΙΛΩΝΤΑΣ... -->
-        <div id="general-speaking" class="card" style="margin-top: 20px;">
-          <div class="hours-header">
-            <h3>Γενικά μιλώντας...</h3>
-            <div class="filter-pills">
-              <button type="button" class="filter-pill active" data-sort="desc">Νεότερα πρώτα</button>
-              <button type="button" class="filter-pill" data-sort="asc">Παλαιότερα πρώτα</button>
             </div>
-          </div>
-          <p>
-            Κείμενα, σκέψεις και σημειώσεις επί παντός επιστητού, δημοσιευμένα σε τακτικά ή άτακτα χρονικά διαστήματα.
-          </p>
-
-          <div class="articles-list" id="generalSpeakingList">
-            <details id="gen-2026-12-05-kalosorisma" class="article-item" data-category="general" data-date="2026-12-05">
-              <summary>
-                <span>Καλώς ήρθατε στο pikroskostas.gr <span class="article-meta-badge">05/12/2026</span></span>
-              </summary>
-              <p>
-                Το pikroskostas.gr δημιουργήθηκε ως ένα απλό, γρήγορο και καθαρό σημείο ενημέρωσης και επικοινωνίας για το καρδιολογικό ιατρείο στη Λάρισα — χωρίς βαριά συστήματα και περιττή πολυπλοκότητα.
-              </p>
-              <p>
-                Εδώ θα βρείτε άμεσα τα στοιχεία επικοινωνίας, το ωράριο λειτουργίας, οδηγίες για τις εξετάσεις και ενημερωτικά κείμενα για την καρδιά, με ξεκάθαρο όριο ανάμεσα στην ενημέρωση και την απαραίτητη ιατρική εξέταση.
-              </p>
-              <p>
-                Παράλληλα, η σελίδα κρατά ζωντανά όσα αγαπώ: τη Σαμαρίνα και την ΑΕΛ, ενώ αυτή η ενότητα ανοίγει χώρο για σκέψεις και σημειώσεις «γενικά μιλώντας», όποτε υπάρχει αφορμή.
-              </p>
-            </details>
-
-            <!-- ΠΡΟΤΥΠΟ ΝΕΟΥ ΚΕΙΜΕΝΟΥ: Αντιγράψτε αυτό το <details> μπλοκ για κάθε νέο άρθρο -->
-            <!--
-            <details id="gen-YYYY-MM-DD-titlos" class="article-item" data-category="general" data-date="YYYY-MM-DD">
-              <summary>
-                <span>[Τίτλος κειμένου] <span class="article-meta-badge">[ΗΗ/ΜΜ/ΕΕΕΕ]</span></span>
-              </summary>
-              <p>[Εισαγωγική παράγραφος.]</p>
-              <p>[Κύριο μέρος.]</p>
-              <p>[Καταληκτική σκέψη.]</p>
-            </details>
-            -->
-          </div>
-
-          <p class="legal-note">
-            Τα κείμενα αυτής της ενότητας εκφράζουν προσωπικές σκέψεις και γενική ενημέρωση και δεν αποτελούν ιατρική οδηγία.
-          </p>
+            <a class="btn-accent" href="genika.html">Μετάβαση στην ενότητα →</a>
+          </article>
         </div>
 
         <!-- ΔΙΑΔΡΑΣΤΙΚΑ ΕΡΓΑΛΕΙΑ ΥΓΕΙΑΣ -->
@@ -1787,7 +1558,6 @@
     <button id="lbNext" class="lb-btn lb-next" type="button" aria-label="Επόμενη">›</button>
     <div id="lbCaption" class="lb-caption"></div>
   </div>
-
   <!-- ΚΟΥΜΠΙ ΕΠΙΣΤΡΟΦΗΣ ΣΤΗΝ ΚΟΡΥΦΗ -->
   <button id="backToTop" class="back-to-top" type="button" aria-label="Επιστροφή στην κορυφή">↑</button>
 
@@ -1883,215 +1653,8 @@
     });
 
     document.addEventListener("click", () => closeAllDropdowns());
-
-    // Χρονολογική ταξινόμηση & υπομενού «Γενικά μιλώντας...»
-    (function initGeneralSpeaking() {
-      const listEl = document.getElementById("generalSpeakingList");
-      const navListEl = document.getElementById("generalNavList");
-      const sortButtons = Array.from(document.querySelectorAll("#general-speaking [data-sort]"));
-      if (!listEl || !navListEl) return;
-
-      function formatGreekDate(isoDate) {
-        if (!isoDate) return "";
-        const parts = isoDate.split("-");
-        if (parts.length !== 3) return isoDate;
-        return `${parts[2]}/${parts[1]}/${parts[0]}`;
-      }
-
-      function renderChronological(order = "desc") {
-        const items = Array.from(listEl.querySelectorAll(".article-item"));
-        items.sort((a, b) => {
-          const da = a.getAttribute("data-date") || "0000-00-00";
-          const db = b.getAttribute("data-date") || "0000-00-00";
-          return order === "desc" ? db.localeCompare(da) : da.localeCompare(db);
-        });
-
-        listEl.innerHTML = "";
-        navListEl.innerHTML = "";
-
-        items.forEach((item, index) => {
-          if (!item.id) {
-            item.id = `gen-item-${index + 1}`;
-          }
-          listEl.appendChild(item);
-
-          const summarySpan = item.querySelector("summary > span");
-          const fullTitleText = summarySpan ? summarySpan.textContent.trim() : `Κείμενο ${index + 1}`;
-          const badgeEl = summarySpan?.querySelector(".article-meta-badge");
-          const dateLabel = badgeEl ? badgeEl.textContent.trim() : formatGreekDate(item.getAttribute("data-date"));
-          const cleanTitle = badgeEl
-            ? fullTitleText.replace(badgeEl.textContent, "").trim()
-            : fullTitleText;
-
-          const link = document.createElement("a");
-          link.href = `#${item.id}`;
-          link.setAttribute("role", "menuitem");
-
-          const titleSpan = document.createElement("span");
-          titleSpan.className = "drop-article-title";
-          titleSpan.textContent = cleanTitle;
-
-          link.appendChild(titleSpan);
-
-          if (dateLabel) {
-            const dateSpan = document.createElement("span");
-            dateSpan.className = "drop-article-date";
-            dateSpan.textContent = dateLabel;
-            link.appendChild(dateSpan);
-          }
-
-          link.addEventListener("click", (e) => {
-            e.preventDefault();
-            closeAllDropdowns();
-            item.open = true;
-            item.scrollIntoView({ behavior: "smooth", block: "start" });
-          });
-
-          navListEl.appendChild(link);
-        });
-      }
-
-      sortButtons.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          sortButtons.forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-          renderChronological(btn.getAttribute("data-sort") || "desc");
-        });
-      });
-
-      renderChronological("desc");
-    })();
-
-    // Lightbox φωτογραφιών ιατρείου
-    (function initLightbox() {
-      const imgs = Array.from(document.querySelectorAll("#clinicGallery img"));
-      const lb = document.getElementById("lightbox");
-      const lbImg = document.getElementById("lbImg");
-      const lbCaption = document.getElementById("lbCaption");
-      let currentIdx = 0;
-
-      if (!imgs.length || !lb || !lbImg) return;
-
-      function showPhoto(idx) {
-        currentIdx = (idx + imgs.length) % imgs.length;
-        lbImg.src = imgs[currentIdx].src;
-        lbImg.alt = imgs[currentIdx].alt;
-        if (lbCaption) {
-          lbCaption.textContent = `${imgs[currentIdx].alt} (${currentIdx + 1} / ${imgs.length})`;
-        }
-        lb.classList.add("open");
-      }
-
-      imgs.forEach((img, idx) => {
-        img.addEventListener("click", () => showPhoto(idx));
-      });
-
-      document.getElementById("lbClose")?.addEventListener("click", () => lb.classList.remove("open"));
-      document.getElementById("lbPrev")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx - 1); });
-      document.getElementById("lbNext")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx + 1); });
-      lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("open"); });
-
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") {
-          closeAllDropdowns();
-          lb.classList.remove("open");
-        } else if (lb.classList.contains("open") && e.key === "ArrowLeft") {
-          showPhoto(currentIdx - 1);
-        } else if (lb.classList.contains("open") && e.key === "ArrowRight") {
-          showPhoto(currentIdx + 1);
-        }
-      });
-    })();
-
-    // Καρτέλες προετοιμασίας εξετάσεων
-    (function initPrepTabs() {
-      const texts = {
-        stress: "<strong>Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.",
-        triplex: "<strong>Έγχρωμο Triplex Καρδιάς &amp; ΗΚΓ:</strong> Δεν απαιτείται νηστεία ή ιδιαίτερη προετοιμασία. Λαμβάνετε κανονικά τα φάρμακά σας και προτιμήστε άνετα ρούχα που αφαιρούνται εύκολα από τη μέση και πάνω.",
-        holter: "<strong>Holter Ρυθμού (24ωρο / 48ωρο):</strong> Κάντε μπάνιο πριν την τοποθέτηση της συσκευής, καθώς κατά τη διάρκεια της καταγραφής δεν επιτρέπεται να βραχεί το μηχάνημα. Φορέστε άνετη, φαρδιά μπλούζα.",
-        checkup: "<strong>Πλήρες Καρδιολογικό Check-up:</strong> Φέρτε μαζί σας πρόσφατες εξετάσεις αίματος (χοληστερίνη, σάκχαρο, κρεατινίνη, θυρεοειδή) και τη λίστα των φαρμάκων σας."
-      };
-
-      const tabs = Array.from(document.querySelectorAll(".prep-tab"));
-      const panel = document.getElementById("prepPanel");
-      tabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          tabs.forEach((t) => t.classList.remove("active"));
-          tab.classList.add("active");
-          const key = tab.getAttribute("data-prep");
-          if (panel && texts[key]) panel.innerHTML = texts[key];
-        });
-      });
-    })();
-
-    // Αναζήτηση & φίλτρο κατηγοριών στα Ιατρικά Άρθρα
-    (function initArticlesFilter() {
-      const searchInput = document.getElementById("articleSearch");
-      const pills = Array.from(document.querySelectorAll("#patient-info .filter-pill"));
-      const articles = Array.from(document.querySelectorAll("#articlesList .article-item"));
-      let activeCat = "all";
-
-      function filterArticles() {
-        const q = (searchInput?.value || "").trim().toLowerCase();
-        articles.forEach((item) => {
-          const cats = item.getAttribute("data-category") || "";
-          const text = item.textContent.toLowerCase();
-          const matchCat = activeCat === "all" || cats.includes(activeCat);
-          const matchText = !q || text.includes(q);
-          item.style.display = matchCat && matchText ? "" : "none";
-        });
-      }
-
-      searchInput?.addEventListener("input", filterArticles);
-      pills.forEach((pill) => {
-        pill.addEventListener("click", () => {
-          pills.forEach((p) => p.classList.remove("active"));
-          pill.classList.add("active");
-          activeCat = pill.getAttribute("data-cat") || "all";
-          filterArticles();
-        });
-      });
-    })();
-
-    // Υπολογιστής BMI & Εκτίμησης Πίεσης
-    document.getElementById("calcBmiBtn")?.addEventListener("click", () => {
-      const h = Number(document.getElementById("bmiHeight")?.value);
-      const w = Number(document.getElementById("bmiWeight")?.value);
-      const out = document.getElementById("bmiResult");
-      if (!out) return;
-      if (!h || !w || h < 100 || h > 240 || w < 30 || w > 250) {
-        out.innerHTML = "Παρακαλώ εισάγετε έγκυρο ύψος (cm) και βάρος (kg).";
-        out.classList.add("show");
-        return;
-      }
-      const bmi = w / ((h / 100) * (h / 100));
-      let cat = "Φυσιολογικό βάρος";
-      if (bmi < 18.5) cat = "Ελλιποβαρής";
-      else if (bmi >= 25 && bmi < 30) cat = "Υπέρβαρος";
-      else if (bmi >= 30) cat = "Παχυσαρκία";
-      out.innerHTML = `<strong>BMI: ${bmi.toFixed(1)} kg/m²</strong> — Κατηγορία: <strong>${cat}</strong>.`;
-      out.classList.add("show");
-    });
-
-    document.getElementById("calcBpBtn")?.addEventListener("click", () => {
-      const sys = Number(document.getElementById("bpSys")?.value);
-      const dia = Number(document.getElementById("bpDia")?.value);
-      const out = document.getElementById("bpResult");
-      if (!out) return;
-      if (!sys || !dia || sys < 60 || dia < 40) {
-        out.innerHTML = "Παρακαλώ εισάγετε έγκυρες τιμές συστολικής και διαστολικής πίεσης.";
-        out.classList.add("show");
-        return;
-      }
-      let status = "";
-      if (sys < 90 || dia < 60) status = "Χαμηλή αρτηριακή πίεση (Υπόταση)";
-      else if (sys < 120 && dia < 70) status = "Μη αυξημένη / Βέλτιστη αρτηριακή πίεση";
-      else if (sys < 140 && dia < 90) status = "Αυξημένη αρτηριακή πίεση (Απαιτεί παρακολούθηση)";
-      else if (sys >= 180 || dia >= 110) status = "Πολύ υψηλή πίεση — Επικοινωνήστε άμεσα με ιατρό";
-      else status = "Εύρος Αρτηριακής Υπέρτασης — Συνιστάται καρδιολογική εκτίμηση";
-
-      out.innerHTML = `<strong>${sys}/${dia} mmHg:</strong> ${status}.`;
-      out.classList.add("show");
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllDropdowns();
     });
 
     // Κουμπί επιστροφής στην κορυφή
@@ -2148,40 +1711,43 @@
       function updateHoursUI() {
         const { today, currentMinutes } = getAthensTimeInfo(new Date());
         const tbody = document.getElementById("scheduleBody");
-        if (!tbody) return;
 
-        tbody.innerHTML = "";
         let isOpen = false;
         let closesAt = null;
 
-        schedule.forEach((item) => {
-          const tr = document.createElement("tr");
-          if (item.day === today) {
-            tr.classList.add("is-today");
-            item.intervals.forEach(([start, end]) => {
-              if (currentMinutes >= start && currentMinutes < end) {
-                isOpen = true;
-                closesAt = end;
-              }
-            });
-          }
+        const todayEntry = schedule.find((d) => d.day === today);
+        if (todayEntry) {
+          todayEntry.intervals.forEach(([start, end]) => {
+            if (currentMinutes >= start && currentMinutes < end) {
+              isOpen = true;
+              closesAt = end;
+            }
+          });
+        }
 
-          const tdDay = document.createElement("td");
-          tdDay.textContent = item.name;
-          if (item.day === today) {
-            const pill = document.createElement("span");
-            pill.className = "today-pill";
-            pill.textContent = "Σήμερα";
-            tdDay.appendChild(pill);
-          }
+        if (tbody) {
+          tbody.innerHTML = "";
+          schedule.forEach((item) => {
+            const tr = document.createElement("tr");
+            if (item.day === today) tr.classList.add("is-today");
 
-          const tdHours = document.createElement("td");
-          tdHours.textContent = item.label;
+            const tdDay = document.createElement("td");
+            tdDay.textContent = item.name;
+            if (item.day === today) {
+              const pill = document.createElement("span");
+              pill.className = "today-pill";
+              pill.textContent = "Σήμερα";
+              tdDay.appendChild(pill);
+            }
 
-          tr.appendChild(tdDay);
-          tr.appendChild(tdHours);
-          tbody.appendChild(tr);
-        });
+            const tdHours = document.createElement("td");
+            tdHours.textContent = item.label;
+
+            tr.appendChild(tdDay);
+            tr.appendChild(tdHours);
+            tbody.appendChild(tr);
+          });
+        }
 
         function getNextOpeningMessage() {
           for (let offset = 0; offset < 7; offset++) {
@@ -2230,6 +1796,106 @@
       updateHoursUI();
       setInterval(updateHoursUI, 60000);
     })();
+  </script>
+
+  <script>
+    // Lightbox φωτογραφιών ιατρείου
+    (function initLightbox() {
+      const imgs = Array.from(document.querySelectorAll("#clinicGallery img"));
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbCaption = document.getElementById("lbCaption");
+      let currentIdx = 0;
+
+      if (!imgs.length || !lb || !lbImg) return;
+
+      function showPhoto(idx) {
+        currentIdx = (idx + imgs.length) % imgs.length;
+        lbImg.src = imgs[currentIdx].src;
+        lbImg.alt = imgs[currentIdx].alt;
+        if (lbCaption) {
+          lbCaption.textContent = `${imgs[currentIdx].alt} (${currentIdx + 1} / ${imgs.length})`;
+        }
+        lb.classList.add("open");
+      }
+
+      imgs.forEach((img, idx) => {
+        img.addEventListener("click", () => showPhoto(idx));
+      });
+
+      document.getElementById("lbClose")?.addEventListener("click", () => lb.classList.remove("open"));
+      document.getElementById("lbPrev")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx - 1); });
+      document.getElementById("lbNext")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx + 1); });
+      lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("open"); });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") lb.classList.remove("open");
+        else if (lb.classList.contains("open") && e.key === "ArrowLeft") showPhoto(currentIdx - 1);
+        else if (lb.classList.contains("open") && e.key === "ArrowRight") showPhoto(currentIdx + 1);
+      });
+    })();
+
+    // Καρτέλες προετοιμασίας εξετάσεων
+    (function initPrepTabs() {
+      const texts = {
+        stress: "<strong>Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.",
+        triplex: "<strong>Έγχρωμο Triplex Καρδιάς &amp; ΗΚΓ:</strong> Δεν απαιτείται νηστεία ή ιδιαίτερη προετοιμασία. Λαμβάνετε κανονικά τα φάρμακά σας και προτιμήστε άνετα ρούχα που αφαιρούνται εύκολα από τη μέση και πάνω.",
+        holter: "<strong>Holter Ρυθμού (24ωρο / 48ωρο):</strong> Κάντε μπάνιο πριν την τοποθέτηση της συσκευής, καθώς κατά τη διάρκεια της καταγραφής δεν επιτρέπεται να βραχεί το μηχάνημα. Φορέστε άνετη, φαρδιά μπλούζα.",
+        checkup: "<strong>Πλήρες Καρδιολογικό Check-up:</strong> Φέρτε μαζί σας πρόσφατες εξετάσεις αίματος (χοληστερίνη, σάκχαρο, κρεατινίνη, θυρεοειδή) και τη λίστα των φαρμάκων σας."
+      };
+
+      const tabs = Array.from(document.querySelectorAll(".prep-tab"));
+      const panel = document.getElementById("prepPanel");
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          const key = tab.getAttribute("data-prep");
+          if (panel && texts[key]) panel.innerHTML = texts[key];
+        });
+      });
+    })();
+
+    // Υπολογιστής BMI & Εκτίμησης Πίεσης
+    document.getElementById("calcBmiBtn")?.addEventListener("click", () => {
+      const h = Number(document.getElementById("bmiHeight")?.value);
+      const w = Number(document.getElementById("bmiWeight")?.value);
+      const out = document.getElementById("bmiResult");
+      if (!out) return;
+      if (!h || !w || h < 100 || h > 240 || w < 30 || w > 250) {
+        out.innerHTML = "Παρακαλώ εισάγετε έγκυρο ύψος (cm) και βάρος (kg).";
+        out.classList.add("show");
+        return;
+      }
+      const bmi = w / ((h / 100) * (h / 100));
+      let cat = "Φυσιολογικό βάρος";
+      if (bmi < 18.5) cat = "Ελλιποβαρής";
+      else if (bmi >= 25 && bmi < 30) cat = "Υπέρβαρος";
+      else if (bmi >= 30) cat = "Παχυσαρκία";
+      out.innerHTML = `<strong>BMI: ${bmi.toFixed(1)} kg/m²</strong> — Κατηγορία: <strong>${cat}</strong>.`;
+      out.classList.add("show");
+    });
+
+    document.getElementById("calcBpBtn")?.addEventListener("click", () => {
+      const sys = Number(document.getElementById("bpSys")?.value);
+      const dia = Number(document.getElementById("bpDia")?.value);
+      const out = document.getElementById("bpResult");
+      if (!out) return;
+      if (!sys || !dia || sys < 60 || dia < 40) {
+        out.innerHTML = "Παρακαλώ εισάγετε έγκυρες τιμές συστολικής και διαστολικής πίεσης.";
+        out.classList.add("show");
+        return;
+      }
+      let status = "";
+      if (sys < 90 || dia < 60) status = "Χαμηλή αρτηριακή πίεση (Υπόταση)";
+      else if (sys < 120 && dia < 70) status = "Μη αυξημένη / Βέλτιστη αρτηριακή πίεση";
+      else if (sys < 140 && dia < 90) status = "Αυξημένη αρτηριακή πίεση (Απαιτεί παρακολούθηση)";
+      else if (sys >= 180 || dia >= 110) status = "Πολύ υψηλή πίεση — Επικοινωνήστε άμεσα με ιατρό";
+      else status = "Εύρος Αρτηριακής Υπέρτασης — Συνιστάται καρδιολογική εκτίμηση";
+
+      out.innerHTML = `<strong>${sys}/${dia} mmHg:</strong> ${status}.`;
+      out.classList.add("show");
+    });
   </script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1ffdd431d0ec4b07ace200b8de33ec8b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
