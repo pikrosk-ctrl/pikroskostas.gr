@@ -1092,7 +1092,7 @@
           </div>
         </div>
 
-        <!-- ΓΕΝΙΚΑ ΜΙΛΩΝΤΑΣ... ΜΕ ΥΠΟΜΕΝΟΥ -->
+        <!-- ΓΕΝΙΚΑ ΜΙΛΩΝΤΑΣ... ΜΕ ΥΠΟΜΕΝΟΥ (ΕΝΗΜΕΡΩΝΕΤΑΙ ΑΥΤΟΜΑΤΑ ΑΠΟ ΤΟ genika.html) -->
         <div class="dropdown" data-dropdown>
           <button class="drop-btn" type="button" aria-expanded="false">
             Γενικά μιλώντας... ▾
@@ -1100,6 +1100,10 @@
           <div class="drop-menu" role="menu">
             <div class="drop-group-label">Χρονολογική λίστα άρθρων</div>
             <div id="generalNavList">
+              <a href="genika.html#gen-2026-12-06-rizas-samarina" role="menuitem">
+                <span class="drop-article-title">Από τον κάμπο στις πλαγιές του Σμόλικα: Η ανάσα της επιστροφής στις ρίζες</span>
+                <span class="drop-article-date">06/12/2026</span>
+              </a>
               <a href="genika.html#gen-2026-12-05-kalosorisma" role="menuitem">
                 <span class="drop-article-title">Καλώς ήρθατε στο pikroskostas.gr</span>
                 <span class="drop-article-date">05/12/2026</span>
@@ -1198,7 +1202,7 @@
             <a href="https://www.dypethessaly.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">5η Υ.ΠΕ. Θεσσαλίας &amp; Στερεάς Ελλάδας</a>
             <a href="https://civil.dypethessaly.gr/hospitals/" target="_blank" rel="noopener noreferrer" role="menuitem">Νοσοκομεία &amp; Εφημερίες (5η Υ.ΠΕ.)</a>
             <a href="http://www.ghl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Γενικό Νοσομείο Λάρισας (ΓΝΛ)</a>
-            <a href="https://www.uhl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Πανεπιστημιακό Νοσοκομείο Λάρισας (ΠΓΝΛ)</a>
+            <a href="https://www.uhl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Πανεπιστημιακό Νοσομείο Λάρισας (ΠΓΝΛ)</a>
             <a href="https://www.isli.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ιατρικός Σύλλογος Λάρισας</a>
             <a href="https://larisa.efhmeries.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Εφημερίες Φαρμακείων Λάρισας</a>
 
@@ -1657,6 +1661,59 @@
       if (e.key === "Escape") closeAllDropdowns();
     });
 
+    // Αυτόματος συγχρονισμός υπομενού «Γενικά μιλώντας...» από το genika.html
+    (async function syncGeneralNavFromSubpage() {
+      const navListEl = document.getElementById("generalNavList");
+      if (!navListEl) return;
+      try {
+        const res = await fetch("genika.html", { cache: "no-cache" });
+        if (!res.ok) return;
+        const html = await res.text();
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        const items = Array.from(doc.querySelectorAll("#generalSpeakingList .article-item"));
+        if (!items.length) return;
+
+        items.sort((a, b) => {
+          const da = a.getAttribute("data-date") || "0000-00-00";
+          const db = b.getAttribute("data-date") || "0000-00-00";
+          return db.localeCompare(da);
+        });
+
+        navListEl.innerHTML = "";
+        items.forEach((item, index) => {
+          const id = item.id || `gen-item-${index + 1}`;
+          const summarySpan = item.querySelector("summary > span");
+          const fullTitleText = summarySpan ? summarySpan.textContent.trim() : `Κείμενο ${index + 1}`;
+          const badgeEl = summarySpan?.querySelector(".article-meta-badge");
+          const isoDate = item.getAttribute("data-date") || "";
+          const parts = isoDate.split("-");
+          const fallbackDate = parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : isoDate;
+          const dateLabel = badgeEl ? badgeEl.textContent.trim() : fallbackDate;
+          const cleanTitle = badgeEl
+            ? fullTitleText.replace(badgeEl.textContent, "").trim()
+            : fullTitleText;
+
+          const link = document.createElement("a");
+          link.href = `genika.html#${id}`;
+          link.setAttribute("role", "menuitem");
+
+          const titleSpan = document.createElement("span");
+          titleSpan.className = "drop-article-title";
+          titleSpan.textContent = cleanTitle;
+          link.appendChild(titleSpan);
+
+          if (dateLabel) {
+            const dateSpan = document.createElement("span");
+            dateSpan.className = "drop-article-date";
+            dateSpan.textContent = dateLabel;
+            link.appendChild(dateSpan);
+          }
+
+          navListEl.appendChild(link);
+        });
+      } catch (e) {}
+    })();
+
     // Κουμπί επιστροφής στην κορυφή
     const backTopBtn = document.getElementById("backToTop");
     window.addEventListener("scroll", () => {
@@ -1797,7 +1854,6 @@
       setInterval(updateHoursUI, 60000);
     })();
   </script>
-
   <script>
     // Lightbox φωτογραφιών ιατρείου
     (function initLightbox() {
