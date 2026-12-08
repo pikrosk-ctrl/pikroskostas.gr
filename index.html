@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="el" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Κωνσταντίνος Ν. Πικρός | Καρδιολόγος Λάρισα — Καρδιολογικό Ιατρείο</title>
   <meta name="description" content="Καρδιολογικό ιατρείο Κωνσταντίνου Ν. Πικρού στη Λάρισα (Πατρόκλου 17). Πλήρης καρδιολογικός έλεγχος, ΗΚΓ, Triplex καρδιάς, δοκιμασία κόπωσης, Holter ρυθμού, κάρτες υγείας αθλητή & ηλεκτρονική συνταγογράφηση ΕΟΠΥΥ.">
   <link rel="canonical" href="https://pikroskostas.gr/">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23240711'/%3E%3Cpath d='M32 52S10 37.5 10 22.5C10 15.6 15.4 10.5 22 10.5c4.2 0 7.9 2.1 10 5.4 2.1-3.3 5.8-5.4 10-5.4 6.6 0 12 5.1 12 12C54 37.5 32 52 32 52z' fill='%23881337' stroke='%23fda4af' stroke-width='2.5'/%3E%3Cpolyline points='16,30 24,30 28,22 33,39 37,27 41,30 48,30' fill='none' stroke='%23fff1f4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-  <meta name="theme-color" content="#240711">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a253a'/%3E%3Cpath d='M32 52S10 37.5 10 22.5C10 15.6 15.4 10.5 22 10.5c4.2 0 7.9 2.1 10 5.4 2.1-3.3 5.8-5.4 10-5.4 6.6 0 12 5.1 12 12C54 37.5 32 52 32 52z' fill='%23e63946' stroke='%23ffffff' stroke-width='2.5'/%3E%3Cpolyline points='16,30 24,30 28,22 33,39 37,27 41,30 48,30' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#1a253a">
 
   <!-- Open Graph (Προεπισκόπηση σε Facebook, Viber, Messenger) -->
   <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
   <meta property="og:description" content="Καρδιολογικό ιατρείο Κωνσταντίνου Ν. Πικρού στη Λάρισα (Πατρόκλου 17). Πλήρης καρδιολογικός έλεγχος, ΗΚΓ, Triplex καρδιάς, δοκιμασία κόπωσης, Holter ρυθμού, κάρτες υγείας αθλητή & ηλεκτρονική συνταγογράφηση ΕΟΠΥΥ.">
   <meta property="og:url" content="https://pikroskostas.gr/">
   <meta property="og:image" content="https://pikroskostas.gr/media/space-1.jpg">
+
   <!-- Schema.org MedicalClinic (Τοπικό SEO & Google) -->
   <script type="application/ld+json">
   {
@@ -62,1941 +63,1236 @@
     ]
   }
   </script>
-  <style>
-    :root {
-      --bg: #faf7f8;
-      --surface: #ffffff;
-      --surface-alt: #f3eaee;
-      --teal-dark: #14050a;
-      --teal-menu: #2b0914;
-      --teal: #3d0c1c;
-      --accent: #881337;
-      --accent-bright: #fda4af;
-      --text: #14080c;
-      --muted: #5c434b;
-      --border: #e4d3d9;
-      --menu-border: rgba(253, 164, 175, 0.2);
-      --shadow: 0 12px 30px rgba(20, 5, 10, 0.08);
-    }
 
-    body.dark {
-      --bg: #060405;
-      --surface: #12090d;
-      --surface-alt: #1d0e15;
-      --teal-dark: #070305;
-      --teal-menu: #240812;
-      --teal: #2e0a17;
-      --accent: #fb7185;
-      --accent-bright: #fda4af;
-      --text: #fdf2f5;
-      --muted: #b89aa3;
-      --border: rgba(251, 113, 133, 0.2);
-      --menu-border: rgba(251, 113, 133, 0.22);
-      --shadow: 0 16px 38px rgba(0, 0, 0, 0.65);
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      line-height: 1.6;
-      transition: background-color 0.2s ease, color 0.2s ease;
-      overflow-x: clip;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* ΜΠΑΡΑ ΠΛΟΗΓΗΣΗΣ */
-    .nav-bar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: linear-gradient(90deg, #070305 0%, #240711 55%, #120409 100%);
-      color: #fdf2f5;
-      border-bottom: 1px solid rgba(251, 113, 133, 0.16);
-    }
-
-    .nav-inner {
-      min-height: 64px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-      padding: 8px 0;
-    }
-
-    .brand {
-      text-decoration: none;
-      color: #ffffff;
-      font-weight: 800;
-      font-size: 1.08rem;
-      white-space: nowrap;
-    }
-
-    .brand span {
-      color: var(--accent-bright);
-      font-weight: 600;
-      font-size: 0.85rem;
-      margin-left: 6px;
-    }
-
-    .nav-menu {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .nav-link,
-    .drop-btn {
-      background: transparent;
-      border: 0;
-      color: #f5e6eb;
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      padding: 7px 9px;
-      border-radius: 6px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-    }
-
-    .nav-link:hover,
-    .nav-link.active,
-    .drop-btn:hover,
-    .drop-btn.active,
-    .dropdown.open > .drop-btn {
-      color: var(--accent-bright);
-      background: rgba(251, 113, 133, 0.12);
-    }
-
-    .dropdown { position: relative; }
-
-    .drop-menu {
-      display: none;
-      position: absolute;
-      top: calc(100% + 6px);
-      left: 0;
-      min-width: 290px;
-      max-width: calc(100vw - 32px);
-      max-height: 75vh;
-      overflow-y: auto;
-      background: linear-gradient(180deg, #2b0914 0%, #140409 100%);
-      border: 1px solid var(--menu-border);
-      border-radius: 10px;
-      padding: 6px;
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
-      z-index: 60;
-    }
-
-    .drop-menu-right {
-      left: auto;
-      right: 0;
-      min-width: 290px;
-    }
-
-    .dropdown.open .drop-menu {
-      display: grid;
-      gap: 3px;
-    }
-
-    .drop-group-label {
-      padding: 6px 10px 2px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--accent-bright);
-      opacity: 0.9;
-    }
-
-    .drop-divider {
-      height: 1px;
-      background: rgba(253, 164, 175, 0.16);
-      margin: 4px 6px;
-    }
-
-    .drop-menu a {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      width: 100%;
-      text-align: left;
-      text-decoration: none;
-      color: #fdf2f5;
-      background: transparent;
-      border: 0;
-      font-family: inherit;
-      font-size: 0.85rem;
-      padding: 7px 10px;
-      border-radius: 7px;
-      cursor: pointer;
-      line-height: 1.35;
-    }
-
-    .drop-menu a:hover {
-      background: rgba(251, 113, 133, 0.18);
-      color: var(--accent-bright);
-    }
-
-    .drop-article-title {
-      font-weight: 700;
-      color: #ffffff;
-    }
-
-    .drop-menu a:hover .drop-article-title { color: var(--accent-bright); }
-
-    .drop-article-date {
-      font-size: 0.75rem;
-      color: #dfc2cb;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .contact-meta {
-      font-size: 0.78rem;
-      color: #dfc2cb;
-      flex-shrink: 0;
-    }
-
-    .hours-pop-box {
-      padding: 9px 11px;
-      font-size: 0.84rem;
-      color: #fdf2f5;
-      line-height: 1.45;
-    }
-
-    .hours-pop-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .hours-pop-status.is-open { color: #fda4af; }
-    .hours-pop-status.is-closed { color: #fca5a5; }
-    .hours-pop-sub { color: #dfc2cb; font-size: 0.8rem; }
-
-    .nav-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .btn-light {
-      background: #fff1f4;
-      color: #240610;
-      border: 0;
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 7px 12px;
-      border-radius: 7px;
-      cursor: pointer;
-      white-space: nowrap;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-      border: 1px solid rgba(253, 164, 175, 0.25);
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 7px 11px;
-      border-radius: 7px;
-      cursor: pointer;
-      white-space: nowrap;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .btn-ghost:hover {
-      background: rgba(251, 113, 133, 0.16);
-      border-color: rgba(253, 164, 175, 0.45);
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-
-    .status-dot.open {
-      background: #22c55e;
-      box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.25);
-    }
-
-    .status-dot.closed {
-      background: #ef4444;
-      box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
-    }
-
-    /* HERO */
-    .hero {
-      background: radial-gradient(circle at top, #5c0d24 0%, #240711 45%, #070305 85%);
-      color: #ffffff;
-      text-align: center;
-      padding: 64px 0 54px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero.hero-sub {
-      padding: 44px 0 38px;
-    }
-
-    .hero h1 {
-      font-size: clamp(1.85rem, 4vw, 2.85rem);
-      line-height: 1.16;
-      max-width: 26ch;
-      margin: 0 auto 14px;
-      font-weight: 800;
-    }
-
-    .hero .subtitle {
-      font-size: 1.02rem;
-      color: #ead4dc;
-      max-width: 66ch;
-      margin: 0 auto;
-    }
-
-    .breadcrumb-back {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 14px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(253, 164, 175, 0.3);
-      color: #fff1f4;
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-
-    .breadcrumb-back:hover {
-      background: rgba(251, 113, 133, 0.22);
-      color: var(--accent-bright);
-    }
-
-    /* ΕΝΟΤΗΤΕΣ & ΚΑΡΤΕΣ */
-    section.section-block {
-      padding: 44px 0;
-      scroll-margin-top: 76px;
-    }
-
-    [id] { scroll-margin-top: 115px; }
-
-    .sec-head { margin-bottom: 20px; }
-
-    .sec-head h2 {
-      font-size: 1.5rem;
-      margin-bottom: 4px;
-      color: var(--accent);
-    }
-
-    body.dark .sec-head h2 { color: var(--accent-bright); }
-
-    .sec-head p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .card {
-      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-alt) 100%);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-      box-shadow: var(--shadow);
-    }
-
-    body.dark .card {
-      background: linear-gradient(165deg, #14090f 0%, #0b0508 100%);
-    }
-
-    .card h3 {
-      font-size: 1.14rem;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.94rem;
-      margin-bottom: 12px;
-    }
-
-    .list-clean {
-      list-style: none;
-      display: grid;
-      gap: 8px;
-      font-size: 0.9rem;
-    }
-
-    .list-clean li {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      padding: 9px 12px;
-      border-radius: 8px;
-    }
-
-    body.dark .list-clean li { background: rgba(68, 12, 31, 0.22); }
-
-    /* ΚΑΡΤΕΣ-ΣΥΝΔΕΣΜΟΙ ΓΙΑ ΥΠΟΣΕΛΙΔΕΣ ΣΤΗΝ ΑΡΧΙΚΗ */
-    .subpages-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
-      margin-top: 20px;
-    }
-
-    .subpage-teaser {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .btn-accent {
-      background: var(--accent);
-      color: #ffffff;
-      border: 0;
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 700;
-      padding: 9px 16px;
-      border-radius: 8px;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      align-self: flex-start;
-    }
-
-    .btn-accent:hover {
-      opacity: 0.92;
-    }
-
-    body.dark .btn-accent {
-      background: #881337;
-      border: 1px solid rgba(253, 164, 175, 0.35);
-    }
-
-    /* ΔΙΑΔΡΑΣΤΙΚΗ ΠΡΟΕΤΟΙΜΑΣΙΑ ΕΞΕΤΑΣΕΩΝ (TABS) */
-    .prep-box {
-      margin-top: 16px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-
-    .prep-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-      color: var(--text);
-    }
-
-    .prep-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 10px;
-    }
-
-    .prep-tab {
-      background: var(--surface-alt);
-      color: var(--text);
-      border: 1px solid var(--border);
-      font-family: inherit;
-      font-size: 0.83rem;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .prep-tab.active,
-    .prep-tab:hover {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
-    }
-
-    body.dark .prep-tab.active,
-    body.dark .prep-tab:hover {
-      background: #881337;
-      color: #fff1f4;
-      border-color: var(--accent-bright);
-    }
-
-    .prep-panel {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    body.dark .prep-panel { background: rgba(68, 12, 31, 0.24); }
-
-    /* ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ */
-    .hours-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .hours-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 700;
-    }
-
-    .hours-badge.is-open {
-      background: rgba(22, 163, 74, 0.15);
-      color: #15803d;
-      border: 1px solid rgba(22, 163, 74, 0.35);
-    }
-
-    .hours-badge.is-closed {
-      background: rgba(136, 19, 55, 0.14);
-      color: #881337;
-      border: 1px solid rgba(136, 19, 55, 0.32);
-    }
-
-    body.dark .hours-badge.is-open { color: #4ade80; }
-
-    body.dark .hours-badge.is-closed {
-      color: #fda4af;
-      background: rgba(136, 19, 55, 0.32);
-      border-color: rgba(251, 113, 133, 0.38);
-    }
-
-    .hours-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 8px;
-      font-size: 0.92rem;
-    }
-
-    .hours-table tr { border-bottom: 1px solid var(--border); }
-    .hours-table tr:last-child { border-bottom: none; }
-    .hours-table td { padding: 10px 10px; }
-    .hours-table td:last-child { text-align: right; font-weight: 600; }
-
-    .hours-table tr.is-today {
-      background: var(--surface-alt);
-      font-weight: 700;
-    }
-
-    body.dark .hours-table tr.is-today { background: rgba(136, 19, 55, 0.25); }
-
-    .today-pill {
-      margin-left: 8px;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    body.dark .today-pill {
-      background: #881337;
-      color: #ffe4e9;
-    }
-
-    /* ΣΥΛΛΟΓΗ ΦΩΤΟΓΡΑΦΙΩΝ + LIGHTBOX */
-    .clinic-gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .clinic-gallery img {
-      width: 100%;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      display: block;
-      cursor: zoom-in;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .clinic-gallery img:hover {
-      transform: scale(1.02);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-    }
-
-    .lightbox {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(7, 3, 5, 0.94);
-      z-index: 200;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .lightbox.open { display: flex; }
-
-    .lightbox img {
-      max-width: 92vw;
-      max-height: 82vh;
-      border-radius: 12px;
-      border: 1px solid rgba(253, 164, 175, 0.3);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
-    }
-
-    .lb-btn {
-      position: fixed;
-      background: rgba(43, 9, 20, 0.85);
-      color: #fff1f4;
-      border: 1px solid rgba(253, 164, 175, 0.35);
-      border-radius: 999px;
-      width: 44px;
-      height: 44px;
-      font-size: 1.3rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .lb-btn:hover { background: #881337; }
-    .lb-close { top: 18px; right: 20px; }
-    .lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
-    .lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
-
-    .lb-caption {
-      position: fixed;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: #ead4dc;
-      font-size: 0.88rem;
-      background: rgba(20, 5, 10, 0.8);
-      padding: 5px 14px;
-      border-radius: 999px;
-      border: 1px solid rgba(253, 164, 175, 0.2);
-    }
-
-    .clinic-video-wrap { margin-top: 20px; }
-
-    .clinic-video-wrap video {
-      width: 100%;
-      max-height: 480px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: #000;
-      display: block;
-    }
-
-    /* ΑΝΑΖΗΤΗΣΗ & ΦΙΛΤΡΑ ΑΡΘΡΩΝ */
-    .articles-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-      justify-content: space-between;
-      margin-top: 12px;
-      margin-bottom: 14px;
-    }
-
-    .article-search {
-      flex: 1 1 240px;
-      padding: 8px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.9rem;
-    }
-
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .filter-pill {
-      background: var(--surface-alt);
-      color: var(--text);
-      border: 1px solid var(--border);
-      font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 6px 11px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-
-    .filter-pill.active,
-    .filter-pill:hover {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
-    }
-
-    body.dark .filter-pill.active,
-    body.dark .filter-pill:hover {
-      background: #881337;
-      border-color: var(--accent-bright);
-    }
-
-    /* ΠΤΥΣΣΟΜΕΝΑ ΙΑΤΡΙΚΑ ΑΡΘΡΑ & FAQ */
-    .articles-list {
-      display: grid;
-      gap: 10px;
-    }
-
-    .article-item {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
-    }
-
-    body.dark .article-item { background: rgba(68, 12, 31, 0.22); }
-
-    .article-item summary {
-      cursor: pointer;
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--text);
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .article-item summary::after {
-      content: "+";
-      color: var(--accent);
-      font-size: 1.15rem;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    body.dark .article-item summary::after { color: var(--accent-bright); }
-    .article-item[open] summary::after { content: "−"; }
-
-    .article-meta-badge {
-      display: inline-block;
-      margin-left: 8px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .article-item p {
-      margin-top: 10px;
-      margin-bottom: 0;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    /* ΔΙΑΔΡΑΣΤΙΚΑ ΕΡΓΑΛΕΙΑ ΥΓΕΙΑΣ */
-    .tools-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 16px;
-      margin-top: 12px;
-    }
-
-    .tool-box {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-    }
-
-    body.dark .tool-box { background: rgba(68, 12, 31, 0.22); }
-
-    .tool-box h4 {
-      font-size: 1rem;
-      margin-bottom: 8px;
-      color: var(--accent);
-    }
-
-    body.dark .tool-box h4 { color: var(--accent-bright); }
-
-    .tool-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
-    }
-
-    .tool-input {
-      flex: 1 1 100px;
-      min-width: 90px;
-      padding: 8px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.9rem;
-    }
-
-    .tool-result {
-      font-size: 0.88rem;
-      padding: 9px 11px;
-      border-radius: 8px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      display: none;
-    }
-
-    .tool-result.show { display: block; }
-
-    /* ΓΩΝΙΑ ΣΑΜΑΡΙΝΑ & ΑΕΛ */
-    .passions-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 18px;
-    }
-
-    .passion-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
-
-    .passion-link {
-      text-decoration: none;
-      font-size: 0.84rem;
-      font-weight: 600;
-      padding: 6px 11px;
-      border-radius: 7px;
-      background: var(--surface-alt);
-      color: var(--accent);
-      border: 1px solid var(--border);
-    }
-
-    body.dark .passion-link {
-      background: rgba(68, 12, 31, 0.28);
-      color: var(--accent-bright);
-    }
-
-    .passion-link:hover {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    .legal-note {
-      margin-top: 10px;
-      font-size: 0.83rem;
-      color: var(--muted);
-    }
-
-    /* BACK TO TOP & MOBILE QUICK BAR */
-    .back-to-top {
-      position: fixed;
-      right: 18px;
-      bottom: 20px;
-      z-index: 90;
-      width: 42px;
-      height: 42px;
-      border-radius: 999px;
-      background: #240711;
-      color: #fff1f4;
-      border: 1px solid rgba(253, 164, 175, 0.35);
-      font-size: 1.1rem;
-      font-weight: 800;
-      cursor: pointer;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
-    }
-
-    .back-to-top.show { display: inline-flex; }
-
-    .mobile-quick-bar { display: none; }
-
-    footer {
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      padding: 22px 0;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    body.dark footer { background: #070305; }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    /* ΔΙΟΡΘΩΣΗ ΕΜΦΑΝΙΣΗΣ ΣΕ ΚΙΝΗΤΑ */
-    @media (max-width: 768px) {
-      body { padding-bottom: 58px; }
-      .container { padding: 0 14px; }
-      .nav-inner { gap: 8px; }
-
-      .brand {
-        font-size: 0.98rem;
-        white-space: normal;
+  <!-- Google Font: Inter (πλήρης υποστήριξη Ελληνικών) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#1a253a',
+              dark: '#111927',
+              light: '#24334f'
+            },
+            crimson: {
+              DEFAULT: '#e63946',
+              hover: '#cf2e3a'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Segoe UI', 'system-ui', 'sans-serif']
+          }
+        }
       }
-
-      .brand span {
-        display: inline-block;
-        margin-left: 4px;
-        font-size: 0.8rem;
-      }
-
-      .nav-menu {
-        gap: 4px;
-        width: 100%;
-      }
-
-      .nav-link,
-      .drop-btn {
-        font-size: 0.82rem;
-        padding: 6px 8px;
-      }
-
-      .nav-controls {
-        width: 100%;
-        gap: 6px;
-        justify-content: flex-start;
-      }
-
-      .btn-light,
-      .btn-ghost {
-        font-size: 0.78rem;
-        padding: 6px 9px;
-      }
-
-      .drop-menu,
-      .drop-menu-right {
-        position: fixed;
-        top: auto;
-        left: 14px;
-        right: 14px;
-        width: auto;
-        min-width: 0;
-        max-width: none;
-        max-height: 70vh;
-        margin-top: 8px;
-        z-index: 80;
-      }
-
-      .drop-menu a {
-        flex-wrap: wrap;
-        gap: 4px 10px;
-      }
-
-      .back-to-top { bottom: 68px; right: 14px; }
-
-      .mobile-quick-bar {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        z-index: 95;
-        background: linear-gradient(90deg, #070305 0%, #240711 50%, #070305 100%);
-        border-top: 1px solid rgba(253, 164, 175, 0.25);
-        padding: 8px 12px;
-      }
-
-      .mobile-quick-bar a {
-        text-align: center;
-        text-decoration: none;
-        font-size: 0.84rem;
-        font-weight: 700;
-        padding: 8px 10px;
-        border-radius: 8px;
-      }
-
-      .mq-call {
-        background: #fff1f4;
-        color: #240610;
-      }
-
-      .mq-map {
-        background: rgba(251, 113, 133, 0.16);
-        color: #fff1f4;
-        border: 1px solid rgba(253, 164, 175, 0.35);
-      }
-    }
-  </style>
+    };
+  </script>
 </head>
-<body id="top">
-  <header class="nav-bar">
-    <div class="container nav-inner">
-      <a class="brand" href="#top">pikroskostas.gr <span>Κωνσταντίνος Ν. Πικρός</span></a>
+<body id="top" class="font-sans text-slate-800 bg-white antialiased overflow-x-hidden pb-16 md:pb-0">
 
-      <nav class="nav-menu" aria-label="Κύρια πλοήγηση">
-        <!-- ΙΑΤΡΕΙΟ ΜΕ ΥΠΟΜΕΝΟΥ -->
-        <div class="dropdown" data-dropdown>
-          <button class="drop-btn active" type="button" aria-expanded="false">
-            Ιατρείο ▾
-          </button>
-          <div class="drop-menu" role="menu">
-            <a href="#clinic" role="menuitem">Βιογραφικό σημείωμα</a>
-            <a href="#clinic-space" role="menuitem">Ο χώρος του ιατρείου</a>
-            <a href="#services" role="menuitem">Διαγνωστικός Έλεγχος</a>
-            <a href="#athlete-forms" role="menuitem">Κάρτες Αθλητή &amp; Α.Δ.Υ.Μ.</a>
-            <a href="#patient-guides" role="menuitem">Έντυπα &amp; Οδηγίες Διατροφής</a>
-            <a href="iatrika-arthra.html" role="menuitem">Ιατρικά άρθρα (Σελίδα)</a>
-            <a href="#health-tools" role="menuitem">Εργαλεία Υγείας (BMI &amp; Πίεση)</a>
-            <a href="#faq" role="menuitem">Συχνές Ερωτήσεις (FAQ)</a>
-            <a href="#schedule" role="menuitem">Ωράριο λειτουργίας</a>
+  <!-- ======================================================================
+       1. TOP NAVIGATION BAR (3-PART WHITE HEADER WITH CENTERED HEART LOGO)
+       ====================================================================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200/90 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 md:h-24 gap-4">
+
+        <!-- Left Navigation (Desktop) -->
+        <nav class="hidden lg:flex items-center space-x-5 text-[13.5px] font-medium" aria-label="Αριστερό μενού">
+
+          <!-- Dropdown: Ιατρείο -->
+          <div class="relative" data-dropdown>
+            <button type="button" class="drop-btn inline-flex items-center gap-1 py-2 text-crimson font-semibold hover:text-crimson transition-colors" aria-expanded="false">
+              Ιατρείο <span class="text-[11px]">▾</span>
+            </button>
+            <div class="drop-menu hidden absolute left-0 top-full mt-2 w-64 bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50" role="menu">
+              <a href="#clinic" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Βιογραφικό σημείωμα</a>
+              <a href="#clinic-space" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Ο χώρος του ιατρείου</a>
+              <a href="#services" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Διαγνωστικός Έλεγχος</a>
+              <a href="#athlete-forms" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Κάρτες Αθλητή &amp; Α.Δ.Υ.Μ.</a>
+              <a href="#patient-guides" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Έντυπα &amp; Οδηγίες Διατροφής</a>
+              <a href="iatrika-arthra.html" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Ιατρικά άρθρα (Σελίδα)</a>
+              <a href="#health-tools" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Εργαλεία Υγείας (BMI &amp; Πίεση)</a>
+              <a href="#faq" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Συχνές Ερωτήσεις (FAQ)</a>
+              <a href="#schedule" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">Ωράριο λειτουργίας</a>
+            </div>
           </div>
-        </div>
 
-        <!-- ΓΕΝΙΚΑ ΜΙΛΩΝΤΑΣ... ΜΕ ΥΠΟΜΕΝΟΥ (ΕΝΗΜΕΡΩΝΕΤΑΙ ΑΥΤΟΜΑΤΑ ΑΠΟ ΤΟ genika.html) -->
-        <div class="dropdown" data-dropdown>
-          <button class="drop-btn" type="button" aria-expanded="false">
-            Γενικά μιλώντας... ▾
-          </button>
-          <div class="drop-menu" role="menu">
-            <div class="drop-group-label">Χρονολογική λίστα άρθρων</div>
-            <div id="generalNavList">
-              <a href="genika.html#gen-2026-12-06-rizas-samarina" role="menuitem">
-                <span class="drop-article-title">Από τον κάμπο στις πλαγιές του Σμόλικα: Η ανάσα της επιστροφής στις ρίζες</span>
-                <span class="drop-article-date">06/12/2026</span>
-              </a>
-              <a href="genika.html#gen-2026-12-05-kalosorisma" role="menuitem">
-                <span class="drop-article-title">Καλώς ήρθατε στο pikroskostas.gr</span>
-                <span class="drop-article-date">05/12/2026</span>
+          <!-- Dropdown: Γενικά μιλώντας... (συγχρονίζεται αυτόματα από το genika.html) -->
+          <div class="relative" data-dropdown>
+            <button type="button" class="drop-btn inline-flex items-center gap-1 py-2 text-slate-800 hover:text-crimson transition-colors" aria-expanded="false">
+              Γενικά μιλώντας... <span class="text-[11px]">▾</span>
+            </button>
+            <div class="drop-menu hidden absolute left-0 top-full mt-2 w-80 max-h-[70vh] overflow-y-auto bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50" role="menu">
+              <div class="px-3 pt-1.5 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Χρονολογική λίστα άρθρων</div>
+              <div id="generalNavList" class="space-y-0.5">
+                <a href="genika.html#gen-2026-12-06-rizas-samarina" class="flex items-start justify-between gap-3 px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">
+                  <span class="font-medium leading-snug">Από τον κάμπο στις πλαγιές του Σμόλικα: Η ανάσα της επιστροφής στις ρίζες</span>
+                  <span class="text-[11px] text-slate-400 whitespace-nowrap pt-0.5">06/12/2026</span>
+                </a>
+                <a href="genika.html#gen-2026-12-05-kalosorisma" class="flex items-start justify-between gap-3 px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">
+                  <span class="font-medium leading-snug">Καλώς ήρθατε στο pikroskostas.gr</span>
+                  <span class="text-[11px] text-slate-400 whitespace-nowrap pt-0.5">05/12/2026</span>
+                </a>
+              </div>
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <a href="genika.html" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-slate-50 hover:text-crimson transition-colors" role="menuitem">
+                <span>Όλα τα κείμενα της ενότητας</span>
+                <span>→</span>
               </a>
             </div>
-            <div class="drop-divider" role="separator"></div>
-            <a href="genika.html" role="menuitem">
-              <span>Όλα τα κείμενα της ενότητας</span>
-              <span class="contact-meta">→</span>
-            </a>
           </div>
-        </div>
 
-        <!-- ΣΑΜΑΡΙΝΑ ΜΕ ΥΠΟΜΕΝΟΥ -->
-        <div class="dropdown" data-dropdown>
-          <button class="drop-btn" type="button" aria-expanded="false">
-            Σαμαρίνα ▾
-          </button>
-          <div class="drop-menu" role="menu">
-            <a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Σελίδα Σταθμού ISAMAR38
-            </a>
-            <a href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Νέα &amp; Ειδήσεις (samarina.gr)
-            </a>
-            <a href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Live Κάμερες Σαμαρίνας
-            </a>
-            <a href="https://www.dimosgrevenon.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Δήμος Γρεβενών
-            </a>
-            <a href="https://el.wikipedia.org/wiki/%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Πληροφορίες &amp; Ιστορία (Wikipedia)
-            </a>
-          </div>
-        </div>
-
-        <!-- ΑΕΛ ΜΕ ΥΠΟΜΕΝΟΥ -->
-        <div class="dropdown" data-dropdown>
-          <button class="drop-btn" type="button" aria-expanded="false">
-            ΑΕΛ ▾
-          </button>
-          <div class="drop-menu" role="menu">
-            <a href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              ΠΑΕ ΑΕΛ (Επίσημη Ιστοσελίδα)
-            </a>
-            <a href="https://www.aelole.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              AEL Ole (Νέα &amp; Ιστορία)
-            </a>
-            <a href="https://el.wikipedia.org/wiki/%CE%91.%CE%95.%CE%9B._(%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD)" target="_blank" rel="noopener noreferrer" role="menuitem">
-              Α.Ε.Λ. — Ιστορικό Αρχείο
-            </a>
-            <a href="https://www.youtube.com/@vissini-tv" target="_blank" rel="noopener noreferrer" role="menuitem">
-              VISSINI TV (YouTube)
-            </a>
-          </div>
-        </div>
-
-        <!-- ΙΑΤΡΙΚΑ ΘΕΜΑΤΑ & ΥΓΕΙΑ ΜΕ ΥΠΟΜΕΝΟΥ -->
-        <div class="dropdown" data-dropdown>
-          <button class="drop-btn" type="button" aria-expanded="false">
-            Ιατρικά Θέματα &amp; Υγεία ▾
-          </button>
-          <div class="drop-menu" role="menu">
-            <div class="drop-group-label">Ελληνικοί Οργανισμοί &amp; Εταιρείες</div>
-            <a href="https://www.hcs.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ελληνική Καρδιολογική Εταιρεία (ΕΚΕ)</a>
-            <a href="https://www.elikar.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ελληνικό Ίδρυμα Καρδιολογίας (ΕΛ.Ι.ΚΑΡ.)</a>
-            <a href="https://eody.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Εθνικός Οργανισμός Δημόσιας Υγείας (ΕΟΔΥ)</a>
-            <a href="https://www.eof.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Εθνικός Οργανισμός Φαρμάκων (ΕΟΦ)</a>
-            <a href="https://www.moh.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Υπουργείο Υγείας</a>
-
-            <div class="drop-divider" role="separator"></div>
-            <div class="drop-group-label">Ελληνικά Ιατρικά Portals</div>
-            <a href="https://www.iatronet.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Iatronet.gr</a>
-            <a href="https://www.onmed.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Onmed.gr</a>
-            <a href="https://www.healthreport.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">HealthReport.gr</a>
-            <a href="https://www.ygeiamou.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ygeiamou.gr</a>
-
-            <div class="drop-divider" role="separator"></div>
-            <div class="drop-group-label">Διεθνείς Οργανισμοί &amp; Βάσεις</div>
-            <a href="https://www.escardio.org/" target="_blank" rel="noopener noreferrer" role="menuitem">European Society of Cardiology (ESC)</a>
-            <a href="https://www.heart.org/" target="_blank" rel="noopener noreferrer" role="menuitem">American Heart Association (AHA)</a>
-            <a href="https://www.mayoclinic.org/" target="_blank" rel="noopener noreferrer" role="menuitem">Mayo Clinic</a>
-            <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer" role="menuitem">World Health Organization (WHO)</a>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" role="menuitem">PubMed (NIH)</a>
-          </div>
-        </div>
-
-        <!-- ΕΞΩΤΕΡΙΚΟΙ ΣΥΝΔΕΣΜΟΙ -->
-        <div class="dropdown" data-dropdown>
-          <button class="drop-btn" type="button" aria-expanded="false">
-            Εξωτερικοί Σύνδεσμοι ▾
-          </button>
-          <div class="drop-menu" role="menu">
-            <div class="drop-group-label">Υγεία &amp; Φαρμακεία — Ν. Λάρισας</div>
-            <a href="https://www.dypethessaly.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">5η Υ.ΠΕ. Θεσσαλίας &amp; Στερεάς Ελλάδας</a>
-            <a href="https://civil.dypethessaly.gr/hospitals/" target="_blank" rel="noopener noreferrer" role="menuitem">Νοσοκομεία &amp; Εφημερίες (5η Υ.ΠΕ.)</a>
-            <a href="http://www.ghl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Γενικό Νοσομείο Λάρισας (ΓΝΛ)</a>
-            <a href="https://www.uhl.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Πανεπιστημιακό Νοσομείο Λάρισας (ΠΓΝΛ)</a>
-            <a href="https://www.isli.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Ιατρικός Σύλλογος Λάρισας</a>
-            <a href="https://larisa.efhmeries.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Εφημερίες Φαρμακείων Λάρισας</a>
-
-            <div class="drop-divider" role="separator"></div>
-            <div class="drop-group-label">Ενημέρωση &amp; Δήμοι</div>
-            <a href="https://www.larissa.gov.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Δήμος Λαρισαίων</a>
-            <a href="https://www.tirnavos.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Δήμος Τυρνάβου</a>
-            <a href="https://www.elassona.gr/" target="_blank" rel="noopener noreferrer" role="menuitem">Δήμος Ελασσόνας</a>
-
-            <div class="drop-divider" role="separator"></div>
-            <div class="drop-group-label">Ασφάλεια &amp; Πολιτική Προστασία</div>
-            <a href="https://www.thessaly.gov.gr/enimerosi/Civilprotect" target="_blank" rel="noopener noreferrer" role="menuitem">Πολιτική Προστασία — Περιφέρεια Θεσσαλίας</a>
-
-            <div class="drop-divider" role="separator"></div>
-            <div class="drop-group-label">Εργαλεία &amp; Υπηρεσίες</div>
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" role="menuitem">GitHub</a>
-            <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Google Apps Script</a>
-            <a href="https://www.wunderground.com/" target="_blank" rel="noopener noreferrer" role="menuitem">Weather Underground</a>
-          </div>
-        </div>
-      </nav>
-
-      <!-- ΕΠΙΚΟΙΝΩΝΙΑ, ΩΡΑΡΙΟ, ΧΑΡΤΗΣ & ΕΛΕΓΧΟΙ -->
-      <div class="nav-controls">
-        <div class="dropdown" data-dropdown>
-          <button class="btn-light drop-btn" type="button" aria-expanded="false">
-            Επικοινωνία ▾
-          </button>
-          <div class="drop-menu drop-menu-right" role="menu">
-            <a href="tel:2410539420" role="menuitem">
-              <span>📞 Σταθερό</span>
-              <span class="contact-meta">2410539420</span>
-            </a>
-            <a href="tel:6974054207" role="menuitem">
-              <span>📱 Κινητό</span>
-              <span class="contact-meta">6974054207</span>
-            </a>
-            <a href="mailto:pikrosk@gmail.com" role="menuitem">
-              <span>✉️ Email</span>
-              <span class="contact-meta">pikrosk@gmail.com</span>
-            </a>
-            <div class="drop-divider" role="separator"></div>
-            <a href="https://www.facebook.com/pikroskostas/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              <span>Facebook</span>
-              <span class="contact-meta">/pikroskostas</span>
-            </a>
-            <a href="https://www.facebook.com/pikroskostas1969/" target="_blank" rel="noopener noreferrer" role="menuitem">
-              <span>Facebook</span>
-              <span class="contact-meta">/pikroskostas1969</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="dropdown" data-dropdown>
-          <button id="navHoursBtn" class="btn-ghost drop-btn" type="button" aria-expanded="false">
-            <span id="navHoursDot" class="status-dot closed"></span>
-            <span id="navHoursText">Ωράριο</span>
-            <span>▾</span>
-          </button>
-          <div class="drop-menu drop-menu-right" role="menu">
-            <div class="hours-pop-box">
-              <div id="navHoursStatus" class="hours-pop-status is-closed">Έλεγχος ωραρίου...</div>
-              <div id="navHoursDetail" class="hours-pop-sub"></div>
+          <!-- Dropdown: Σαμαρίνα & ΑΕΛ -->
+          <div class="relative" data-dropdown>
+            <button type="button" class="drop-btn inline-flex items-center gap-1 py-2 text-slate-800 hover:text-crimson transition-colors" aria-expanded="false">
+              Σαμαρίνα &amp; ΑΕΛ <span class="text-[11px]">▾</span>
+            </button>
+            <div class="drop-menu hidden absolute left-0 top-full mt-2 w-72 max-h-[70vh] overflow-y-auto bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50" role="menu">
+              <div class="px-3 pt-1.5 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Σαμαρίνα</div>
+              <a href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Σελίδα Σταθμού ISAMAR38</a>
+              <a href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Νέα &amp; Ειδήσεις (samarina.gr)</a>
+              <a href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Live Κάμερες Σαμαρίνας</a>
+              <a href="https://www.dimosgrevenon.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Δήμος Γρεβενών</a>
+              <a href="https://el.wikipedia.org/wiki/%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Πληροφορίες &amp; Ιστορία (Wikipedia)</a>
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <div class="px-3 pt-1.5 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">ΑΕΛ</div>
+              <a href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">ΠΑΕ ΑΕΛ (Επίσημη Ιστοσελίδα)</a>
+              <a href="https://www.aelole.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">AEL Ole (Νέα &amp; Ιστορία)</a>
+              <a href="https://el.wikipedia.org/wiki/%CE%91.%CE%95.%CE%9B._(%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD)" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Α.Ε.Λ. — Ιστορικό Αρχείο</a>
+              <a href="https://www.youtube.com/@vissini-tv" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">VISSINI TV (YouTube)</a>
             </div>
-            <div class="drop-divider" role="separator"></div>
-            <a href="#schedule" role="menuitem">
-              <span>Αναλυτικό εβδομαδιαίο ωράριο</span>
-              <span class="contact-meta">→</span>
-            </a>
           </div>
-        </div>
+        </nav>
 
-        <a
-          class="btn-ghost"
-          href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Χάρτης
+        <!-- Center Brand / Minimal Heart Logo -->
+        <a href="#top" class="flex items-center gap-3 group flex-shrink-0" aria-label="Κωνσταντίνος Ν. Πικρός - Αρχική">
+          <svg class="w-10 h-11 md:w-11 md:h-12 text-navy group-hover:text-crimson transition-colors flex-shrink-0" viewBox="0 0 64 72" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M27 18 C22 7, 10 8, 9 22 C8 38, 17 58, 30 65 C43 68, 55 50, 54 34 C53 22, 43 17, 36 22" />
+            <path d="M26 24 C29 14, 34 6, 40 5" />
+            <path d="M35 23 C39 14, 45 9, 51 9" />
+            <path d="M27 25 C22 25, 19 30, 19 37" stroke-width="1.6" />
+          </svg>
+          <div class="leading-tight">
+            <div class="text-sm md:text-[15px] font-bold tracking-wider text-navy uppercase">
+              ΠΙΚΡΟΣ<br>ΚΩΝΣΤΑΝΤΙΝΟΣ
+            </div>
+            <div class="text-[10px] md:text-[11px] font-semibold tracking-widest text-slate-600 uppercase mt-0.5">
+              ΕΙΔΙΚΟΣ ΚΑΡΔΙΟΛΟΓΟΣ
+            </div>
+            <div class="hidden sm:block text-[10px] text-slate-500 mt-0.5">
+              pikroskostas.gr • Λάρισα
+            </div>
+          </div>
         </a>
 
-        <button id="themeToggle" class="btn-ghost" type="button">Σκούρο θέμα</button>
+        <!-- Right Navigation (Desktop) -->
+        <nav class="hidden lg:flex items-center space-x-5 text-[13.5px] font-medium" aria-label="Δεξί μενού">
+
+          <!-- Dropdown: Υγεία & Εξωτερικοί Σύνδεσμοι -->
+          <div class="relative" data-dropdown>
+            <button type="button" class="drop-btn inline-flex items-center gap-1 py-2 text-slate-800 hover:text-crimson transition-colors" aria-expanded="false">
+              Υγεία &amp; Σύνδεσμοι <span class="text-[11px]">▾</span>
+            </button>
+            <div class="drop-menu hidden absolute right-0 top-full mt-2 w-80 max-h-[75vh] overflow-y-auto bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50" role="menu">
+              <div class="px-3 pt-1.5 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Ελληνικοί Οργανισμοί &amp; Εταιρείες</div>
+              <a href="https://www.hcs.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Ελληνική Καρδιολογική Εταιρεία (ΕΚΕ)</a>
+              <a href="https://www.elikar.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Ελληνικό Ίδρυμα Καρδιολογίας (ΕΛ.Ι.ΚΑΡ.)</a>
+              <a href="https://eody.gov.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Εθνικός Οργανισμός Δημόσιας Υγείας (ΕΟΔΥ)</a>
+              <a href="https://www.eof.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Εθνικός Οργανισμός Φαρμάκων (ΕΟΦ)</a>
+              <a href="https://www.moh.gov.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Υπουργείο Υγείας</a>
+
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <div class="px-3 pt-1 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Ελληνικά Ιατρικά Portals</div>
+              <a href="https://www.iatronet.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Iatronet.gr</a>
+              <a href="https://www.onmed.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Onmed.gr</a>
+              <a href="https://www.healthreport.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">HealthReport.gr</a>
+              <a href="https://www.ygeiamou.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Ygeiamou.gr</a>
+
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <div class="px-3 pt-1 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Διεθνείς Οργανισμοί &amp; Βάσεις</div>
+              <a href="https://www.escardio.org/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">European Society of Cardiology (ESC)</a>
+              <a href="https://www.heart.org/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">American Heart Association (AHA)</a>
+              <a href="https://www.mayoclinic.org/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Mayo Clinic</a>
+              <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">World Health Organization (WHO)</a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">PubMed (NIH)</a>
+
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <div class="px-3 pt-1 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Υγεία &amp; Φαρμακεία — Ν. Λάρισας</div>
+              <a href="https://www.dypethessaly.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">5η Υ.ΠΕ. Θεσσαλίας &amp; Στερεάς Ελλάδας</a>
+              <a href="https://civil.dypethessaly.gr/hospitals/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Νοσοκομεία &amp; Εφημερίες (5η Υ.ΠΕ.)</a>
+              <a href="http://www.ghl.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Γενικό Νοσομείο Λάρισας (ΓΝΛ)</a>
+              <a href="https://www.uhl.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Πανεπιστημιακό Νοσομείο Λάρισας (ΠΓΝΛ)</a>
+              <a href="https://www.isli.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Ιατρικός Σύλλογος Λάρισας</a>
+              <a href="https://larisa.efhmeries.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Εφημερίες Φαρμακείων Λάρισας</a>
+
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <div class="px-3 pt-1 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Ενημέρωση, Δήμοι &amp; Πολιτική Προστασία</div>
+              <a href="https://www.larissa.gov.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Δήμος Λαρισαίων</a>
+              <a href="https://www.tirnavos.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Δήμος Τυρνάβου</a>
+              <a href="https://www.elassona.gr/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Δήμος Ελασσόνας</a>
+              <a href="https://www.thessaly.gov.gr/enimerosi/Civilprotect" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Πολιτική Προστασία — Περιφέρεια Θεσσαλίας</a>
+
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <div class="px-3 pt-1 pb-1 text-[11px] font-bold uppercase tracking-wider text-crimson">Εργαλεία &amp; Υπηρεσίες</div>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">GitHub</a>
+              <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Google Apps Script</a>
+              <a href="https://www.wunderground.com/" target="_blank" rel="noopener noreferrer" class="block px-3 py-1.5 rounded-lg text-[13px] text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">Weather Underground</a>
+            </div>
+          </div>
+
+          <!-- Dropdown: Δυναμικό Ωράριο -->
+          <div class="relative" data-dropdown>
+            <button id="navHoursBtn" type="button" class="drop-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-slate-200 bg-slate-50 text-slate-800 hover:border-crimson/50 transition-colors" aria-expanded="false">
+              <span id="navHoursDot" class="w-2 h-2 rounded-full bg-rose-500"></span>
+              <span id="navHoursText" class="text-xs font-semibold">Ωράριο</span>
+              <span class="text-[10px]">▾</span>
+            </button>
+            <div class="drop-menu hidden absolute right-0 top-full mt-2 w-72 bg-white border border-slate-200 rounded-xl shadow-xl p-3 z-50" role="menu">
+              <div id="navHoursStatus" class="text-sm font-bold text-crimson">Έλεγχος ωραρίου...</div>
+              <div id="navHoursDetail" class="mt-1 text-xs text-slate-600 leading-relaxed"></div>
+              <div class="my-2 border-t border-slate-100"></div>
+              <a href="#schedule" class="flex items-center justify-between px-2 py-1.5 rounded-lg text-xs font-semibold text-navy hover:bg-slate-50 hover:text-crimson" role="menuitem">
+                <span>Αναλυτικό εβδομαδιαίο ωράριο</span>
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Dropdown: Επικοινωνία -->
+          <div class="relative" data-dropdown>
+            <button type="button" class="drop-btn inline-flex items-center gap-1 px-4 py-2 rounded-md bg-navy hover:bg-navy-light text-white text-xs font-semibold tracking-wide transition-colors" aria-expanded="false">
+              Επικοινωνία <span class="text-[10px]">▾</span>
+            </button>
+            <div class="drop-menu hidden absolute right-0 top-full mt-2 w-72 bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50" role="menu">
+              <a href="tel:2410539420" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">
+                <span>📞 Σταθερό</span>
+                <span class="text-xs font-semibold text-navy">2410 539420</span>
+              </a>
+              <a href="tel:6974054207" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">
+                <span>📱 Κινητό</span>
+                <span class="text-xs font-semibold text-navy">6974 054207</span>
+              </a>
+              <a href="mailto:pikrosk@gmail.com" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">
+                <span>✉️ Email</span>
+                <span class="text-xs text-slate-500">pikrosk@gmail.com</span>
+              </a>
+              <a href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">
+                <span>📍 Χάρτης</span>
+                <span class="text-xs text-slate-500">Πατρόκλου 17</span>
+              </a>
+              <div class="my-1.5 border-t border-slate-100"></div>
+              <a href="https://www.facebook.com/pikroskostas/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">
+                <span>Facebook</span>
+                <span class="text-xs text-slate-500">/pikroskostas</span>
+              </a>
+              <a href="https://www.facebook.com/pikroskostas1969/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson" role="menuitem">
+                <span>Facebook</span>
+                <span class="text-xs text-slate-500">/pikroskostas1969</span>
+              </a>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2.5 rounded-lg text-navy hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-navy" aria-label="Άνοιγμα μενού" aria-expanded="false">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
       </div>
     </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-5 py-4 space-y-1 shadow-xl max-h-[80vh] overflow-y-auto">
+      <div class="text-[11px] font-bold uppercase tracking-wider text-crimson pt-1 pb-1">Ιατρείο</div>
+      <a href="#clinic" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Βιογραφικό σημείωμα</a>
+      <a href="#clinic-space" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Ο χώρος του ιατρείου</a>
+      <a href="#services" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Διαγνωστικός Έλεγχος</a>
+      <a href="#athlete-forms" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Κάρτες Αθλητή &amp; Α.Δ.Υ.Μ.</a>
+      <a href="#patient-guides" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Έντυπα &amp; Οδηγίες Διατροφής</a>
+      <a href="iatrika-arthra.html" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Ιατρικά άρθρα</a>
+      <a href="genika.html" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Γενικά μιλώντας...</a>
+      <a href="#health-tools" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Εργαλεία Υγείας (BMI &amp; Πίεση)</a>
+      <a href="#faq" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Συχνές Ερωτήσεις (FAQ)</a>
+      <a href="#schedule" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Ωράριο λειτουργίας</a>
+      <a href="#passions" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Σαμαρίνα &amp; ΑΕΛ</a>
+      <a href="#contact" class="mobile-link block py-2 text-sm text-slate-800 hover:text-crimson font-medium">Επικοινωνία</a>
+    </div>
   </header>
+
   <main>
-    <section class="hero">
-      <div class="container">
-        <h1>Ουκ ένι ιατρικήν ειδέναι, όστις μη οίδεν ό τί εστίν άνθρωπος.</h1>
-        <p class="subtitle">
-          Ο προσωπικός και επαγγελματικός χώρος του Κωνσταντίνου Ν. Πικρού στο pikroskostas.gr: ενημέρωση για το καρδιολογικό ιατρείο, ξεχωριστή γωνιά αγάπης για τη Σαμαρίνα και την ΑΕΛ και αναφορές επί παντός επιστητού.
-        </p>
+    <!-- ======================================================================
+         2. SPLIT-SCREEN HERO SECTION (DEEP NAVY LEFT + PORTRAIT / PHOTO RIGHT)
+         ====================================================================== -->
+    <section id="home" class="w-full grid grid-cols-1 lg:grid-cols-12 min-h-[540px] lg:min-h-[76vh]">
+
+      <!-- Left Panel: Solid Midnight Navy (#1a253a) -->
+      <div class="lg:col-span-7 bg-navy text-white flex items-center px-7 sm:px-14 md:px-20 lg:px-24 py-16 lg:py-20">
+        <div class="max-w-xl">
+          <h1 class="text-4xl sm:text-5xl xl:text-[54px] font-semibold tracking-tight leading-[1.15] text-white">
+            Πικρός<br>Κωνσταντίνος
+          </h1>
+
+          <p class="mt-4 text-lg sm:text-xl font-semibold tracking-[0.12em] text-crimson uppercase">
+            ΕΙΔΙΚΟΣ ΚΑΡΔΙΟΛΟΓΟΣ
+          </p>
+
+          <blockquote class="mt-5 pl-4 border-l-2 border-crimson/80 text-sm sm:text-[15.5px] italic text-slate-200 font-light leading-relaxed">
+            «Ουκ ένι ιατρικήν ειδέναι, όστις μη οίδεν ό τί εστίν άνθρωπος.»
+          </blockquote>
+
+          <p class="mt-4 text-sm text-slate-300 font-light leading-relaxed">
+            Ο προσωπικός και επαγγελματικός χώρος του Κωνσταντίνου Ν. Πικρού στο <strong>pikroskostas.gr</strong>: ενημέρωση για το καρδιολογικό ιατρείο, ξεχωριστή γωνιά αγάπης για τη Σαμαρίνα και την ΑΕΛ και αναφορές επί παντός επιστητού.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-crimson hover:bg-crimson-hover text-white text-sm font-semibold tracking-wide transition-colors">
+              Κλείστε Ραντεβού
+            </a>
+            <a href="#services" class="inline-flex items-center gap-2 px-6 py-3 rounded-md border border-white/25 hover:border-white/60 text-white text-sm font-medium transition-colors">
+              Διαγνωστικός Έλεγχος
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel: Doctor Portrait + Clinic Highlights (έτοιμο για τη φωτογραφία σας στο media/doctor.jpg) -->
+      <div class="lg:col-span-5 relative bg-navy-dark min-h-[360px] sm:min-h-[440px] lg:min-h-full overflow-hidden">
+        <!--
+          ΣΗΜΕΙΩΣΗ: Αποθηκεύστε τη φωτογραφία σας στον φάκελο media/ με όνομα doctor.jpg
+          (media/doctor.jpg). Μέχρι τότε, αν δεν βρεθεί το doctor.jpg, εμφανίζει αυτόματα το media/space-1.jpg.
+        -->
+        <div id="heroSlider" class="relative w-full h-full min-h-[360px] sm:min-h-[440px] lg:min-h-full">
+          <img
+            src="media/doctor.jpg"
+            onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='media/space-1.jpg';}else{this.onerror=null;this.src='https://placehold.co/900x1000/24334f/e2e8f0?text=%CE%9A%CF%89%CE%BD%CF%83%CF%84%CE%B1%CE%BD%CF%84%CE%AF%CE%BD%CE%BF%CF%82+%CE%9D.+%CE%A0%CE%B9%CE%BA%CF%81%CF%8C%CF%82';}"
+            alt="Κωνσταντίνος Ν. Πικρός — Ειδικός Καρδιολόγος"
+            class="hero-slide absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-700 opacity-100"
+          >
+          <img
+            src="media/space-1.jpg"
+            onerror="this.onerror=null;this.src='https://placehold.co/900x1000/1f2e45/e2e8f0?text=%CE%A7%CF%8E%CF%81%CE%BF%CF%82+%CE%99%CE%B1%CF%84%CF%81%CE%B5%CE%AF%CE%BF%CF%85';"
+            alt="Χώρος ιατρείου — Υποδοχή και αναμονή"
+            class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0"
+          >
+          <img
+            src="media/space-7.jpg"
+            onerror="this.onerror=null;this.src='https://placehold.co/900x1000/25354d/e2e8f0?text=%CE%A5%CF%80%CE%B5%CF%81%CE%B7%CF%87%CE%BF%CE%B3%CF%81%CE%AC%CF%86%CE%BF%CF%82+%CE%9A%CE%B1%CF%81%CE%B4%CE%B9%CE%AC%CF%82';"
+            alt="Χώρος ιατρείου — Υπερηχογράφος καρδιάς"
+            class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0"
+          >
+        </div>
+
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/50 to-transparent"></div>
+
+        <!-- Pagination Dots -->
+        <div class="absolute bottom-5 right-6 flex items-center gap-2.5 z-10" role="tablist" aria-label="Εναλλαγή φωτογραφιών">
+          <button type="button" data-slide="0" class="slider-dot w-3 h-3 rounded-full bg-white ring-2 ring-white/70 transition-all cursor-pointer" aria-label="Φωτογραφία ιατρού"></button>
+          <button type="button" data-slide="1" class="slider-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/80 transition-all cursor-pointer" aria-label="Υποδοχή ιατρείου"></button>
+          <button type="button" data-slide="2" class="slider-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/80 transition-all cursor-pointer" aria-label="Εξοπλισμός ιατρείου"></button>
+        </div>
       </div>
     </section>
 
-    <section id="clinic" class="section-block">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Ιατρείο</h2>
+    <!-- ======================================================================
+         3. SECTION: Ο ΙΑΤΡΟΣ / ΒΙΟΓΡΑΦΙΚΟ ΣΗΜΕΙΩΜΑ
+         ====================================================================== -->
+    <section id="clinic" class="py-20 lg:py-24 bg-white scroll-mt-24">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-4">
+            <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Ιατρείο</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-navy tracking-tight">Βιογραφικό Σημείωμα</h2>
+            <div class="mt-4 w-12 h-0.5 bg-crimson"></div>
+            <p class="mt-5 text-sm text-slate-600 leading-relaxed">
+              Γεννήθηκα στα Δελέρια Τυρνάβου το 1969 από αγροτική και κτηνοτροφική οικογένεια. Από το 2008 ασκώ το ελεύθερο επάγγελμα του ειδικού καρδιολόγου στη Λάρισα (Πατρόκλου 17).
+            </p>
+          </div>
+
+          <div class="lg:col-span-8">
+            <ul class="space-y-4 text-slate-700 text-[15px] leading-relaxed">
+              <li class="flex items-start gap-3 p-4 rounded-lg bg-slate-50 border border-slate-200/80">
+                <span class="mt-2 w-1.5 h-1.5 rounded-full bg-crimson flex-shrink-0"></span>
+                <span><strong class="text-navy">Σπουδές:</strong> Εισαγωγή στην Ιατρική Σχολή του ΑΠΘ το 1989 και αποφοίτηση το 1996.</span>
+              </li>
+              <li class="flex items-start gap-3 p-4 rounded-lg bg-slate-50 border border-slate-200/80">
+                <span class="mt-2 w-1.5 h-1.5 rounded-full bg-crimson flex-shrink-0"></span>
+                <span><strong class="text-navy">Υπηρεσία &amp; Θητεία:</strong> Αγροτικός ιατρός (1996–1998) και στρατιωτική θητεία έως το 1999.</span>
+              </li>
+              <li class="flex items-start gap-3 p-4 rounded-lg bg-slate-50 border border-slate-200/80">
+                <span class="mt-2 w-1.5 h-1.5 rounded-full bg-crimson flex-shrink-0"></span>
+                <span><strong class="text-navy">Ειδικότητα:</strong> Ειδικότητα Παθολογίας στο Αχιλλοπούλειο Γενικό Νοσοκομείο Βόλου (έως το 2003) και βασικό μέρος Καρδιολογίας στο Γενικό Νοσομείο Λάρισας (2003–2007).</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. SECTION: ΔΙΑΓΝΩΣΤΙΚΟΣ ΕΛΕΓΧΟΣ & ΠΡΟΕΤΟΙΜΑΣΙΑ ΕΞΕΤΑΣΕΩΝ
+         ====================================================================== -->
+    <section id="services" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80 scroll-mt-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Υπηρεσίες Ιατρείου</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-navy tracking-tight">Διαγνωστικός Έλεγχος</h2>
+          <div class="mt-4 w-12 h-0.5 bg-crimson"></div>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+            Στο ιατρείο πραγματοποιείται πλήρης κλινικός και εργαστηριακός καρδιολογικός έλεγχος, κατόπιν ραντεβού, με σύγχρονο διαγνωστικό εξοπλισμό.
+          </p>
         </div>
 
-        <article class="card">
-          <h3>Βιογραφικό Σημείωμα</h3>
-          <p>
-            Γεννήθηκα στα Δελέρια Τυρνάβου το 1969 από αγροτική και κτηνοτροφική οικογένεια. Από το 2008
-            ασκώ το ελεύθερο επάγγελμα του ειδικού καρδιολόγου στη Λάρισα (Πατρόκλου 17).
-          </p>
-          <ul class="list-clean">
-            <li><strong>Σπουδές:</strong> Εισαγωγή στην Ιατρική Σχολή του ΑΠΘ το 1989 και αποφοίτηση το 1996.</li>
-            <li><strong>Υπηρεσία &amp; Θητεία:</strong> Αγροτικός ιατρός (1996–1998) και στρατιωτική θητεία έως το 1999.</li>
-            <li><strong>Ειδικότητα:</strong> Ειδικότητα Παθολογίας στο Αχιλλοπούλειο Γενικό Νοσοκομείο Βόλου (έως το 2003) και βασικό μέρος Καρδιολογίας στο Γενικό Νοσομείο Λάρισας (2003–2007).</li>
-          </ul>
-        </article>
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white p-7 rounded-lg border border-slate-200/90 hover:border-crimson/50 hover:shadow-md transition-all">
+            <div class="w-10 h-10 rounded-md bg-navy/5 text-navy flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-navy">Κλινική Καρδιολογική Εξέταση</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Λήψη αναλυτικού ιατρικού ιστορικού, φυσική εξέταση, μέτρηση αρτηριακής πίεσης και εκτίμηση καρδιαγγειακού κινδύνου.</p>
+          </div>
 
-        <div id="clinic-space" class="card" style="margin-top: 20px;">
-          <h3>Ο χώρος του ιατρείου — Φωτογραφίες &amp; Βίντεο</h3>
-          <p>
+          <div class="bg-white p-7 rounded-lg border border-slate-200/90 hover:border-crimson/50 hover:shadow-md transition-all">
+            <div class="w-10 h-10 rounded-md bg-navy/5 text-navy flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-navy">Ηλεκτροκαρδιογράφημα (ΗΚΓ)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Καταγραφή της ηλεκτρικής δραστηριότητας της καρδιάς για τον έλεγχο αρρυθμιών, ισχαιμίας και διαταραχών αγωγιμότητας.</p>
+          </div>
+
+          <div class="bg-white p-7 rounded-lg border border-slate-200/90 hover:border-crimson/50 hover:shadow-md transition-all">
+            <div class="w-10 h-10 rounded-md bg-navy/5 text-navy flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M8 20h8M12 18v2M7 12c2-3 4-3 5 0s3 3 5 0"/></svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-navy">Έγχρωμο Υπερηχογράφημα Καρδιάς (Triplex)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Λεπτομερής απεικόνιση των καρδιακών κοιλοτήτων, των βαλβίδων και της συσταλτικότητας του μυοκαρδίου.</p>
+          </div>
+
+          <div class="bg-white p-7 rounded-lg border border-slate-200/90 hover:border-crimson/50 hover:shadow-md transition-all">
+            <div class="w-10 h-10 rounded-md bg-navy/5 text-navy flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-navy">Δοκιμασία Κόπωσης (Τεστ Κόπωσης)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Έλεγχος της καρδιακής λειτουργίας υπό ελεγχόμενη σωματική άσκηση σε κυλιόμενο τάπητα για τη διάγνωση στεφανιαίας νόσου και την εκτίμηση της αντοχής.</p>
+          </div>
+
+          <div class="bg-white p-7 rounded-lg border border-slate-200/90 hover:border-crimson/50 hover:shadow-md transition-all">
+            <div class="w-10 h-10 rounded-md bg-navy/5 text-navy flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-navy">Holter Ρυθμού</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">24ωρη - 48ωρη καταγραφή καρδιακού ρυθμού στις συνθήκες της καθημερινότητας.</p>
+          </div>
+
+          <div class="bg-white p-7 rounded-lg border border-slate-200/90 hover:border-crimson/50 hover:shadow-md transition-all">
+            <div class="w-10 h-10 rounded-md bg-navy/5 text-navy flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-navy">Προληπτικός &amp; Προαθλητικός Έλεγχος</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Καρδιολογικό check-up, ρύθμιση αρτηριακής υπέρτασης και δυσλιπιδαιμίας, καθώς και χορήγηση βεβαιώσεων άθλησης.</p>
+          </div>
+        </div>
+
+        <!-- Διαδραστική Προετοιμασία Εξετάσεων (Tabs) -->
+        <div class="mt-10 bg-white rounded-xl border border-slate-200 p-6 sm:p-7 shadow-sm">
+          <div class="text-sm font-semibold text-navy mb-3">
+            Οδηγίες Προετοιμασίας ανά Εξέταση (επιλέξτε εξέταση):
+          </div>
+          <div class="flex flex-wrap gap-2 mb-4" role="tablist">
+            <button type="button" class="prep-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-crimson text-white transition-colors" data-prep="stress">Δοκιμασία Κόπωσης</button>
+            <button type="button" class="prep-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-navy hover:text-white transition-colors" data-prep="triplex">Triplex Καρδιάς &amp; ΗΚΓ</button>
+            <button type="button" class="prep-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-navy hover:text-white transition-colors" data-prep="holter">Holter Ρυθμού</button>
+            <button type="button" class="prep-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-navy hover:text-white transition-colors" data-prep="checkup">Πλήρες Check-up</button>
+          </div>
+          <div id="prepPanel" class="p-4 rounded-lg bg-slate-50 border-l-4 border-crimson text-sm text-slate-700 leading-relaxed">
+            <strong class="text-navy">Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. SECTION: Ο ΧΩΡΟΣ ΤΟΥ ΙΑΤΡΕΙΟΥ — 12 ΦΩΤΟΓΡΑΦΙΕΣ (LIGHTBOX) & ΒΙΝΤΕΟ
+         ====================================================================== -->
+    <section id="clinic-space" class="py-20 lg:py-24 bg-white scroll-mt-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Πατρόκλου 17, Λάρισα</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-navy tracking-tight">Ο χώρος του ιατρείου — Φωτογραφίες &amp; Βίντεο</h2>
+          <div class="mt-4 w-12 h-0.5 bg-crimson"></div>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
             Παρουσίαση των χώρων υποδοχής, εξέτασης και διαγνωστικού εξοπλισμού στην Πατρόκλου 17 στη Λάρισα. Πατήστε σε οποιαδήποτε φωτογραφία για μεγέθυνση.
           </p>
-
-          <div class="clinic-gallery" id="clinicGallery">
-            <img src="media/space-1.jpg" alt="Χώρος ιατρείου — Υποδοχή και αναμονή 1" loading="lazy">
-            <img src="media/space-2.jpg" alt="Χώρος ιατρείου — Υποδοχή και αναμονή 2" loading="lazy">
-            <img src="media/space-3.jpg" alt="Χώρος ιατρείου — Εξεταστήριο 1" loading="lazy">
-            <img src="media/space-4.jpg" alt="Χώρος ιατρείου — Εξεταστήριο 2" loading="lazy">
-            <img src="media/space-5.jpg" alt="Χώρος ιατρείου — Διαγνωστικός εξοπλισμός 1" loading="lazy">
-            <img src="media/space-6.jpg" alt="Χώρος ιατρείου — Διαγνωστικός εξοπλισμός 2" loading="lazy">
-            <img src="media/space-7.jpg" alt="Χώρος ιατρείου — Υπερηχογράφος καρδιάς" loading="lazy">
-            <img src="media/space-8.jpg" alt="Χώρος ιατρείου — Δοκιμασία κόπωσης" loading="lazy">
-            <img src="media/space-9.jpg" alt="Χώρος ιατρείου — Γραφείο ιατρού 1" loading="lazy">
-            <img src="media/space-10.jpg" alt="Χώρος ιατρείου — Γραφείο ιατρού 2" loading="lazy">
-            <img src="media/space-11.jpg" alt="Χώρος ιατρείου — Εσωτερικός χώρος 1" loading="lazy">
-            <img src="media/space-12.jpg" alt="Χώρος ιατρείου — Εσωτερικός χώρος 2" loading="lazy">
-          </div>
-
-          <div class="clinic-video-wrap">
-            <video controls preload="metadata" poster="media/space-1.jpg">
-              <source src="media/clinic-tour.mp4" type="video/mp4">
-              Ο browser σας δεν υποστηρίζει την αναπαραγωγή βίντεο.
-            </video>
-          </div>
         </div>
 
-        <article id="services" class="card" style="margin-top: 20px;">
-          <h3>Διαγνωστικός Έλεγχος</h3>
-          <p>
-            Στο ιατρείο πραγματοποιείται πλήρης κλινικός και εργαστηριακός καρδιολογικός έλεγχος,
-            κατόπιν ραντεβού, με σύγχρονο διαγνωστικό εξοπλισμό.
-          </p>
-          <ul class="list-clean">
-            <li>
-              <strong>Κλινική Καρδιολογική Εξέταση:</strong> Λήψη αναλυτικού ιατρικού ιστορικού,
-              φυσική εξέταση, μέτρηση αρτηριακής πίεσης και εκτίμηση καρδιαγγειακού κινδύνου.
-            </li>
-            <li>
-              <strong>Ηλεκτροκαρδιογράφημα (ΗΚΓ):</strong> Καταγραφή της ηλεκτρικής δραστηριότητας
-              της καρδιάς για τον έλεγχο αρρυθμιών, ισχαιμίας και διαταραχών αγωγιμότητας.
-            </li>
-            <li>
-              <strong>Έγχρωμο Υπερηχογράφημα Καρδιάς (Triplex):</strong> Λεπτομερής απεικόνιση
-              των καρδιακών κοιλοτήτων, των βαλβίδων και της συσταλτικότητας του μυοκαρδίου.
-            </li>
-            <li>
-              <strong>Δοκιμασία Κόπωσης (Τεστ Κόπωσης):</strong> Έλεγχος της καρδιακής λειτουργίας
-              υπό ελεγχόμενη σωματική άσκηση σε κυλιόμενο τάπητα για τη διάγνωση στεφανιαίας νόσου
-              και την εκτίμηση της αντοχής.
-            </li>
-            <li>
-              <strong>Holter Ρυθμού:</strong> 24ωρη - 48ωρη καταγραφή
-              καρδιακού ρυθμού στις συνθήκες της καθημερινότητας.
-            </li>
-            <li>
-              <strong>Προληπτικός &amp; Προαθλητικός Έλεγχος:</strong> Καρδιολογικό check-up,
-              ρύθμιση αρτηριακής υπέρτασης και δυσλιπιδαιμίας, καθώς και χορήγηση βεβαιώσεων άθλησης.
-            </li>
-          </ul>
+        <div id="clinicGallery" class="mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <img src="media/space-1.jpg" alt="Χώρος ιατρείου — Υποδοχή και αναμονή 1" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-2.jpg" alt="Χώρος ιατρείου — Υποδοχή και αναμονή 2" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-3.jpg" alt="Χώρος ιατρείου — Εξεταστήριο 1" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-4.jpg" alt="Χώρος ιατρείου — Εξεταστήριο 2" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-5.jpg" alt="Χώρος ιατρείου — Διαγνωστικός εξοπλισμός 1" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-6.jpg" alt="Χώρος ιατρείου — Διαγνωστικός εξοπλισμός 2" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-7.jpg" alt="Χώρος ιατρείου — Υπερηχογράφος καρδιάς" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-8.jpg" alt="Χώρος ιατρείου — Δοκιμασία κόπωσης" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-9.jpg" alt="Χώρος ιατρείου — Γραφείο ιατρού 1" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-10.jpg" alt="Χώρος ιατρείου — Γραφείο ιατρού 2" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-11.jpg" alt="Χώρος ιατρείου — Εσωτερικός χώρος 1" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+          <img src="media/space-12.jpg" alt="Χώρος ιατρείου — Εσωτερικός χώρος 2" loading="lazy" class="w-full h-44 sm:h-48 object-cover rounded-lg border border-slate-200 cursor-zoom-in hover:scale-[1.02] hover:shadow-md transition-all">
+        </div>
 
-          <!-- ΔΙΑΔΡΑΣΤΙΚΗ ΠΡΟΕΤΟΙΜΑΣΙΑ ΕΞΕΤΑΣΕΩΝ -->
-          <div class="prep-box">
-            <div class="prep-title">Οδηγίες Προετοιμασίας ανά Εξέταση (επιλέξτε εξέταση):</div>
-            <div class="prep-tabs" role="tablist">
-              <button type="button" class="prep-tab active" data-prep="stress">Δοκιμασία Κόπωσης</button>
-              <button type="button" class="prep-tab" data-prep="triplex">Triplex Καρδιάς &amp; ΗΚΓ</button>
-              <button type="button" class="prep-tab" data-prep="holter">Holter Ρυθμού</button>
-              <button type="button" class="prep-tab" data-prep="checkup">Πλήρες Check-up</button>
-            </div>
-            <div id="prepPanel" class="prep-panel">
-              <strong>Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.
-            </div>
-          </div>
-        </article>
+        <div class="mt-8 rounded-xl overflow-hidden border border-slate-200 bg-black shadow-md">
+          <video controls preload="metadata" poster="media/space-1.jpg" class="w-full max-h-[500px] block">
+            <source src="media/clinic-tour.mp4" type="video/mp4">
+            Ο browser σας δεν υποστηρίζει την αναπαραγωγή βίντεο.
+          </video>
+        </div>
+      </div>
+    </section>
 
-        <!-- ΚΑΡΤΕΣ ΥΓΕΙΑΣ ΑΘΛΗΤΗ & Α.Δ.Υ.Μ. -->
-        <article id="athlete-forms" class="card" style="margin-top: 20px;">
-          <h3>Κάρτες Υγείας Αθλητή &amp; Α.Δ.Υ.Μ. (Εκτυπώσιμα Έντυπα)</h3>
-          <p>
+    <!-- ======================================================================
+         6. SECTION: ΚΑΡΤΕΣ ΑΘΛΗΤΗ, Α.Δ.Υ.Μ. & ΕΝΤΥΠΑ ΔΙΑΤΡΟΦΗΣ (PDF)
+         ====================================================================== -->
+    <section id="athlete-forms" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80 scroll-mt-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 space-y-10">
+
+        <!-- Κάρτες Υγείας Αθλητή & Α.Δ.Υ.Μ. -->
+        <article class="bg-white rounded-xl border border-slate-200 p-7 sm:p-8 shadow-sm">
+          <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Εκτυπώσιμα Έντυπα PDF</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold text-navy tracking-tight">Κάρτες Υγείας Αθλητή &amp; Α.Δ.Υ.Μ.</h2>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed max-w-3xl">
             Εκτυπώστε το επίσημο έντυπο της ομοσπονδίας σας (ή το σχολικό Α.Δ.Υ.Μ.), συμπληρώστε τα στοιχεία του αθλητή και φέρτε το μαζί σας στο ραντεβού (με μία πρόσφατη φωτογραφία τύπου ταυτότητας όπου απαιτείται).
           </p>
-          <div class="passion-links">
-            <a class="passion-link" href="forms/ΕΠΟ.pdf" target="_blank" rel="noopener noreferrer">⚽ Ποδόσφαιρο (ΕΠΟ)</a>
-            <a class="passion-link" href="forms/ΜΠΑΣΚΕΤ.pdf" target="_blank" rel="noopener noreferrer">🏀 Μπάσκετ (ΕΟΚ)</a>
-            <a class="passion-link" href="forms/ΒΟΛΛΕΫ.pdf" target="_blank" rel="noopener noreferrer">🏐 Βόλεϊ (ΕΟΠΕ)</a>
-            <a class="passion-link" href="forms/ΚΟΛΥΜΒΗΣΗ.pdf" target="_blank" rel="noopener noreferrer">🏊 Κολύμβηση / Υγρός Στίβος (ΚΟΕ)</a>
-            <a class="passion-link" href="forms/ΣΤΙΒΟΣ.pdf" target="_blank" rel="noopener noreferrer">🏃 Στίβος (ΣΕΓΑΣ)</a>
-            <a class="passion-link" href="forms/ΧΑΝΤΜΠΟΛ.pdf" target="_blank" rel="noopener noreferrer">🤾 Χάντμπολ (ΟΧΕ)</a>
-            <a class="passion-link" href="forms/ΤΑΕΚΒΟΝΤΟ.pdf" target="_blank" rel="noopener noreferrer">🥋 Ταεκβοντό (ΕΛΟΤ)</a>
-            <a class="passion-link" href="forms/Γυμναστική Ενόργανη Ρυθμική Τραμπολίνο.pdf" target="_blank" rel="noopener noreferrer">🤸 Γυμναστική (ΕΓΟ)</a>
-            <a class="passion-link" href="forms/Ατομικό Δελτίο Υγείας Μαθητή.pdf" target="_blank" rel="noopener noreferrer">🏫 Σχολικό Α.Δ.Υ.Μ.</a>
+          <div class="mt-6 flex flex-wrap gap-2.5">
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/ΕΠΟ.pdf" target="_blank" rel="noopener noreferrer">⚽ Ποδόσφαιρο (ΕΠΟ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/ΜΠΑΣΚΕΤ.pdf" target="_blank" rel="noopener noreferrer">🏀 Μπάσκετ (ΕΟΚ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/ΒΟΛΛΕΫ.pdf" target="_blank" rel="noopener noreferrer">🏐 Βόλεϊ (ΕΟΠΕ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/ΚΟΛΥΜΒΗΣΗ.pdf" target="_blank" rel="noopener noreferrer">🏊 Κολύμβηση / Υγρός Στίβος (ΚΟΕ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/ΣΤΙΒΟΣ.pdf" target="_blank" rel="noopener noreferrer">🏃 Στίβος (ΣΕΓΑΣ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/ΧΑΝΤΜΠΟΛ.pdf" target="_blank" rel="noopener noreferrer">🤾 Χάντμπολ (ΟΧΕ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/ΤΑΕΚΒΟΝΤΟ.pdf" target="_blank" rel="noopener noreferrer">🥋 Ταεκβοντό (ΕΛΟΤ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/Γυμναστική Ενόργανη Ρυθμική Τραμπολίνο.pdf" target="_blank" rel="noopener noreferrer">🤸 Γυμναστική (ΕΓΟ)</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/Ατομικό Δελτίο Υγείας Μαθητή.pdf" target="_blank" rel="noopener noreferrer">🏫 Σχολικό Α.Δ.Υ.Μ.</a>
           </div>
-          <p class="legal-note">
-            Τα αρχεία ανοίγουν σε μορφή PDF έτοιμα για αποθήκευση ή εκτύπωση.
-          </p>
+          <p class="mt-4 text-xs text-slate-500">Τα αρχεία ανοίγουν σε μορφή PDF έτοιμα για αποθήκευση ή εκτύπωση.</p>
         </article>
 
-        <!-- ΧΡΗΣΙΜΑ ΕΝΤΥΠΑ & ΟΔΗΓΙΕΣ ΔΙΑΤΡΟΦΗΣ -->
-        <article id="patient-guides" class="card" style="margin-top: 20px;">
-          <h3>Χρήσιμα Έντυπα &amp; Οδηγίες Διατροφής</h3>
-          <p>
+        <!-- Χρήσιμα Έντυπα & Οδηγίες Διατροφής -->
+        <article id="patient-guides" class="bg-white rounded-xl border border-slate-200 p-7 sm:p-8 shadow-sm scroll-mt-24">
+          <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Οδηγοί Ασθενών</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-semibold text-navy tracking-tight">Χρήσιμα Έντυπα &amp; Οδηγίες Διατροφής</h2>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed max-w-3xl">
             Εκτυπώσιμο ημερολόγιο καταγραφής αρτηριακής πίεσης και βασικές διατροφικές οδηγίες για ασθενείς του ιατρείου.
           </p>
-          <div class="passion-links">
-            <a class="passion-link" href="forms/Ημερολόγιο Αρτηριακής Πίεσης 10 Ημερών.pdf" target="_blank" rel="noopener noreferrer">🩺 Ημερολόγιο Πίεσης 10 Ημερών</a>
-            <a class="passion-link" href="forms/Διατροφικές Οδηγίες για Σακχαρώδη Διαβήτη.pdf" target="_blank" rel="noopener noreferrer">🥗 Διατροφή για Σακχαρώδη Διαβήτη</a>
-            <a class="passion-link" href="forms/Διατροφικές Οδηγίες για Υπερλιπιδαιμία.pdf" target="_blank" rel="noopener noreferrer">❤️ Διατροφή για Υπερλιπιδαιμία</a>
-            <a class="passion-link" href="forms/Διατροφικές Οδηγίες για Υπερουριχαιμία (Ουρικό Οξύ).pdf" target="_blank" rel="noopener noreferrer">💧 Διατροφή για Υπερουριχαιμία (Ουρικό Οξύ)</a>
+          <div class="mt-6 flex flex-wrap gap-2.5">
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/Ημερολόγιο Αρτηριακής Πίεσης 10 Ημερών.pdf" target="_blank" rel="noopener noreferrer">🩺 Ημερολόγιο Πίεσης 10 Ημερών</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/Διατροφικές Οδηγίες για Σακχαρώδη Διαβήτη.pdf" target="_blank" rel="noopener noreferrer">🥗 Διατροφή για Σακχαρώδη Διαβήτη</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/Διατροφικές Οδηγίες για Υπερλιπιδαιμία.pdf" target="_blank" rel="noopener noreferrer">❤️ Διατροφή για Υπερλιπιδαιμία</a>
+            <a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-sm font-medium text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="forms/Διατροφικές Οδηγίες για Υπερουριχαιμία (Ουρικό Οξύ).pdf" target="_blank" rel="noopener noreferrer">💧 Διατροφή για Υπερουριχαιμία (Ουρικό Οξύ)</a>
           </div>
-          <p class="legal-note">
-            Τα αρχεία ανοίγουν σε μορφή PDF έτοιμα για αποθήκευση ή εκτύπωση.
-          </p>
+          <p class="mt-4 text-xs text-slate-500">Τα αρχεία ανοίγουν σε μορφή PDF έτοιμα για αποθήκευση ή εκτύπωση.</p>
         </article>
 
-        <!-- ΣΥΝΔΕΣΜΟΙ ΠΡΟΣ ΤΙΣ ΥΠΟΣΕΛΙΔΕΣ ΑΡΘΡΩΝ -->
-        <div class="subpages-grid">
-          <article class="card subpage-teaser">
+        <!-- Σύνδεσμοι προς Υποσελίδες Άρθρων (iatrika-arthra.html & genika.html) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="bg-white rounded-xl border border-slate-200 p-7 flex flex-col justify-between gap-5 shadow-sm hover:border-crimson/50 transition-colors">
             <div>
-              <h3>Ιατρικά Άρθρα</h3>
-              <p>
+              <span class="text-xs font-bold tracking-[0.16em] text-crimson uppercase">Ενημέρωση</span>
+              <h3 class="mt-2 text-xl font-semibold text-navy">Ιατρικά Άρθρα</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
                 Ενημερωτικά κείμενα για την αρτηριακή υπέρταση, τον προαθλητικό έλεγχο στα παιδιά, το ανεύρυσμα θωρακικής αορτής και τα επείγοντα στην καρδιολογία.
               </p>
             </div>
-            <a class="btn-accent" href="iatrika-arthra.html">Ανάγνωση Ιατρικών Άρθρων →</a>
+            <a href="iatrika-arthra.html" class="inline-flex items-center gap-2 self-start px-5 py-2.5 rounded-md bg-navy hover:bg-crimson text-white text-xs font-semibold tracking-wider uppercase transition-colors">
+              Ανάγνωση Ιατρικών Άρθρων →
+            </a>
           </article>
 
-          <article class="card subpage-teaser">
+          <article class="bg-white rounded-xl border border-slate-200 p-7 flex flex-col justify-between gap-5 shadow-sm hover:border-crimson/50 transition-colors">
             <div>
-              <h3>Γενικά μιλώντας...</h3>
-              <p>
+              <span class="text-xs font-bold tracking-[0.16em] text-crimson uppercase">Σκέψεις &amp; Σημειώσεις</span>
+              <h3 class="mt-2 text-xl font-semibold text-navy">Γενικά μιλώντας...</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
                 Κείμενα, σκέψεις και σημειώσεις επί παντός επιστητού, δημοσιευμένα σε τακτικά ή άτακτα χρονικά διαστήματα.
               </p>
             </div>
-            <a class="btn-accent" href="genika.html">Μετάβαση στην ενότητα →</a>
+            <a href="genika.html" class="inline-flex items-center gap-2 self-start px-5 py-2.5 rounded-md bg-navy hover:bg-crimson text-white text-xs font-semibold tracking-wider uppercase transition-colors">
+              Μετάβαση στην ενότητα →
+            </a>
           </article>
         </div>
+      </div>
+    </section>
 
-        <!-- ΔΙΑΔΡΑΣΤΙΚΑ ΕΡΓΑΛΕΙΑ ΥΓΕΙΑΣ -->
-        <article id="health-tools" class="card" style="margin-top: 20px;">
-          <h3>Διαδραστικά Εργαλεία Αυτοελέγχου</h3>
-          <p>
+    <!-- ======================================================================
+         7. SECTION: ΔΙΑΔΡΑΣΤΙΚΑ ΕΡΓΑΛΕΙΑ ΥΓΕΙΑΣ (BMI & ΠΙΕΣΗ ESC)
+         ====================================================================== -->
+    <section id="health-tools" class="py-20 lg:py-24 bg-white scroll-mt-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Αυτοέλεγχος</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-navy tracking-tight">Διαδραστικά Εργαλεία Υγείας</h2>
+          <div class="mt-4 w-12 h-0.5 bg-crimson"></div>
+          <p class="mt-4 text-sm text-slate-600">
             Ενδεικτικοί υπολογισμοί για την καθημερινή ενημέρωση των ασθενών. Τα αποτελέσματα δεν αποτελούν ιατρική διάγνωση.
           </p>
-
-          <div class="tools-grid">
-            <div class="tool-box">
-              <h4>1. Υπολογιστής Δείκτη Μάζας Σώματος (BMI)</h4>
-              <div class="tool-row">
-                <input id="bmiHeight" class="tool-input" type="number" min="100" max="240" placeholder="Ύψος (cm) π.χ. 175">
-                <input id="bmiWeight" class="tool-input" type="number" min="30" max="250" placeholder="Βάρος (kg) π.χ. 78">
-                <button id="calcBmiBtn" class="btn-accent" type="button">Υπολογισμός</button>
-              </div>
-              <div id="bmiResult" class="tool-result"></div>
-            </div>
-
-            <div class="tool-box">
-              <h4>2. Εκτίμηση Αρτηριακής Πίεσης (ESC)</h4>
-              <div class="tool-row">
-                <input id="bpSys" class="tool-input" type="number" min="60" max="260" placeholder="Συστολική (μεγάλη)">
-                <input id="bpDia" class="tool-input" type="number" min="40" max="160" placeholder="Διαστολική (μικρή)">
-                <button id="calcBpBtn" class="btn-accent" type="button">Αξιολόγηση</button>
-              </div>
-              <div id="bpResult" class="tool-result"></div>
-            </div>
-          </div>
-        </article>
-
-        <!-- ΣΥΧΝΕΣ ΕΡΩΤΗΣΕΙΣ (FAQ) -->
-        <article id="faq" class="card" style="margin-top: 20px;">
-          <h3>Συχνές Ερωτήσεις (FAQ)</h3>
-          <p>Χρήσιμες πληροφορίες για την επίσκεψή σας στο ιατρείο.</p>
-
-          <div class="articles-list">
-            <details class="article-item">
-              <summary>Χρειάζεται προγραμματισμένο ραντεβού για εξέταση;</summary>
-              <p>
-                Ναι, η εξυπηρέτηση γίνεται κατόπιν τηλεφωνικού ραντεβού (2410 539420 ή 6974 054207) ώστε να αποφεύγεται η αναμονή και να αφιερώνεται ο απαραίτητος χρόνος σε κάθε ασθενή. Έκτακτα περιστατικά αξιολογούνται κατά προτεραιότητα κατόπιν τηλεφωνικής συνεννόησης.
-              </p>
-            </details>
-
-            <details class="article-item">
-              <summary>Τι να έχω μαζί μου στην πρώτη επίσκεψη;</summary>
-              <p>
-                Καλό είναι να έχετε μαζί σας τον ΑΜΚΑ σας, πρόσφατες αιματολογικές ή βιοχημικές εξετάσεις, προηγούμενα ηλεκτροκαρδιογραφήματα ή υπερηχογραφήματα καρδιάς, καθώς και τη λίστα των φαρμάκων που λαμβάνετε καθημερινά.
-              </p>
-            </details>
-
-            <details class="article-item">
-              <summary>Πόσο διαρκεί ένας πλήρης καρδιολογικός έλεγχος;</summary>
-              <p>
-                Η κλινική εξέταση μαζί με το ηλεκτροκαρδιογράφημα και το έγχρωμο Triplex καρδιάς διαρκούν συνήθως περίπου 30–40 λεπτά. Εάν περιλαμβάνεται και δοκιμασία κόπωσης, υπολογίστε συνολικά περίπου 45–60 λεπτά.
-              </p>
-            </details>
-
-            <details class="article-item">
-              <summary>Πραγματοποιείται ηλεκτρονική συνταγογράφηση φαρμάκων και εξετάσεων;</summary>
-              <p>
-                Ναι, στο ιατρείο εκδίδονται κανονικά ηλεκτρονικές συνταγές φαρμάκων και παραπεμπτικά διαγνωστικών εξετάσεων μέσω του συστήματος ΗΔΙΚΑ / ΕΟΠΥΥ.
-              </p>
-            </details>
-          </div>
-        </article>
-
-        <!-- ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ ΛΕΙΤΟΥΡΓΙΑΣ (ΩΡΑ ΕΛΛΑΔΑΣ: Europe/Athens) -->
-        <article id="schedule" class="card" style="margin-top: 20px;">
-          <div class="hours-header">
-            <h3>Ωράριο Λειτουργίας</h3>
-            <span id="sectionHoursBadge" class="hours-badge is-closed">
-              <span id="sectionHoursDot" class="status-dot closed"></span>
-              <span id="sectionHoursText">Έλεγχος...</span>
-            </span>
-          </div>
-          <p id="sectionHoursDetail"></p>
-
-          <table class="hours-table" aria-label="Εβδομαδιαίο ωράριο λειτουργίας">
-            <tbody id="scheduleBody"></tbody>
-          </table>
-
-          <p class="legal-note">
-            Οι ώρες υπολογίζονται αυτόματα με ώρα Ελλάδας (Europe/Athens). Η εξυπηρέτηση γίνεται κατόπιν συνεννόησης/ραντεβού.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ΞΕΧΩΡΙΣΤΗ ΓΩΝΙΑ ΑΓΑΠΗΣ: ΣΑΜΑΡΙΝΑ & ΑΕΛ -->
-    <section id="passions" class="section-block" style="padding-top: 0;">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Ξεχωριστή Γωνιά Αγάπης</h2>
         </div>
 
-        <div class="passions-grid">
-          <article class="card">
-            <h3>Σαμαρίνα Πίνδου (1.450 μ.)</h3>
-            <p>
-              Το ψηλότερο κεφαλοχώρι της Ελλάδας στις πλαγιές του Σμόλικα, τόπος ριζών, παράδοσης και καθαρού βουνίσιου αέρα. Παρακολούθηση ζωντανών μετεωρολογικών δεδομένων από τον τοπικό σταθμό <strong>ISAMAR38</strong>.
-            </p>
-            <div class="passion-links">
-              <a class="passion-link" href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">🌡️ Live Σταθμός ISAMAR38</a>
-              <a class="passion-link" href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer">📷 Live Κάμερες</a>
-              <a class="passion-link" href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer">📰 Νέα Σαμαρίνας</a>
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- BMI Calculator -->
+          <div class="bg-slate-50 rounded-xl border border-slate-200 p-6 sm:p-7">
+            <h3 class="text-lg font-semibold text-navy">1. Υπολογιστής Δείκτη Μάζας Σώματος (BMI)</h3>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <input id="bmiHeight" type="number" min="100" max="240" placeholder="Ύψος (cm) π.χ. 175" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy">
+              <input id="bmiWeight" type="number" min="30" max="250" placeholder="Βάρος (kg) π.χ. 78" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy">
+              <button id="calcBmiBtn" type="button" class="px-5 py-2.5 rounded-lg bg-crimson hover:bg-crimson-hover text-white text-sm font-semibold transition-colors">Υπολογισμός</button>
             </div>
-          </article>
+            <div id="bmiResult" class="hidden mt-4 p-3.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700"></div>
+          </div>
 
-          <article class="card">
-            <h3>Α.Ε.Λ. — Αθλητική Ένωση Λάρισας</h3>
-            <p>
-              Η «Βασίλισσα του Κάμπου», σύμβολο της Λάρισας και μοναδική επαρχιακή ομάδα που κατέκτησε το Πρωτάθλημα Ελλάδας (1988) και δύο Κύπελλα Ελλάδας (1985, 2007).
-            </p>
-            <div class="passion-links">
-              <a class="passion-link" href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer">🐴 ΠΑΕ ΑΕΛ</a>
-              <a class="passion-link" href="https://www.aelole.gr/" target="_blank" rel="noopener noreferrer">⚽ AEL Ole</a>
-              <a class="passion-link" href="https://el.wikipedia.org/wiki/%CE%91.%CE%95.%CE%9B._(%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD)" target="_blank" rel="noopener noreferrer">📜 Ιστορικό Αρχείο</a>
-              <a class="passion-link" href="https://www.youtube.com/@vissini-tv" target="_blank" rel="noopener noreferrer">📺 VISSINI TV</a>
+          <!-- Blood Pressure Evaluator -->
+          <div class="bg-slate-50 rounded-xl border border-slate-200 p-6 sm:p-7">
+            <h3 class="text-lg font-semibold text-navy">2. Εκτίμηση Αρτηριακής Πίεσης (ESC)</h3>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <input id="bpSys" type="number" min="60" max="260" placeholder="Συστολική (μεγάλη)" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy">
+              <input id="bpDia" type="number" min="40" max="160" placeholder="Διαστολική (μικρή)" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy">
+              <button id="calcBpBtn" type="button" class="px-5 py-2.5 rounded-lg bg-crimson hover:bg-crimson-hover text-white text-sm font-semibold transition-colors">Αξιολόγηση</button>
             </div>
-          </article>
+            <div id="bpResult" class="hidden mt-4 p-3.5 rounded-lg bg-white border border-slate-200 text-sm text-slate-700"></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section-block" style="padding-top: 0;">
-      <div class="container">
-        <div class="card">
-          <h3>Στοιχεία Επικοινωνίας</h3>
-          <p>
-            Διεύθυνση: Πατρόκλου 17, Λάρισα 412 23 • Σταθερό: <a href="tel:2410539420" style="color: inherit;">2410539420</a> • Κινητό: <a href="tel:6974054207" style="color: inherit;">6974054207</a> • Email: <a href="mailto:pikrosk@gmail.com" style="color: inherit;">pikrosk@gmail.com</a>
-          </p>
+    <!-- ======================================================================
+         8. SECTION: ΣΥΧΝΕΣ ΕΡΩΤΗΣΕΙΣ (FAQ)
+         ====================================================================== -->
+    <section id="faq" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80 scroll-mt-24">
+      <div class="max-w-5xl mx-auto px-6 lg:px-10">
+        <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Χρήσιμες Πληροφορίες</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-navy tracking-tight">Συχνές Ερωτήσεις (FAQ)</h2>
+        <div class="mt-4 w-12 h-0.5 bg-crimson"></div>
+
+        <div class="mt-10 space-y-3">
+          <details class="group bg-white rounded-lg border border-slate-200 open:border-crimson/50 transition-colors">
+            <summary class="flex items-center justify-between cursor-pointer list-none px-6 py-4 text-[15px] font-semibold text-navy group-open:text-crimson">
+              <span>Χρειάζεται προγραμματισμένο ραντεβού για εξέταση;</span>
+              <span class="ml-4 text-xl font-light text-slate-400 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <div class="px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+              Ναι, η εξυπηρέτηση γίνεται κατόπιν τηλεφωνικού ραντεβού (2410 539420 ή 6974 054207) ώστε να αποφεύγεται η αναμονή και να αφιερώνεται ο απαραίτητος χρόνος σε κάθε ασθενή. Έκτακτα περιστατικά αξιολογούνται κατά προτεραιότητα κατόπιν τηλεφωνικής συνεννόησης.
+            </div>
+          </details>
+
+          <details class="group bg-white rounded-lg border border-slate-200 open:border-crimson/50 transition-colors">
+            <summary class="flex items-center justify-between cursor-pointer list-none px-6 py-4 text-[15px] font-semibold text-navy group-open:text-crimson">
+              <span>Τι να έχω μαζί μου στην πρώτη επίσκεψη;</span>
+              <span class="ml-4 text-xl font-light text-slate-400 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <div class="px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+              Καλό είναι να έχετε μαζί σας τον ΑΜΚΑ σας, πρόσφατες αιματολογικές ή βιοχημικές εξετάσεις, προηγούμενα ηλεκτροκαρδιογραφήματα ή υπερηχογραφήματα καρδιάς, καθώς και τη λίστα των φαρμάκων που λαμβάνετε καθημερινά.
+            </div>
+          </details>
+
+          <details class="group bg-white rounded-lg border border-slate-200 open:border-crimson/50 transition-colors">
+            <summary class="flex items-center justify-between cursor-pointer list-none px-6 py-4 text-[15px] font-semibold text-navy group-open:text-crimson">
+              <span>Πόσο διαρκεί ένας πλήρης καρδιολογικός έλεγχος;</span>
+              <span class="ml-4 text-xl font-light text-slate-400 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <div class="px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+              Η κλινική εξέταση μαζί με το ηλεκτροκαρδιογράφημα και το έγχρωμο Triplex καρδιάς διαρκούν συνήθως περίπου 30–40 λεπτά. Εάν περιλαμβάνεται και δοκιμασία κόπωσης, υπολογίστε συνολικά περίπου 45–60 λεπτά.
+            </div>
+          </details>
+
+          <details class="group bg-white rounded-lg border border-slate-200 open:border-crimson/50 transition-colors">
+            <summary class="flex items-center justify-between cursor-pointer list-none px-6 py-4 text-[15px] font-semibold text-navy group-open:text-crimson">
+              <span>Πραγματοποιείται ηλεκτρονική συνταγογράφηση φαρμάκων και εξετάσεων;</span>
+              <span class="ml-4 text-xl font-light text-slate-400 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <div class="px-6 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+              Ναι, στο ιατρείο εκδίδονται κανονικά ηλεκτρονικές συνταγές φαρμάκων και παραπεμπτικά διαγνωστικών εξετάσεων μέσω του συστήματος ΗΔΙΚΑ / ΕΟΠΥΥ.
+            </div>
+          </details>
         </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. SECTION: ΞΕΧΩΡΙΣΤΗ ΓΩΝΙΑ ΑΓΑΠΗΣ — ΣΑΜΑΡΙΝΑ & Α.Ε.Λ.
+         ====================================================================== -->
+    <section id="passions" class="py-20 lg:py-24 bg-white scroll-mt-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <span class="text-xs font-semibold tracking-[0.18em] text-crimson uppercase">Προσωπικός Χώρος</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-navy tracking-tight">Ξεχωριστή Γωνιά Αγάπης</h2>
+          <div class="mt-4 w-12 h-0.5 bg-crimson"></div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="bg-slate-50 rounded-xl border border-slate-200 p-7 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-bold tracking-[0.16em] text-crimson uppercase">Πίνδος • 1.450 μ.</div>
+              <h3 class="mt-2 text-xl font-semibold text-navy">Σαμαρίνα Πίνδου (1.450 μ.)</h3>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                Το ψηλότερο κεφαλοχώρι της Ελλάδας στις πλαγιές του Σμόλικα, τόπος ριζών, παράδοσης και καθαρού βουνίσιου αέρα. Παρακολούθηση ζωντανών μετεωρολογικών δεδομένων από τον τοπικό σταθμό <strong>ISAMAR38</strong>.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <a class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="https://pikrosk-ctrl.github.io/samarinaliveweather/" target="_blank" rel="noopener noreferrer">🌡️ Live Σταθμός ISAMAR38</a>
+              <a class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="https://www.forecastweather.gr/kameres/makedonias/samarina-grevenon.html" target="_blank" rel="noopener noreferrer">📷 Live Κάμερες</a>
+              <a class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="https://samarina.gr/idiseografia/" target="_blank" rel="noopener noreferrer">📰 Νέα Σαμαρίνας</a>
+            </div>
+          </article>
+
+          <article class="bg-slate-50 rounded-xl border border-slate-200 p-7 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-bold tracking-[0.16em] text-crimson uppercase">Βυσσινί Ιστορία</div>
+              <h3 class="mt-2 text-xl font-semibold text-navy">Α.Ε.Λ. — Αθλητική Ένωση Λάρισας</h3>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                Η «Βασίλισσα του Κάμπου», σύμβολο της Λάρισας και μοναδική επαρχιακή ομάδα που κατέκτησε το Πρωτάθλημα Ελλάδας (1988) και δύο Κύπελλα Ελλάδας (1985, 2007).
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <a class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="https://www.aelfc.gr/" target="_blank" rel="noopener noreferrer">🐴 ΠΑΕ ΑΕΛ</a>
+              <a class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="https://www.aelole.gr/" target="_blank" rel="noopener noreferrer">⚽ AEL Ole</a>
+              <a class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="https://el.wikipedia.org/wiki/%CE%91.%CE%95.%CE%9B._(%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF_%CE%B1%CE%BD%CE%B4%CF%81%CF%8E%CE%BD)" target="_blank" rel="noopener noreferrer">📜 Ιστορικό Αρχείο</a>
+              <a class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-navy hover:bg-crimson hover:text-white hover:border-crimson transition-colors" href="https://www.youtube.com/@vissini-tv" target="_blank" rel="noopener noreferrer">📺 VISSINI TV</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. SECTION: ΔΥΝΑΜΙΚΟ ΩΡΑΡΙΟ (EUROPE/ATHENS), ΕΠΙΚΟΙΝΩΝΙΑ & ΧΑΡΤΗΣ
+         ====================================================================== -->
+    <section id="contact" class="bg-slate-50 border-t border-slate-200 scroll-mt-24">
+      <div id="schedule" class="max-w-7xl mx-auto px-6 lg:px-10 py-16 scroll-mt-24">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+          <!-- Address -->
+          <div class="bg-white p-7 rounded-xl border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-bold tracking-[0.16em] text-crimson uppercase">Διεύθυνση</div>
+              <p class="mt-3 text-lg font-semibold text-navy">Πατρόκλου 17</p>
+              <p class="text-sm text-slate-600">Λάρισα 412 23</p>
+              <p class="mt-3 text-xs text-slate-500 leading-relaxed">
+                Στο κέντρο της Λάρισας, με εύκολη πρόσβαση.
+              </p>
+            </div>
+            <a href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="inline-block mt-5 text-xs font-semibold text-crimson hover:underline">
+              Οδηγίες πρόσβασης στους Χάρτες Google →
+            </a>
+          </div>
+
+          <!-- Dynamic Schedule (Europe/Athens) -->
+          <div class="bg-white p-7 rounded-xl border border-slate-200">
+            <div class="flex items-center justify-between gap-2">
+              <div class="text-xs font-bold tracking-[0.16em] text-crimson uppercase">Ωράριο Λειτουργίας</div>
+              <span id="sectionHoursBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-rose-50 text-crimson">
+                <span id="sectionHoursDot" class="w-1.5 h-1.5 rounded-full bg-crimson"></span>
+                <span id="sectionHoursText">Έλεγχος...</span>
+              </span>
+            </div>
+            <p id="sectionHoursDetail" class="mt-2 text-xs text-slate-500"></p>
+            <table class="w-full mt-3 text-xs sm:text-[13px] text-slate-700" aria-label="Εβδομαδιαίο ωράριο λειτουργίας">
+              <tbody id="scheduleBody" class="divide-y divide-slate-100"></tbody>
+            </table>
+            <p class="mt-3 text-[11px] text-slate-400">
+              Υπολογισμός με ώρα Ελλάδας (Europe/Athens). Εξυπηρέτηση κατόπιν ραντεβού.
+            </p>
+          </div>
+
+          <!-- Phones, Email & Social -->
+          <div class="bg-white p-7 rounded-xl border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-bold tracking-[0.16em] text-crimson uppercase">Στοιχεία Επικοινωνίας</div>
+              <div class="mt-3 space-y-2">
+                <a href="tel:2410539420" class="block text-base font-semibold text-navy hover:text-crimson transition-colors">Σταθερό: 2410 539 420</a>
+                <a href="tel:6974054207" class="block text-base font-semibold text-navy hover:text-crimson transition-colors">Κινητό: 6974 054 207</a>
+                <a href="mailto:pikrosk@gmail.com" class="block text-sm font-medium text-slate-700 hover:text-crimson transition-colors pt-1">Email: pikrosk@gmail.com</a>
+              </div>
+              <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap gap-3 text-xs font-semibold text-slate-600">
+                <a href="https://www.facebook.com/pikroskostas/" target="_blank" rel="noopener noreferrer" class="hover:text-crimson">Facebook /pikroskostas</a>
+                <span>•</span>
+                <a href="https://www.facebook.com/pikroskostas1969/" target="_blank" rel="noopener noreferrer" class="hover:text-crimson">/pikroskostas1969</a>
+              </div>
+            </div>
+            <p class="mt-4 text-xs text-slate-500">Καλέστε για άμεσο προγραμματισμό ραντεβού.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deep Navy Appointment CTA Banner -->
+      <div class="bg-navy text-white py-14">
+        <div class="max-w-5xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Κλείστε ραντεβού</h2>
+            <p class="mt-2 text-sm sm:text-base text-slate-300">
+              Επικοινωνήστε μαζί μας τηλεφωνικά για να προγραμματίσετε την επίσκεψή σας άμεσα.
+            </p>
+          </div>
+          <div class="flex flex-wrap justify-center gap-3 flex-shrink-0">
+            <a href="tel:2410539420" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-crimson hover:bg-crimson-hover text-white text-sm font-semibold tracking-wide transition-colors">
+              2410 539 420
+            </a>
+            <a href="tel:6974054207" class="inline-flex items-center gap-2 px-6 py-3 rounded-md border border-white/30 hover:border-white text-white text-sm font-semibold transition-colors">
+              6974 054 207
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Embedded Google Map -->
+      <div class="w-full h-72 sm:h-80 bg-slate-200">
+        <iframe
+          title="Χάρτης Καρδιολογικού Ιατρείου Πατρόκλου 17, Λάρισα"
+          src="https://www.google.com/maps?q=%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+41223&output=embed"
+          class="w-full h-full border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
       </div>
     </section>
   </main>
 
-  <!-- LIGHTBOX ΠΡΟΒΟΛΗΣ ΦΩΤΟΓΡΑΦΙΩΝ -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Προβολή φωτογραφίας">
-    <button id="lbClose" class="lb-btn lb-close" type="button" aria-label="Κλείσιμο">✕</button>
-    <button id="lbPrev" class="lb-btn lb-prev" type="button" aria-label="Προηγούμενη">‹</button>
-    <img id="lbImg" src="" alt="">
-    <button id="lbNext" class="lb-btn lb-next" type="button" aria-label="Επόμενη">›</button>
-    <div id="lbCaption" class="lb-caption"></div>
-  </div>
-  <!-- ΚΟΥΜΠΙ ΕΠΙΣΤΡΟΦΗΣ ΣΤΗΝ ΚΟΡΥΦΗ -->
-  <button id="backToTop" class="back-to-top" type="button" aria-label="Επιστροφή στην κορυφή">↑</button>
-
-  <!-- ΜΠΑΡΑ ΓΡΗΓΟΡΗΣ ΕΠΙΚΟΙΝΩΝΙΑΣ ΣΕ ΚΙΝΗΤΑ -->
-  <div class="mobile-quick-bar">
-    <a class="mq-call" href="tel:2410539420">📞 Κλήση Ιατρείου</a>
-    <a class="mq-map" href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">📍 Οδηγίες Χάρτη</a>
-  </div>
-
-  <footer>
-    <div class="container footer-inner">
-      <span>© <span id="year"></span> pikroskostas.gr — Κωνσταντίνος Ν. Πικρός</span>
+  <!-- ======================================================================
+       11. FOOTER
+       ====================================================================== -->
+  <footer class="bg-navy-dark text-slate-300 py-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>© <span id="year"></span> pikroskostas.gr — Κωνσταντίνος Ν. Πικρός, Ειδικός Καρδιολόγος</p>
+      <p class="text-slate-400">Πατρόκλου 17, Λάρισα 412 23 • Τηλ.: 2410 539420</p>
     </div>
   </footer>
 
+  <!-- ======================================================================
+       12. LIGHTBOX ΠΡΟΒΟΛΗΣ ΦΩΤΟΓΡΑΦΙΩΝ ΙΑΤΡΕΙΟΥ
+       ====================================================================== -->
+  <div id="lightbox" class="hidden fixed inset-0 z-[200] bg-navy-dark/95 backdrop-blur-sm items-center justify-center p-5" role="dialog" aria-modal="true" aria-label="Προβολή φωτογραφίας">
+    <button id="lbClose" type="button" class="fixed top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-crimson text-white text-xl font-bold flex items-center justify-center transition-colors" aria-label="Κλείσιμο">✕</button>
+    <button id="lbPrev" type="button" class="fixed left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-crimson text-white text-2xl font-bold flex items-center justify-center transition-colors" aria-label="Προηγούμενη">‹</button>
+    <img id="lbImg" src="" alt="" class="max-w-[92vw] max-h-[82vh] rounded-xl border border-white/20 shadow-2xl object-contain">
+    <button id="lbNext" type="button" class="fixed right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-crimson text-white text-2xl font-bold flex items-center justify-center transition-colors" aria-label="Επόμενη">›</button>
+    <div id="lbCaption" class="fixed bottom-5 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full bg-black/70 text-slate-200 text-xs border border-white/15 text-center max-w-[90vw]"></div>
+  </div>
+
+  <!-- Κουμπί Επιστροφής στην Κορυφή -->
+  <button id="backToTop" type="button" class="hidden fixed right-4 bottom-20 md:bottom-6 z-40 w-11 h-11 rounded-full bg-navy hover:bg-crimson text-white text-lg font-bold shadow-lg items-center justify-center transition-colors" aria-label="Επιστροφή στην κορυφή">↑</button>
+
+  <!-- Μπάρα Γρήγορης Επικοινωνίας σε Κινητά -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-navy border-t border-white/15 px-3 py-2 grid grid-cols-2 gap-2">
+    <a href="tel:2410539420" class="py-2.5 rounded-lg bg-crimson text-white text-center text-xs font-bold">📞 Κλήση Ιατρείου</a>
+    <a href="https://www.google.gr/maps/place/%CE%A0%CE%B1%CF%84%CF%81%CF%8C%CE%BA%CE%BB%CE%BF%CF%85+17,+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1+412+22/@39.6362324,22.4149172,844m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13588898263aaf51:0x5fbde83bde78d6f5!8m2!3d39.6362283!4d22.4174921!16s%2Fg%2F11h5sn0hvk?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-lg bg-white/10 border border-white/20 text-white text-center text-xs font-bold">📍 Οδηγίες Χάρτη</a>
+  </div>
+
+  <!-- ======================================================================
+       13. JAVASCRIPT (MENUS, SLIDER, ATHENS HOURS, LIGHTBOX, PREP TABS, BMI/BP)
+       ====================================================================== -->
   <script>
-    const yearEl = document.getElementById("year");
-    if (yearEl) {
-      yearEl.textContent = new Date().getFullYear();
-    }
+    (function () {
+      'use strict';
 
-    // Εναλλαγή θέματος
-    const themeBtn = document.getElementById("themeToggle");
-    const STORAGE_KEY = "pikroskostas_theme";
+      // Τρέχον έτος στο footer
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-    function setTheme(isDark, save = true) {
-      document.body.classList.toggle("dark", isDark);
-      if (themeBtn) {
-        themeBtn.textContent = isDark ? "Φωτεινό θέμα" : "Σκούρο θέμα";
-        themeBtn.setAttribute("aria-pressed", String(isDark));
-      }
-      if (save) {
-        try { localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light"); } catch (e) {}
-      }
-    }
-
-    let startDark = false;
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === "dark") startDark = true;
-      else if (saved === "light") startDark = false;
-      else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) startDark = true;
-    } catch (e) {}
-    setTheme(startDark, false);
-
-    themeBtn?.addEventListener("click", () => {
-      setTheme(!document.body.classList.contains("dark"), true);
-    });
-
-    // Αναπτυσσόμενα μενού
-    const dropdowns = Array.from(document.querySelectorAll("[data-dropdown]"));
-
-    function closeAllDropdowns(except = null) {
-      dropdowns.forEach((dd) => {
-        if (dd !== except) {
-          dd.classList.remove("open");
-          dd.querySelector(".drop-btn")?.setAttribute("aria-expanded", "false");
-        }
-      });
-    }
-
-    function positionMobileMenu(dd) {
-      const menu = dd.querySelector(".drop-menu");
-      const btn = dd.querySelector(".drop-btn");
-      if (!menu || !btn) return;
-      if (window.innerWidth <= 768) {
-        const rect = btn.getBoundingClientRect();
-        menu.style.top = `${Math.round(rect.bottom + 6)}px`;
-        menu.style.left = "14px";
-        menu.style.right = "14px";
-      } else {
-        menu.style.top = "";
-        menu.style.left = "";
-        menu.style.right = "";
-      }
-    }
-
-    dropdowns.forEach((dd) => {
-      const btn = dd.querySelector(".drop-btn");
-      btn?.addEventListener("click", (e) => {
-        e.stopPropagation();
-        const willOpen = !dd.classList.contains("open");
-        closeAllDropdowns(dd);
-        dd.classList.toggle("open", willOpen);
-        btn.setAttribute("aria-expanded", String(willOpen));
-        if (willOpen) positionMobileMenu(dd);
-      });
-    });
-
-    window.addEventListener("resize", () => {
-      const openDd = document.querySelector("[data-dropdown].open");
-      if (openDd) positionMobileMenu(openDd);
-    });
-
-    document.addEventListener("click", () => closeAllDropdowns());
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeAllDropdowns();
-    });
-
-    // Αυτόματος συγχρονισμός υπομενού «Γενικά μιλώντας...» από το genika.html
-    (async function syncGeneralNavFromSubpage() {
-      const navListEl = document.getElementById("generalNavList");
-      if (!navListEl) return;
-      try {
-        const res = await fetch("genika.html", { cache: "no-cache" });
-        if (!res.ok) return;
-        const html = await res.text();
-        const doc = new DOMParser().parseFromString(html, "text/html");
-        const items = Array.from(doc.querySelectorAll("#generalSpeakingList .article-item"));
-        if (!items.length) return;
-
-        items.sort((a, b) => {
-          const da = a.getAttribute("data-date") || "0000-00-00";
-          const db = b.getAttribute("data-date") || "0000-00-00";
-          return db.localeCompare(da);
+      // Desktop Dropdowns
+      const dropdowns = Array.from(document.querySelectorAll('[data-dropdown]'));
+      function closeAllDropdowns(except) {
+        dropdowns.forEach(function (dd) {
+          if (dd !== except) {
+            const menu = dd.querySelector('.drop-menu');
+            const btn = dd.querySelector('.drop-btn');
+            if (menu) menu.classList.add('hidden');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+          }
         });
+      }
 
-        navListEl.innerHTML = "";
-        items.forEach((item, index) => {
-          const id = item.id || `gen-item-${index + 1}`;
-          const summarySpan = item.querySelector("summary > span");
-          const fullTitleText = summarySpan ? summarySpan.textContent.trim() : `Κείμενο ${index + 1}`;
-          const badgeEl = summarySpan?.querySelector(".article-meta-badge");
-          const isoDate = item.getAttribute("data-date") || "";
-          const parts = isoDate.split("-");
-          const fallbackDate = parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : isoDate;
-          const dateLabel = badgeEl ? badgeEl.textContent.trim() : fallbackDate;
-          const cleanTitle = badgeEl
-            ? fullTitleText.replace(badgeEl.textContent, "").trim()
-            : fullTitleText;
+      dropdowns.forEach(function (dd) {
+        const btn = dd.querySelector('.drop-btn');
+        const menu = dd.querySelector('.drop-menu');
+        if (!btn || !menu) return;
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const willOpen = menu.classList.contains('hidden');
+          closeAllDropdowns(dd);
+          menu.classList.toggle('hidden', !willOpen);
+          btn.setAttribute('aria-expanded', String(willOpen));
+        });
+      });
 
-          const link = document.createElement("a");
-          link.href = `genika.html#${id}`;
-          link.setAttribute("role", "menuitem");
+      document.addEventListener('click', function () { closeAllDropdowns(null); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeAllDropdowns(null);
+      });
 
-          const titleSpan = document.createElement("span");
-          titleSpan.className = "drop-article-title";
-          titleSpan.textContent = cleanTitle;
-          link.appendChild(titleSpan);
+      // Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
 
-          if (dateLabel) {
-            const dateSpan = document.createElement("span");
-            dateSpan.className = "drop-article-date";
-            dateSpan.textContent = dateLabel;
-            link.appendChild(dateSpan);
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle('hidden', !open);
+        menuIconOpen.classList.toggle('hidden', open);
+        menuIconClose.classList.toggle('hidden', !open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      }
+
+      mobileMenuBtn.addEventListener('click', function () {
+        setMobileMenu(mobileMenu.classList.contains('hidden'));
+      });
+      document.querySelectorAll('.mobile-link').forEach(function (link) {
+        link.addEventListener('click', function () { setMobileMenu(false); });
+      });
+
+      // Hero Slider (Portrait + Clinic Photos)
+      const slides = Array.from(document.querySelectorAll('.hero-slide'));
+      const dots = Array.from(document.querySelectorAll('.slider-dot'));
+      let currentSlide = 0;
+      let sliderTimer = null;
+
+      function showSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach(function (img, idx) {
+          img.classList.toggle('opacity-100', idx === currentSlide);
+          img.classList.toggle('opacity-0', idx !== currentSlide);
+        });
+        dots.forEach(function (dot, idx) {
+          if (idx === currentSlide) {
+            dot.classList.add('bg-white', 'ring-2', 'ring-white/70');
+            dot.classList.remove('bg-white/40');
+          } else {
+            dot.classList.remove('bg-white', 'ring-2', 'ring-white/70');
+            dot.classList.add('bg-white/40');
+          }
+        });
+      }
+
+      function startSlider() {
+        clearInterval(sliderTimer);
+        sliderTimer = setInterval(function () { showSlide(currentSlide + 1); }, 6000);
+      }
+
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          showSlide(parseInt(this.getAttribute('data-slide'), 10));
+          startSlider();
+        });
+      });
+      startSlider();
+
+      // Αυτόματος συγχρονισμός υπομενού «Γενικά μιλώντας...» από το genika.html
+      (async function syncGeneralNavFromSubpage() {
+        const navListEl = document.getElementById('generalNavList');
+        if (!navListEl) return;
+        try {
+          const res = await fetch('genika.html', { cache: 'no-cache' });
+          if (!res.ok) return;
+          const html = await res.text();
+          const doc = new DOMParser().parseFromString(html, 'text/html');
+          const items = Array.from(doc.querySelectorAll('#generalSpeakingList .article-item'));
+          if (!items.length) return;
+
+          items.sort(function (a, b) {
+            const da = a.getAttribute('data-date') || '0000-00-00';
+            const db = b.getAttribute('data-date') || '0000-00-00';
+            return db.localeCompare(da);
+          });
+
+          navListEl.innerHTML = '';
+          items.forEach(function (item, index) {
+            const id = item.id || ('gen-item-' + (index + 1));
+            const summarySpan = item.querySelector('summary > span');
+            const fullTitleText = summarySpan ? summarySpan.textContent.trim() : ('Κείμενο ' + (index + 1));
+            const badgeEl = summarySpan ? summarySpan.querySelector('.article-meta-badge') : null;
+            const isoDate = item.getAttribute('data-date') || '';
+            const parts = isoDate.split('-');
+            const fallbackDate = parts.length === 3 ? (parts[2] + '/' + parts[1] + '/' + parts[0]) : isoDate;
+            const dateLabel = badgeEl ? badgeEl.textContent.trim() : fallbackDate;
+            const cleanTitle = badgeEl ? fullTitleText.replace(badgeEl.textContent, '').trim() : fullTitleText;
+
+            const link = document.createElement('a');
+            link.href = 'genika.html#' + id;
+            link.className = 'flex items-start justify-between gap-3 px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-crimson transition-colors';
+            link.setAttribute('role', 'menuitem');
+
+            const titleSpan = document.createElement('span');
+            titleSpan.className = 'font-medium leading-snug';
+            titleSpan.textContent = cleanTitle;
+            link.appendChild(titleSpan);
+
+            if (dateLabel) {
+              const dateSpan = document.createElement('span');
+              dateSpan.className = 'text-[11px] text-slate-400 whitespace-nowrap pt-0.5';
+              dateSpan.textContent = dateLabel;
+              link.appendChild(dateSpan);
+            }
+            navListEl.appendChild(link);
+          });
+        } catch (e) {}
+      })();
+
+      // Κουμπί Επιστροφής στην Κορυφή
+      const backTopBtn = document.getElementById('backToTop');
+      window.addEventListener('scroll', function () {
+        if (!backTopBtn) return;
+        const show = window.scrollY > 450;
+        backTopBtn.classList.toggle('hidden', !show);
+        backTopBtn.classList.toggle('inline-flex', show);
+      }, { passive: true });
+      if (backTopBtn) {
+        backTopBtn.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      // Δυναμικό Ωράριο με Ώρα Ελλάδας (Europe/Athens)
+      (function initAthensHours() {
+        const schedule = [
+          { day: 1, name: 'Δευτέρα', intervals: [[540, 780], [1080, 1260]], label: '09:00–13:00 & 18:00–21:00' },
+          { day: 2, name: 'Τρίτη', intervals: [[540, 780]], label: '09:00–13:00' },
+          { day: 3, name: 'Τετάρτη', intervals: [[540, 780], [1080, 1260]], label: '09:00–13:00 & 18:00–21:00' },
+          { day: 4, name: 'Πέμπτη', intervals: [[540, 780], [1080, 1260]], label: '09:00–13:00 & 18:00–21:00' },
+          { day: 5, name: 'Παρασκευή', intervals: [[540, 780]], label: '09:00–13:00' },
+          { day: 6, name: 'Σάββατο', intervals: [], label: 'Κλειστά' },
+          { day: 0, name: 'Κυριακή', intervals: [], label: 'Κλειστά' }
+        ];
+        const dayIndexMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+
+        function getAthensTimeInfo(date) {
+          const parts = new Intl.DateTimeFormat('en-US', {
+            timeZone: 'Europe/Athens',
+            weekday: 'short',
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: false
+          }).formatToParts(date);
+
+          let wk = 'Mon', hh = 0, mm = 0;
+          for (let i = 0; i < parts.length; i++) {
+            if (parts[i].type === 'weekday') wk = parts[i].value;
+            if (parts[i].type === 'hour') hh = Number(parts[i].value) % 24;
+            if (parts[i].type === 'minute') mm = Number(parts[i].value);
+          }
+          return { today: dayIndexMap[wk] ?? 1, currentMinutes: hh * 60 + mm };
+        }
+
+        function formatMinutes(mins) {
+          return String(Math.floor(mins / 60)).padStart(2, '0') + ':' + String(mins % 60).padStart(2, '0');
+        }
+
+        function updateHoursUI() {
+          const info = getAthensTimeInfo(new Date());
+          const today = info.today;
+          const currentMinutes = info.currentMinutes;
+          const tbody = document.getElementById('scheduleBody');
+
+          let isOpen = false;
+          let closesAt = null;
+          const todayEntry = schedule.find(function (d) { return d.day === today; });
+          if (todayEntry) {
+            todayEntry.intervals.forEach(function (pair) {
+              if (currentMinutes >= pair[0] && currentMinutes < pair[1]) {
+                isOpen = true;
+                closesAt = pair[1];
+              }
+            });
           }
 
-          navListEl.appendChild(link);
-        });
-      } catch (e) {}
-    })();
+          if (tbody) {
+            tbody.innerHTML = '';
+            schedule.forEach(function (item) {
+              const tr = document.createElement('tr');
+              if (item.day === today) tr.className = 'bg-navy/5 font-semibold text-navy';
+              const tdDay = document.createElement('td');
+              tdDay.className = 'py-1.5 px-1.5';
+              tdDay.textContent = item.name;
+              if (item.day === today) {
+                const pill = document.createElement('span');
+                pill.className = 'ml-1.5 px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-crimson text-white';
+                pill.textContent = 'Σήμερα';
+                tdDay.appendChild(pill);
+              }
+              const tdHours = document.createElement('td');
+              tdHours.className = 'py-1.5 px-1.5 text-right';
+              tdHours.textContent = item.label;
+              tr.appendChild(tdDay);
+              tr.appendChild(tdHours);
+              tbody.appendChild(tr);
+            });
+          }
 
-    // Κουμπί επιστροφής στην κορυφή
-    const backTopBtn = document.getElementById("backToTop");
-    window.addEventListener("scroll", () => {
-      if (!backTopBtn) return;
-      backTopBtn.classList.toggle("show", window.scrollY > 450);
-    }, { passive: true });
-    backTopBtn?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
-
-    // Δυναμικό ωράριο με ώρα Ελλάδας (Europe/Athens)
-    (function initAthensHours() {
-      const schedule = [
-        { day: 1, name: "Δευτέρα", intervals: [[540, 780], [1080, 1260]], label: "09:00–13:00 & 18:00–21:00" },
-        { day: 2, name: "Τρίτη", intervals: [[540, 780]], label: "09:00–13:00" },
-        { day: 3, name: "Τετάρτη", intervals: [[540, 780], [1080, 1260]], label: "09:00–13:00 & 18:00–21:00" },
-        { day: 4, name: "Πέμπτη", intervals: [[540, 780], [1080, 1260]], label: "09:00–13:00 & 18:00–21:00" },
-        { day: 5, name: "Παρασκευή", intervals: [[540, 780]], label: "09:00–13:00" },
-        { day: 6, name: "Σάββατο", intervals: [], label: "Κλειστά" },
-        { day: 0, name: "Κυριακή", intervals: [], label: "Κλειστά" }
-      ];
-
-      const dayIndexMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
-
-      function getAthensTimeInfo(date = new Date()) {
-        const parts = new Intl.DateTimeFormat("en-US", {
-          timeZone: "Europe/Athens",
-          weekday: "short",
-          hour: "2-digit",
-          minute: "2-digit",
-          hour12: false
-        }).formatToParts(date);
-
-        let wk = "Mon";
-        let hh = 0;
-        let mm = 0;
-        for (const p of parts) {
-          if (p.type === "weekday") wk = p.value;
-          if (p.type === "hour") hh = Number(p.value) % 24;
-          if (p.type === "minute") mm = Number(p.value);
-        }
-        return {
-          today: dayIndexMap[wk] ?? 1,
-          currentMinutes: hh * 60 + mm
-        };
-      }
-
-      function formatMinutes(mins) {
-        const h = String(Math.floor(mins / 60)).padStart(2, "0");
-        const m = String(mins % 60).padStart(2, "0");
-        return `${h}:${m}`;
-      }
-
-      function updateHoursUI() {
-        const { today, currentMinutes } = getAthensTimeInfo(new Date());
-        const tbody = document.getElementById("scheduleBody");
-
-        let isOpen = false;
-        let closesAt = null;
-
-        const todayEntry = schedule.find((d) => d.day === today);
-        if (todayEntry) {
-          todayEntry.intervals.forEach(([start, end]) => {
-            if (currentMinutes >= start && currentMinutes < end) {
-              isOpen = true;
-              closesAt = end;
-            }
-          });
-        }
-
-        if (tbody) {
-          tbody.innerHTML = "";
-          schedule.forEach((item) => {
-            const tr = document.createElement("tr");
-            if (item.day === today) tr.classList.add("is-today");
-
-            const tdDay = document.createElement("td");
-            tdDay.textContent = item.name;
-            if (item.day === today) {
-              const pill = document.createElement("span");
-              pill.className = "today-pill";
-              pill.textContent = "Σήμερα";
-              tdDay.appendChild(pill);
-            }
-
-            const tdHours = document.createElement("td");
-            tdHours.textContent = item.label;
-
-            tr.appendChild(tdDay);
-            tr.appendChild(tdHours);
-            tbody.appendChild(tr);
-          });
-        }
-
-        function getNextOpeningMessage() {
-          for (let offset = 0; offset < 7; offset++) {
-            const checkDay = (today + offset) % 7;
-            const entry = schedule.find((d) => d.day === checkDay);
-            for (const [start] of entry.intervals) {
-              if (offset > 0 || start > currentMinutes) {
-                if (offset === 0) return `Ανοίγει σήμερα στις ${formatMinutes(start)} (ώρα Ελλάδας).`;
-                if (offset === 1) return `Ανοίγει αύριο στις ${formatMinutes(start)} (ώρα Ελλάδας).`;
-                return `Ανοίγει ${entry.name} στις ${formatMinutes(start)} (ώρα Ελλάδας).`;
+          function getNextOpeningMessage() {
+            for (let offset = 0; offset < 7; offset++) {
+              const checkDay = (today + offset) % 7;
+              const entry = schedule.find(function (d) { return d.day === checkDay; });
+              for (let k = 0; k < entry.intervals.length; k++) {
+                const start = entry.intervals[k][0];
+                if (offset > 0 || start > currentMinutes) {
+                  if (offset === 0) return 'Ανοίγει σήμερα στις ' + formatMinutes(start) + ' (ώρα Ελλάδας).';
+                  if (offset === 1) return 'Ανοίγει αύριο στις ' + formatMinutes(start) + ' (ώρα Ελλάδας).';
+                  return 'Ανοίγει ' + entry.name + ' στις ' + formatMinutes(start) + ' (ώρα Ελλάδας).';
+                }
               }
             }
+            return '';
           }
-          return "";
+
+          const statusLabel = isOpen ? 'Ανοιχτό τώρα' : 'Κλειστό τώρα';
+          const detailText = (isOpen && closesAt !== null)
+            ? ('Κλείνει σήμερα στις ' + formatMinutes(closesAt) + ' (ώρα Ελλάδας).')
+            : getNextOpeningMessage();
+
+          const navText = document.getElementById('navHoursText');
+          const navDot = document.getElementById('navHoursDot');
+          const navStatus = document.getElementById('navHoursStatus');
+          const navDetail = document.getElementById('navHoursDetail');
+
+          const secBadge = document.getElementById('sectionHoursBadge');
+          const secDot = document.getElementById('sectionHoursDot');
+          const secText = document.getElementById('sectionHoursText');
+          const secDetail = document.getElementById('sectionHoursDetail');
+
+          if (navText) navText.textContent = isOpen ? 'Ανοιχτό' : 'Ωράριο';
+          if (navDot) navDot.className = 'w-2 h-2 rounded-full ' + (isOpen ? 'bg-emerald-500' : 'bg-crimson');
+          if (navStatus) {
+            navStatus.textContent = statusLabel;
+            navStatus.className = 'text-sm font-bold ' + (isOpen ? 'text-emerald-600' : 'text-crimson');
+          }
+          if (navDetail) navDetail.textContent = detailText;
+
+          if (secText) secText.textContent = statusLabel;
+          if (secDot) secDot.className = 'w-1.5 h-1.5 rounded-full ' + (isOpen ? 'bg-emerald-500' : 'bg-crimson');
+          if (secBadge) {
+            secBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold ' +
+              (isOpen ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-crimson');
+          }
+          if (secDetail) secDetail.textContent = detailText;
         }
 
-        const statusLabel = isOpen ? "Ανοιχτό τώρα" : "Κλειστό τώρα";
-        const detailText = isOpen && closesAt !== null
-          ? `Κλείνει σήμερα στις ${formatMinutes(closesAt)} (ώρα Ελλάδας).`
-          : getNextOpeningMessage();
+        updateHoursUI();
+        setInterval(updateHoursUI, 60000);
+      })();
 
-        const navText = document.getElementById("navHoursText");
-        const navDot = document.getElementById("navHoursDot");
-        const navStatus = document.getElementById("navHoursStatus");
-        const navDetail = document.getElementById("navHoursDetail");
+      // Lightbox Φωτογραφιών Ιατρείου
+      (function initLightbox() {
+        const imgs = Array.from(document.querySelectorAll('#clinicGallery img'));
+        const lb = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lbImg');
+        const lbCaption = document.getElementById('lbCaption');
+        let currentIdx = 0;
 
-        const secBadge = document.getElementById("sectionHoursBadge");
-        const secDot = document.getElementById("sectionHoursDot");
-        const secText = document.getElementById("sectionHoursText");
-        const secDetail = document.getElementById("sectionHoursDetail");
+        if (!imgs.length || !lb || !lbImg) return;
 
-        if (navText) navText.textContent = isOpen ? "Ανοιχτό" : "Ωράριο";
-        if (navDot) navDot.className = `status-dot ${isOpen ? "open" : "closed"}`;
-        if (navStatus) {
-          navStatus.textContent = statusLabel;
-          navStatus.className = `hours-pop-status ${isOpen ? "is-open" : "is-closed"}`;
+        function closeLb() {
+          lb.classList.add('hidden');
+          lb.classList.remove('flex');
         }
-        if (navDetail) navDetail.textContent = detailText;
 
-        if (secText) secText.textContent = statusLabel;
-        if (secDot) secDot.className = `status-dot ${isOpen ? "open" : "closed"}`;
-        if (secBadge) secBadge.className = `hours-badge ${isOpen ? "is-open" : "is-closed"}`;
-        if (secDetail) secDetail.textContent = detailText;
-      }
-
-      updateHoursUI();
-      setInterval(updateHoursUI, 60000);
-    })();
-  </script>
-  <script>
-    // Lightbox φωτογραφιών ιατρείου
-    (function initLightbox() {
-      const imgs = Array.from(document.querySelectorAll("#clinicGallery img"));
-      const lb = document.getElementById("lightbox");
-      const lbImg = document.getElementById("lbImg");
-      const lbCaption = document.getElementById("lbCaption");
-      let currentIdx = 0;
-
-      if (!imgs.length || !lb || !lbImg) return;
-
-      function showPhoto(idx) {
-        currentIdx = (idx + imgs.length) % imgs.length;
-        lbImg.src = imgs[currentIdx].src;
-        lbImg.alt = imgs[currentIdx].alt;
-        if (lbCaption) {
-          lbCaption.textContent = `${imgs[currentIdx].alt} (${currentIdx + 1} / ${imgs.length})`;
+        function showPhoto(idx) {
+          currentIdx = (idx + imgs.length) % imgs.length;
+          lbImg.src = imgs[currentIdx].src;
+          lbImg.alt = imgs[currentIdx].alt;
+          if (lbCaption) lbCaption.textContent = imgs[currentIdx].alt + ' (' + (currentIdx + 1) + ' / ' + imgs.length + ')';
+          lb.classList.remove('hidden');
+          lb.classList.add('flex');
         }
-        lb.classList.add("open");
-      }
 
-      imgs.forEach((img, idx) => {
-        img.addEventListener("click", () => showPhoto(idx));
-      });
-
-      document.getElementById("lbClose")?.addEventListener("click", () => lb.classList.remove("open"));
-      document.getElementById("lbPrev")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx - 1); });
-      document.getElementById("lbNext")?.addEventListener("click", (e) => { e.stopPropagation(); showPhoto(currentIdx + 1); });
-      lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("open"); });
-
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") lb.classList.remove("open");
-        else if (lb.classList.contains("open") && e.key === "ArrowLeft") showPhoto(currentIdx - 1);
-        else if (lb.classList.contains("open") && e.key === "ArrowRight") showPhoto(currentIdx + 1);
-      });
-    })();
-
-    // Καρτέλες προετοιμασίας εξετάσεων
-    (function initPrepTabs() {
-      const texts = {
-        stress: "<strong>Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.",
-        triplex: "<strong>Έγχρωμο Triplex Καρδιάς &amp; ΗΚΓ:</strong> Δεν απαιτείται νηστεία ή ιδιαίτερη προετοιμασία. Λαμβάνετε κανονικά τα φάρμακά σας και προτιμήστε άνετα ρούχα που αφαιρούνται εύκολα από τη μέση και πάνω.",
-        holter: "<strong>Holter Ρυθμού (24ωρο / 48ωρο):</strong> Κάντε μπάνιο πριν την τοποθέτηση της συσκευής, καθώς κατά τη διάρκεια της καταγραφής δεν επιτρέπεται να βραχεί το μηχάνημα. Φορέστε άνετη, φαρδιά μπλούζα.",
-        checkup: "<strong>Πλήρες Καρδιολογικό Check-up:</strong> Φέρτε μαζί σας πρόσφατες εξετάσεις αίματος (χοληστερίνη, σάκχαρο, κρεατινίνη, θυρεοειδή) και τη λίστα των φαρμάκων σας."
-      };
-
-      const tabs = Array.from(document.querySelectorAll(".prep-tab"));
-      const panel = document.getElementById("prepPanel");
-      tabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          tabs.forEach((t) => t.classList.remove("active"));
-          tab.classList.add("active");
-          const key = tab.getAttribute("data-prep");
-          if (panel && texts[key]) panel.innerHTML = texts[key];
+        imgs.forEach(function (img, idx) {
+          img.addEventListener('click', function () { showPhoto(idx); });
         });
+
+        document.getElementById('lbClose').addEventListener('click', closeLb);
+        document.getElementById('lbPrev').addEventListener('click', function (e) { e.stopPropagation(); showPhoto(currentIdx - 1); });
+        document.getElementById('lbNext').addEventListener('click', function (e) { e.stopPropagation(); showPhoto(currentIdx + 1); });
+        lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeLb();
+          else if (!lb.classList.contains('hidden') && e.key === 'ArrowLeft') showPhoto(currentIdx - 1);
+          else if (!lb.classList.contains('hidden') && e.key === 'ArrowRight') showPhoto(currentIdx + 1);
+        });
+      })();
+
+      // Καρτέλες Προετοιμασίας Εξετάσεων
+      (function initPrepTabs() {
+        const texts = {
+          stress: '<strong class="text-navy">Δοκιμασία Κόπωσης:</strong> Φορέστε άνετα αθλητικά ρούχα και παπούτσια. Αποφύγετε βαρύ γεύμα, καφέ, τσάι ή κάπνισμα 2–3 ώρες πριν την εξέταση. Ρωτήστε τον ιατρό αν πρέπει να τροποποιηθεί κάποιο φάρμακο (π.χ. β-αποκλειστής) την ημέρα του τεστ.',
+          triplex: '<strong class="text-navy">Έγχρωμο Triplex Καρδιάς &amp; ΗΚΓ:</strong> Δεν απαιτείται νηστεία ή ιδιαίτερη προετοιμασία. Λαμβάνετε κανονικά τα φάρμακά σας και προτιμήστε άνετα ρούχα που αφαιρούνται εύκολα από τη μέση και πάνω.',
+          holter: '<strong class="text-navy">Holter Ρυθμού (24ωρο / 48ωρο):</strong> Κάντε μπάνιο πριν την τοποθέτηση της συσκευής, καθώς κατά τη διάρκεια της καταγραφής δεν επιτρέπεται να βραχεί το μηχάνημα. Φορέστε άνετη, φαρδιά μπλούζα.',
+          checkup: '<strong class="text-navy">Πλήρες Καρδιολογικό Check-up:</strong> Φέρτε μαζί σας πρόσφατες εξετάσεις αίματος (χοληστερίνη, σάκχαρο, κρεατινίνη, θυρεοειδή) και τη λίστα των φαρμάκων σας.'
+        };
+        const tabs = Array.from(document.querySelectorAll('.prep-tab'));
+        const panel = document.getElementById('prepPanel');
+
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            tabs.forEach(function (t) {
+              t.classList.remove('bg-crimson', 'text-white');
+              t.classList.add('bg-slate-100', 'text-slate-700');
+            });
+            tab.classList.add('bg-crimson', 'text-white');
+            tab.classList.remove('bg-slate-100', 'text-slate-700');
+            const key = tab.getAttribute('data-prep');
+            if (panel && texts[key]) panel.innerHTML = texts[key];
+          });
+        });
+      })();
+
+      // Υπολογιστής BMI
+      document.getElementById('calcBmiBtn').addEventListener('click', function () {
+        const h = Number(document.getElementById('bmiHeight').value);
+        const w = Number(document.getElementById('bmiWeight').value);
+        const out = document.getElementById('bmiResult');
+        if (!h || !w || h < 100 || h > 240 || w < 30 || w > 250) {
+          out.innerHTML = 'Παρακαλώ εισάγετε έγκυρο ύψος (cm) και βάρος (kg).';
+          out.classList.remove('hidden');
+          return;
+        }
+        const bmi = w / ((h / 100) * (h / 100));
+        let cat = 'Φυσιολογικό βάρος';
+        if (bmi < 18.5) cat = 'Ελλιποβαρής';
+        else if (bmi >= 25 && bmi < 30) cat = 'Υπέρβαρος';
+        else if (bmi >= 30) cat = 'Παχυσαρκία';
+        out.innerHTML = '<strong class="text-navy">BMI: ' + bmi.toFixed(1) + ' kg/m²</strong> — Κατηγορία: <strong class="text-crimson">' + cat + '</strong>.';
+        out.classList.remove('hidden');
+      });
+
+      // Εκτίμηση Αρτηριακής Πίεσης (ESC)
+      document.getElementById('calcBpBtn').addEventListener('click', function () {
+        const sys = Number(document.getElementById('bpSys').value);
+        const dia = Number(document.getElementById('bpDia').value);
+        const out = document.getElementById('bpResult');
+        if (!sys || !dia || sys < 60 || sys > 260 || dia < 40 || dia > 160 || sys <= dia) {
+          out.innerHTML = 'Παρακαλώ εισάγετε έγκυρες τιμές συστολικής (μεγάλης) και διαστολικής (μικρής) πίεσης.';
+          out.classList.remove('hidden');
+          return;
+        }
+        let status = '';
+        if (sys >= 180 || dia >= 110) status = 'Πολύ υψηλή πίεση — Επικοινωνήστε άμεσα με ιατρό';
+        else if (sys >= 140 || dia >= 90) status = 'Εύρος Αρτηριακής Υπέρτασης — Συνιστάται καρδιολογική εκτίμηση';
+        else if (sys >= 130 || dia >= 85) status = 'Υψηλή φυσιολογική αρτηριακή πίεση (Απαιτεί παρακολούθηση)';
+        else if (sys >= 120 || dia >= 80) status = 'Φυσιολογική αρτηριακή πίεση';
+        else if (sys < 90 || dia < 60) status = 'Χαμηλή αρτηριακή πίεση (Υπόταση)';
+        else status = 'Βέλτιστη αρτηριακή πίεση';
+
+        out.innerHTML = '<strong class="text-navy">' + sys + '/' + dia + ' mmHg:</strong> ' + status + '.';
+        out.classList.remove('hidden');
       });
     })();
-
-    // Υπολογιστής BMI & Εκτίμησης Πίεσης
-    document.getElementById("calcBmiBtn")?.addEventListener("click", () => {
-      const h = Number(document.getElementById("bmiHeight")?.value);
-      const w = Number(document.getElementById("bmiWeight")?.value);
-      const out = document.getElementById("bmiResult");
-      if (!out) return;
-      if (!h || !w || h < 100 || h > 240 || w < 30 || w > 250) {
-        out.innerHTML = "Παρακαλώ εισάγετε έγκυρο ύψος (cm) και βάρος (kg).";
-        out.classList.add("show");
-        return;
-      }
-      const bmi = w / ((h / 100) * (h / 100));
-      let cat = "Φυσιολογικό βάρος";
-      if (bmi < 18.5) cat = "Ελλιποβαρής";
-      else if (bmi >= 25 && bmi < 30) cat = "Υπέρβαρος";
-      else if (bmi >= 30) cat = "Παχυσαρκία";
-      out.innerHTML = `<strong>BMI: ${bmi.toFixed(1)} kg/m²</strong> — Κατηγορία: <strong>${cat}</strong>.`;
-      out.classList.add("show");
-    });
-
-    document.getElementById("calcBpBtn")?.addEventListener("click", () => {
-      const sys = Number(document.getElementById("bpSys")?.value);
-      const dia = Number(document.getElementById("bpDia")?.value);
-      const out = document.getElementById("bpResult");
-      if (!out) return;
-      if (!sys || !dia || sys < 60 || sys > 260 || dia < 40 || dia > 160 || sys <= dia) {
-        out.innerHTML = "Παρακαλώ εισάγετε έγκυρες τιμές συστολικής (μεγάλης) και διαστολικής (μικρής) πίεσης.";
-        out.classList.add("show");
-        return;
-      }
-      let status = "";
-      if (sys >= 180 || dia >= 110) status = "Πολύ υψηλή πίεση — Επικοινωνήστε άμεσα με ιατρό";
-      else if (sys >= 140 || dia >= 90) status = "Εύρος Αρτηριακής Υπέρτασης — Συνιστάται καρδιολογική εκτίμηση";
-      else if (sys >= 130 || dia >= 85) status = "Υψηλή φυσιολογική αρτηριακή πίεση (Απαιτεί παρακολούθηση)";
-      else if (sys >= 120 || dia >= 80) status = "Φυσιολογική αρτηριακή πίεση";
-      else if (sys < 90 || dia < 60) status = "Χαμηλή αρτηριακή πίεση (Υπόταση)";
-      else status = "Βέλτιστη αρτηριακή πίεση";
-
-      out.innerHTML = `<strong>${sys}/${dia} mmHg:</strong> ${status}.`;
-      out.classList.add("show");
-    });
   </script>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1ffdd431d0ec4b07ace200b8de33ec8b"}'></script><!-- End Cloudflare Web Analytics -->
+  <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1ffdd431d0ec4b07ace200b8de33ec8b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
