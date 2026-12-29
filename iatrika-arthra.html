@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ιατρικά Άρθρα — pikroskostas.gr | Κωνσταντίνος Ν. Πικρός</title>
-  <meta name="description" content="Ενημερωτικά καρδιολογικά άρθρα για την υπέρταση, τον προαθλητικό έλεγχο στα παιδιά, το ανεύρυσμα θωρακικής αορτής και τα επείγοντα στην καρδιολογία.">
+  <meta name="description" content="Ενημερωτικά καρδιολογικά άρθρα για την υπέρταση, τον προαθλητικό έλεγχο στα παιδιά, το ανεύρυσμα θωρακικής αορτής, τα επείγοντα στην καρδιολογία, καθώς και τεκμηριωμένα άρθρα διατροφής (κοιλιοκάκη, λακτόζη).">
   <link rel="canonical" href="https://pikroskostas.gr/iatrika-arthra.html">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a253a'/%3E%3Cpath d='M32 52S10 37.5 10 22.5C10 15.6 15.4 10.5 22 10.5c4.2 0 7.9 2.1 10 5.4 2.1-3.3 5.8-5.4 10-5.4 6.6 0 12 5.1 12 12C54 37.5 32 52 32 52z' fill='%23e63946' stroke='%23ffffff' stroke-width='2.5'/%3E%3Cpolyline points='16,30 24,30 28,22 33,39 37,27 41,30 48,30' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <meta name="theme-color" content="#1a253a">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="el_GR">
   <meta property="og:site_name" content="pikroskostas.gr">
   <meta property="og:title" content="Ιατρικά Άρθρα — pikroskostas.gr | Κωνσταντίνος Ν. Πικρός">
-  <meta property="og:description" content="Ενημερωτικά καρδιολογικά άρθρα για την υπέρταση, τον προαθλητικό έλεγχο στα παιδιά, το ανεύρυσμα θωρακικής αορτής και τα επείγοντα στην καρδιολογία.">
+  <meta property="og:description" content="Ενημερωτικά καρδιολογικά άρθρα για την υπέρταση, τον προαθλητικό έλεγχο στα παιδιά, το ανεύρυσμα θωρακικής αορτής, τα επείγοντα στην καρδιολογία, καθώς και τεκμηριωμένα άρθρα διατροφής (κοιλιοκάκη, λακτόζη).">
   <meta property="og:url" content="https://pikroskostas.gr/iatrika-arthra.html">
   <meta property="og:image" content="https://pikroskostas.gr/media/space-1.jpg">
 
@@ -51,7 +51,7 @@
 <body id="top" class="font-sans text-slate-800 bg-slate-50 antialiased overflow-x-hidden pb-16 md:pb-0 flex flex-col min-h-screen">
 
   <!-- ======================================================================
-       1. TOP NAVIGATION BAR (IDENTICAL TO INDEX.HTML & GENIKA.HTML)
+1. TOP NAVIGATION BAR (IDENTICAL TO INDEX.HTML & GENIKA.HTML)
        ====================================================================== -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200/90 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -278,7 +278,7 @@
 
   <main class="flex-1">
     <!-- ======================================================================
-         2. SUBPAGE HERO BANNER (DEEP NAVY)
+2. SUBPAGE HERO BANNER (DEEP NAVY)
          ====================================================================== -->
     <section class="bg-navy text-white py-14 sm:py-16 border-b border-navy-light">
       <div class="max-w-5xl mx-auto px-6 lg:px-10 text-center">
@@ -296,7 +296,7 @@
     </section>
 
     <!-- ======================================================================
-         3. MEDICAL ARTICLES CATALOG WITH SEARCH & CATEGORY FILTERS
+3. MEDICAL ARTICLES CATALOG WITH SEARCH & CATEGORY FILTERS
          ====================================================================== -->
     <section id="patient-info" class="py-14 sm:py-16 scroll-mt-24">
       <div class="max-w-5xl mx-auto px-6 lg:px-10">
@@ -324,13 +324,278 @@
               <button type="button" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-crimson text-white transition-colors" data-cat="all">Όλα</button>
               <button type="button" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-navy hover:text-white transition-colors" data-cat="prevention">Πρόληψη</button>
               <button type="button" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-navy hover:text-white transition-colors" data-cat="emergencies">Επείγοντα &amp; Αορτή</button>
+              <button type="button" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-navy hover:text-white transition-colors" data-cat="nutrition">Διατροφή</button>
             </div>
           </div>
 
           <!-- Articles Accordion List -->
           <div id="articlesList" class="mt-6 space-y-3.5">
 
-            <!-- 1. Αρτηριακή Υπέρταση -->
+            <!-- 1. Κοιλιοκάκη, λακτόζη και η οικονομία του «χωρίς» (Δεκέμβριος 2026) -->
+            <details id="koiliokaki-laktozi" class="article-item group scroll-mt-28 bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention nutrition">
+              <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
+                <span class="flex flex-wrap items-center gap-2 leading-snug">
+                  <span>Κοιλιοκάκη, λακτόζη και η οικονομία του «χωρίς»: Πού τελειώνει η ιατρική επιστήμη και πού αρχίζει το μάρκετινγκ</span>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-rose-100 text-crimson text-[11px] font-semibold whitespace-nowrap">Δεκ. 2026 • PDF</span>
+                </span>
+                <span class="ml-4 text-xl font-light text-slate-400 group-open:rotate-45 transition-transform flex-shrink-0">+</span>
+              </summary>
+              <div class="px-5 sm:px-6 pb-6 pt-4 text-sm sm:text-[15px] text-slate-700 leading-relaxed space-y-3 border-t border-slate-100">
+                <div class="rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
+                  <img
+                    src="https://pikrosk-ctrl.github.io/arthra/koiliokaki-laktozi.jpg"
+                    alt="Στάχυα σιταριού και ψωμί δίπλα σε ποτήρι γάλα και μπολ γιαουρτιού"
+                    loading="lazy"
+                    class="w-full h-auto max-h-72 object-cover"
+                    onerror="this.parentElement.style.display='none'"
+                  >
+                </div>
+
+                <div class="text-xs font-medium text-slate-500">
+                  Καρδιολογικό Ιατρείο Κωνσταντίνος Πικρός • Δεκέμβριος 2026
+                </div>
+
+                <!-- Κουμπιά PDF & Αυτόνομης Σελίδας (πάνω) -->
+                <div class="flex flex-wrap items-center gap-2.5 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                  <a href="https://pikrosk-ctrl.github.io/arthra/koiliokaki-laktozi.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-navy hover:bg-crimson text-white text-xs sm:text-sm font-semibold transition-colors">
+                    📄 Προβολή / Λήψη PDF
+                  </a>
+                  <a href="https://pikrosk-ctrl.github.io/arthra/koiliokaki-laktozi.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white hover:bg-slate-100 text-navy border border-slate-300 text-xs sm:text-sm font-semibold transition-colors">
+                    Άνοιγμα σε ξεχωριστή σελίδα ↗
+                  </a>
+                  <span class="text-xs text-slate-500">Πλήρες άρθρο με πίνακες και βιβλιογραφία</span>
+                </div>
+
+                <p class="leading-relaxed">Τα τελευταία χρόνια, ετικέτες όπως <strong class="font-semibold text-navy">«χωρίς γλουτένη»</strong> (<em>gluten-free</em>) και <strong class="font-semibold text-navy">«χωρίς λακτόζη»</strong> (<em>lactose-free</em>) πέρασαν από τα ειδικά ράφια φαρμακείων και καταστημάτων υγιεινής διατροφής στο κέντρο του σούπερ μάρκετ και της καθημερινής συζήτησης. Η τάση αυτή συχνά παρουσιάζει τη γλουτένη και τη λακτόζη σαν γενικούς διατροφικούς «ενόχους», προκαλώντας ένα εύλογο ερώτημα: δικαιολογεί η πραγματική ιατρική βαρύτητα αυτών των καταστάσεων όλη αυτή τη δημόσια φασαρία — και πόσο από το κόστος που πληρώνει ο καταναλωτής αντανακλά πραγματική ανάγκη αντί για εμπορικό περιθώριο;</p>
+
+        <div class="p-4 rounded-r-lg bg-rose-50/60 border-l-4 border-crimson text-sm sm:text-[15px] text-slate-800 my-4 leading-relaxed">
+          Η σύντομη απάντηση είναι ότι υπάρχει μεγάλη απόσταση ανάμεσα στην <strong class="font-semibold text-navy">κλινική πραγματικότητα</strong> και την <strong class="font-semibold text-navy">εμπορική αφήγηση</strong>. Η κοιλιοκάκη είναι μια απολύτως πραγματική αυτοάνοση νόσος που απαιτεί αυστηρή προστασία των ασθενών, ενώ η μειωμένη ανοχή στη λακτόζη είναι μια συχνή πεπτική ιδιαιτερότητα. Καμία από τις δύο, ωστόσο, δεν δικαιολογεί τη γενικευμένη μετατροπή τους σε μόδα ευεξίας για τον γενικό πληθυσμό.
+        </div>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">1. Κοιλιοκάκη: Επιδημιολογία, καθημερινότητα και διάγνωση</h4>
+        <p class="leading-relaxed">Η κοιλιοκάκη είναι χρόνια αυτοάνοση διαταραχή του λεπτού εντέρου, η οποία πυροδοτείται από την κατανάλωση γλουτένης (πρωτεΐνη που περιέχεται στο σιτάρι, το κριθάρι και τη σίκαλη) σε γενετικά προδιατεθειμένα άτομα. Σε αντίθεση με μια απλή τροφική δυσανεξία, προκαλεί φλεγμονώδη βλάβη και ατροφία των εντερικών λαχνών, με συνέπεια τη δυσαπορρόφηση θρεπτικών συστατικών (Green &amp; Cellier, 2007; Lebwohl et al., 2018).</p>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Πόσους αφορά</h5>
+        <p class="leading-relaxed">Παγκόσμιες μετα-αναλύσεις δείχνουν ότι η κοιλιοκάκη επηρεάζει περίπου το <strong class="font-semibold text-navy">1% του γενικού πληθυσμού</strong>, με διακύμανση περίπου από <strong class="font-semibold text-navy">0,7%</strong> (επιβεβαιωμένη με βιοψία) έως <strong class="font-semibold text-navy">1,4%</strong> (με βάση ορολογικό έλεγχο αντισωμάτων) ανάλογα με τη γεωγραφική περιοχή (Singh et al., 2018). Στην Ελλάδα, το ποσοστό αυτό αντιστοιχεί θεωρητικά σε περίπου <strong class="font-semibold text-navy">100.000 άτομα</strong>. Ένα πολύ μεγάλο μέρος των περιπτώσεων —συχνά εκτιμάται πάνω από 70%–80%— παραμένει αδιάγνωστο, κυρίως επειδή οι εκδηλώσεις είναι ήπιες ή άτυπες.</p>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Κλινική εικόνα και συμπτώματα</h5>
+        <p class="leading-relaxed">Η νόσος έχει έντονα ετερογενή παρουσίαση, και στους ενήλικες τα εξωεντερικά ευρήματα είναι συχνά πιο εμφανή από τα κλασικά πεπτικά (Rubio-Tapia et al., 2023):</p>
+        <ul class="list-disc pl-5 space-y-2 my-2.5">
+          <li><strong class="font-semibold text-navy">Γαστρεντερικά (κλασικά):</strong> χρόνια διάρροια (ή πιο σπάνια δυσκοιλιότητα), φούσκωμα, αέρια, κοιλιακός πόνος, ναυτία/έμετοι, στεατόρροια και ανεξήγητη απώλεια βάρους.</li>
+          <li><strong class="font-semibold text-navy">Εξωεντερικά / άτυπα:</strong> σιδηροπενική αναιμία (συχνά ανθεκτική στην από του στόματος αγωγή σιδήρου), ελλείψεις βιταμίνης B12, D και φυλλικού οξέος, χρόνια κόπωση, ερπητοειδής δερματίτιδα (κνησμώδες φυσαλιδώδες εξάνθημα), πρόωρη οστεοπενία ή οστεοπόρωση, υποτροπιάζουσες άφθες, αλλοιώσεις οδοντικού σμάλτου, ανεξήγητη αύξηση τρανσαμινασών, πονοκέφαλοι, δυσκολία συγκέντρωσης («ομίχλη εγκεφάλου»), παραισθησίες και διαταραχές γονιμότητας ή εμμήνου ρύσεως.</li>
+          <li><strong class="font-semibold text-navy">Παιδιατρικά:</strong> στασιμότητα ύψους και βάρους, καθυστερημένη εφηβεία, φουσκωμένη κοιλιά, διάρροια, μειωμένη όρεξη και ευερεθιστότητα.</li>
+          <li><strong class="font-semibold text-navy">«Σιωπηλή» (ασυμπτωματική) μορφή:</strong> παρουσία ιστολογικής βλάβης χωρίς αντιληπτά συμπτώματα, η οποία εντοπίζεται συνήθως τυχαία ή κατά τον έλεγχο συγγενών.</li>
+        </ul>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Πώς «σφραγίζεται» η διάγνωση</h5>
+        <p class="leading-relaxed">Η διαγνωστική διερεύνηση γίνεται σε δύο στάδια, με απαραίτητη προϋπόθεση ο εξεταζόμενος να <strong class="font-semibold text-navy">συνεχίζει να καταναλώνει κανονικά γλουτένη</strong> μέχρι να ολοκληρωθούν όλες οι εξετάσεις, ώστε να αποφευχθούν ψευδώς αρνητικά αποτελέσματα (Al-Toma et al., 2019; Rubio-Tapia et al., 2023):</p>
+        <ol class="list-decimal pl-5 space-y-2 my-2.5">
+          <li><strong class="font-semibold text-navy">Ορολογικός έλεγχος:</strong> μέτρηση αντισωμάτων <strong class="font-semibold text-navy">anti-tTG IgA</strong> (ιστικής τρανσγλουταμινάσης) ταυτόχρονα με <strong class="font-semibold text-navy">ολική IgA</strong>, για να αποκλειστεί η ανεπάρκεια IgA (σε τέτοια περίπτωση ελέγχονται αντισώματα IgG, όπως anti-DGP IgG ή anti-tTG IgG). Τα αντισώματα ενδομυΐου (<strong class="font-semibold text-navy">EMA IgA</strong>) χρησιμοποιούνται συχνά επιβεβαιωτικά λόγω υψηλής ειδικότητας.</li>
+          <li><strong class="font-semibold text-navy">Γαστροσκόπηση με βιοψίες δωδεκαδακτύλου:</strong> αποτελεί το «χρυσό πρότυπο» στους ενήλικες. Λαμβάνονται πολλαπλές βιοψίες (συνήθως 4–6 δείγματα) και η ιστολογική εξέταση (κατάταξη <strong class="font-semibold text-navy">Marsh</strong>) αξιολογεί την ατροφία των λαχνών, την υπερπλασία των κρυπτών και τα ενδοεπιθηλιακά λεμφοκύτταρα. Στα παιδιά και τους εφήβους, οι ευρωπαϊκές οδηγίες <strong class="font-semibold text-navy">ESPGHAN</strong> επιτρέπουν τη διάγνωση χωρίς βιοψία όταν το anti-tTG IgA είναι <strong class="font-semibold text-navy">τουλάχιστον 10 φορές πάνω από το ανώτατο φυσιολογικό όριο</strong> και επιβεβαιωθεί θετικό <strong class="font-semibold text-navy">EMA IgA</strong> σε δεύτερο δείγμα αίματος (Husby et al., 2020).</li>
+        </ol>
+        <p class="leading-relaxed">Ο γονιδιακός έλεγχος (<strong class="font-semibold text-navy">HLA-DQ2 / HLA-DQ8</strong>) δεν θέτει διάγνωση, καθώς περίπου 30%–40% του γενικού πληθυσμού φέρει αυτά τα γονίδια χωρίς να νοσήσει. Η χρησιμότητά του περιορίζεται κυρίως στον αποκλεισμό της νόσου όταν είναι αρνητικός. Η διάγνωση ολοκληρώνεται πρακτικά με την κλινική και ορολογική βελτίωση μετά την έναρξη αυστηρής δίαιτας.</p>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Πρακτικές επιπτώσεις στην καθημερινότητα</h5>
+        <p class="leading-relaxed">Επειδή δεν υπάρχει φαρμακευτική θεραπεία, η μοναδική αντιμετώπιση είναι η εφ’ όρου ζωής αυστηρή δίαιτα χωρίς γλουτένη. Η πρακτική δυσκολία δεν περιορίζεται στον αποκλεισμό του ψωμιού και των ζυμαρικών: απαιτεί πρόληψη της <strong class="font-semibold text-navy">διασταυρούμενης επιμόλυνσης</strong> στο σπίτι (ξεχωριστή φρυγανιέρα, επιφάνειες κοπής, σκεύη, προσοχή σε κοινά βάζα αλειμμάτων), συνεχή έλεγχο ετικετών για «κρυφή» γλουτένη σε αλλαντικά, σάλτσες, μείγματα μπαχαρικών, γλυκά ή φαρμακευτικά έκδοχα, προγραμματισμό για εξόδους και ταξίδια (που συχνά προκαλούν κοινωνικό άγχος), αυξημένο κόστος τροφίμων και περιοδική ιατρική παρακολούθηση (αντισώματα, σίδηρος, φερριτίνη, βιταμίνες D και B12, φυλλικό οξύ). Όταν η δίαιτα τηρείται με συνέπεια, το έντερο συνήθως επουλώνεται μέσα σε μήνες έως 1–2 χρόνια και το άτομο μπορεί να έχει μια φυσιολογική καθημερινότητα.</p>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">2. Νοσηρότητα και θνησιμότητα: Ο κίνδυνος στη σωστή του κλίμακα</h4>
+        <p class="leading-relaxed">Ένα κρίσιμο ερώτημα για τη δημόσια υγεία είναι κατά πόσο η κοιλιοκάκη απειλεί τη ζωή. Οι <strong class="font-semibold text-navy">άμεσοι θάνατοι</strong> από τη νόσο είναι εξαιρετικά σπάνιοι. Όταν καταγράφονται σοβαρές ή θανατηφόρες επιπλοκές, αφορούν κυρίως μακροχρόνια αδιάγνωστη ή αρρύθμιστη νόσο και σπάνιες μορφές, όπως η <strong class="font-semibold text-navy">ανθεκτική κοιλιοκάκη τύπου ΙΙ</strong> (εμφανίζεται σε λιγότερο από 1% των ασθενών, συνήθως άνω των 50 ετών), η οποία μπορεί να εξελιχθεί σε <strong class="font-semibold text-navy">εντερικό Τ-κυτταρικό λέμφωμα (EATL)</strong> με βαριά πρόγνωση, καθώς και βαριά δυσαπορρόφηση (οστεοπορωτικά κατάγματα, σοβαρή αναιμία, ηλεκτρολυτικές διαταραχές) ή λειτουργικό υποσπληνισμό που αυξάνει τον κίνδυνο σοβαρών λοιμώξεων, όπως από πνευμονιόκοκκο (Lebwohl et al., 2018; Rubio-Tapia et al., 2023).</p>
+        <p class="leading-relaxed">Σε επίπεδο μεγάλων πληθυσμιακών δεδομένων, η εμβληματική σουηδική μελέτη κοόρτης σε σχεδόν 50.000 ασθενείς με ιστολογικά επιβεβαιωμένη κοιλιοκάκη (Lebwohl et al., 2020) κατέγραψε μια <strong class="font-semibold text-navy">μικρή στατιστική αύξηση της συνολικής θνησιμότητας</strong> (περίπου <strong class="font-semibold text-navy">20%</strong> υψηλότερος σχετικός κίνδυνος, που αντιστοιχεί χονδρικά σε <strong class="font-semibold text-navy">1–2 επιπλέον θανάτους ανά 1.000 ασθενείς ετησίως</strong> σε σχέση με τον γενικό πληθυσμό). Η αύξηση αυτή συγκεντρώνεται κυρίως τον <strong class="font-semibold text-navy">πρώτο χρόνο μετά τη διάγνωση</strong> —όταν αντανακλά προϋπάρχουσα βλάβη ή καθυστερημένη ανίχνευση— και υποχωρεί σημαντικά στη συνέχεια.</p>
+        <p class="leading-relaxed">Για να γίνει αντιληπτή η κλίμακα στον γενικό πληθυσμό, βοηθά η σύγκριση κατά προσέγγιση με καθημερινά και σπάνια εξωτερικά αίτια θανάτου (ενδεικτικά μεγέθη για ανεπτυγμένες ευρωπαϊκές χώρες):</p>
+
+        <div class="overflow-x-auto my-3.5 rounded-lg border border-slate-200 bg-white">
+          <table class="w-full min-w-[540px] border-collapse text-xs sm:text-sm text-left">
+            <thead class="bg-slate-100 text-navy">
+              <tr class="even:bg-slate-50/60">
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Αιτία θανάτου</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200 text-center whitespace-nowrap">Εκτιμώμενοι θάνατοι / 1.000.000 κατοίκους / έτος</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Πλαίσιο / Σημείωση</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Τροχαία ατυχήματα</strong></td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap">~60</td>
+                <td class="px-3.5 py-2.5 align-top">Στην Ελλάδα ~600–650 θάνατοι/έτος (ΕΛΣΤΑΤ) · ~1 στους 200–300 σε βάθος ζωής</td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Άμεσες επιπλοκές κοιλιοκάκης</strong></td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap">~0,1–0,5</td>
+                <td class="px-3.5 py-2.5 align-top">Κυρίως σπάνια ανθεκτική νόσος ή εντερικό λέμφωμα EATL</td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Χτύπημα κεραυνού</strong></td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap">~0,05–0,15</td>
+                <td class="px-3.5 py-2.5 align-top">Στην Ελλάδα συνήθως 0–2 θάνατοι/έτος · ~1 στους 100.000–200.000 σε βάθος ζωής</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="leading-relaxed">Η σύγκριση αυτή φωτίζει δύο κρίσιμες λεπτομέρειες. Πρώτον, ένα τροχαίο ατύχημα είναι <strong class="font-semibold text-navy">δεκάδες έως εκατοντάδες φορές πιο πιθανό</strong> να αποβεί μοιραίο από τις άμεσες επιπλοκές της κοιλιοκάκης. Δεύτερον, οι <strong class="font-semibold text-navy">άμεσοι</strong> θάνατοι από κοιλιοκάκη βρίσκονται περίπου στην ίδια εξαιρετικά σπάνια τάξη μεγέθους με τους θανάτους από κεραυνό (ενώ αν συνυπολογιστεί η <strong class="font-semibold text-navy">έμμεση</strong> στατιστική συσχέτιση θνησιμότητας από συννοσηρότητες και καθυστερημένη διάγνωση, ο αριθμός ανά εκατομμύριο κατοίκων είναι αισθητά υψηλότερος από τον κεραυνό, χωρίς όμως τα δύο μεγέθη να είναι απολύτως ανάλογα). Για έναν διαγνωσμένο ασθενή που τηρεί αυστηρά τη δίαιτα, το προσδόκιμο ζωής είναι πρακτικά παρόμοιο με του γενικού πληθυσμού.</p>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">3. Δυσανεξία στη λακτόζη: Πολύ πιο συχνή, αλλά εντελώς διαφορετική</h4>
+        <p class="leading-relaxed">Η σύγχυση ανάμεσα στην κοιλιοκάκη και τη λακτόζη είναι συχνή στον δημόσιο λόγο, παρότι πρόκειται για ριζικά διαφορετικές καταστάσεις. Η <strong class="font-semibold text-navy">δυσαπορρόφηση λακτόζης</strong> οφείλεται στη φυσιολογική μείωση της δραστηριότητας του ενζύμου λακτάση μετά την παιδική ηλικία και εκτιμάται ότι αφορά περίπου τα δύο τρίτα του παγκόσμιου ενήλικου πληθυσμού, με μεγάλες διαφορές ανά πληθυσμό — στην Ελλάδα και ευρύτερα στη Μεσόγειο είναι αρκετά συχνή (Storhaug et al., 2017). Μιλάμε για <strong class="font-semibold text-navy">δυσανεξία</strong> μόνο όταν η δυσαπορρόφηση προκαλεί συμπτώματα (φούσκωμα, αέρια, κράμπες, διάρροια).</p>
+        <p class="leading-relaxed">Σε αντίθεση με την κοιλιοκάκη, η δυσανεξία στη λακτόζη <strong class="font-semibold text-navy">δεν</strong> είναι αυτοάνοση νόσος, <strong class="font-semibold text-navy">δεν</strong> προκαλεί φλεγμονή ή καταστροφή του εντερικού βλεννογόνου, <strong class="font-semibold text-navy">δεν</strong> αυξάνει τη θνησιμότητα και <strong class="font-semibold text-navy">δεν</strong> απαιτεί απόλυτο αποκλεισμό κάθε ίχνους. Πολλοί άνθρωποι με μειωμένη ανοχή ανέχονται μικρές ποσότητες λακτόζης (έως ~12 g, περίπου ένα ποτήρι γάλα) μαζί με γεύμα, ενώ το γιαούρτι (λόγω των ζωντανών καλλιεργειών που διασπούν μέρος της λακτόζης) και τα ώριμα σκληρά τυριά περιέχουν εκ φύσεως πολύ χαμηλά επίπεδα (Misselwitz et al., 2019).</p>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">4. Σύστημα υγείας: Πότε συμφέρει η παρέμβαση και πού σπαταλώνται πόροι</h4>
+        <p class="leading-relaxed">Από τη σκοπιά της οικονομίας της υγείας, χρειάζεται καθαρή διάκριση ανάμεσα στον <strong class="font-semibold text-navy">καθολικό έλεγχο</strong> του πληθυσμού και τη <strong class="font-semibold text-navy">στοχευμένη διάγνωση</strong> (<em>case-finding</em>).</p>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Γιατί αποφεύγεται το μαζικό screening</h5>
+        <p class="leading-relaxed">Οι περισσότερες διεθνείς επιτροπές δημόσιας υγείας δεν συνιστούν καθολικό έλεγχο ασυμπτωματικών ατόμων. Η αρμόδια αμερικανική ομάδα πρόληψης (<strong class="font-semibold text-navy">USPSTF</strong>, 2017) κατέληξε ότι δεν υπάρχουν επαρκή στοιχεία πως τα οφέλη του μαζικού ελέγχου υπερτερούν του κόστους εξετάσεων, επιβεβαιωτικών γαστροσκοπήσεων σε οριακά ευρήματα, άγχους υπερδιάγνωσης και διατροφικών περιορισμών σε ανθρώπους χωρίς κλινική ένδειξη.</p>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Γιατί αποδίδει η στοχευμένη ανίχνευση</h5>
+        <p class="leading-relaxed">Αντίθετα, ο έλεγχος σε συμπτωματικούς ασθενείς ή ομάδες αυξημένου κινδύνου (π.χ. ανθεκτική σιδηροπενική αναιμία, πρόωρη οστεοπόρωση, διαβήτης τύπου 1, συγγενείς πρώτου βαθμού) θεωρείται γενικά οικονομικά αποδοτικός (Rubio-Tapia et al., 2023). Ο λόγος δεν είναι ότι αποτρέπει οξείες εισαγωγές ΜΕΘ, αλλά ότι σταματά το «κρυφό» κόστος της αδιάγνωστης νόσου: χρόνια περιπλάνηση σε πολλές ειδικότητες, επαναλαμβανόμενες εξετάσεις, ενδοφλέβιους σιδήρους ή μεταγγίσεις, οστεοπορωτικά κατάγματα και απώλεια εργάσιμων ημερών.</p>
+        <p class="leading-relaxed">Παράλληλα, σε σύγκριση με άλλα χρόνια αυτοάνοσα νοσήματα (όπως η νόσος Crohn, η ελκώδης κολίτιδα ή η ρευματοειδής αρθρίτιδα), τα οποία συχνά απαιτούν ακριβούς βιολογικούς παράγοντες με κόστος χιλιάδων ευρώ ετησίως ανά ασθενή, η κοιλιοκάκη είναι <strong class="font-semibold text-navy">σχετικά χαμηλού άμεσου κόστους</strong> για το σύστημα. Στην Ελλάδα, η μηνιαία αποζημίωση του <strong class="font-semibold text-navy">ΕΟΠΥΥ</strong> για πιστοποιημένα προϊόντα χωρίς γλουτένη (έως <strong class="font-semibold text-navy">100 €/μήνα</strong> για ενήλικες και <strong class="font-semibold text-navy">150 €/μήνα</strong> για ανήλικους διαγνωσμένους ασθενείς) λειτουργεί ως πρακτικό κίνητρο συμμόρφωσης στη δίαιτα. Επιπλέον, η υποχρεωτική επισήμανση αλλεργιογόνων στις συσκευασίες (Κανονισμός ΕΕ 1169/2011) έχει μικρό δημοσιονομικό κόστος και εξυπηρετεί ταυτόχρονα και ανθρώπους με δυνητικά απειλητικές για τη ζωή τροφικές αλλεργίες.</p>
+        <p class="leading-relaxed">Η πραγματική <strong class="font-semibold text-navy">σπατάλη πόρων</strong> στο σύστημα υγείας δεν προέρχεται από τη φροντίδα των διαγνωσμένων ασθενών, αλλά από την κοινωνική και εμπορική υπερβολή: άσκοπες εξετάσεις σε άτομα χωρίς ένδειξη, αυτοδιαγνώσεις και αυξημένη πίεση στα ιατρεία για ασαφή ενοχλήματα που συχνά δεν οφείλονται στη γλουτένη.</p>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">5. Από την ιατρική ανάγκη στη μόδα: Ο μηχανισμός της υπερβολής</h4>
+        <p class="leading-relaxed">Η διόγκωση του φαινομένου δεν προέκυψε τυχαία, αλλά από τη σύγκλιση τεσσάρων παραγόντων:</p>
+        <ul class="list-disc pl-5 space-y-2 my-2.5">
+          <li><strong class="font-semibold text-navy">Καλύτερα διαγνωστικά μέσα και πιθανή αύξηση επίπτωσης:</strong> Τα σύγχρονα τεστ αντισωμάτων ανέδειξαν ήπιες ή άτυπες περιπτώσεις που παλαιότερα περνούσαν ως ευερέθιστο έντερο, ενώ επιδημιολογικές παρατηρήσεις σε δυτικές χώρες υποδηλώνουν και μια πραγματική αύξηση της συχνότητας τις τελευταίες δεκαετίες, πιθανόν λόγω περιβαλλοντικών μεταβολών και αλλαγών στο μικροβίωμα (Lebwohl et al., 2018).</li>
+          <li><strong class="font-semibold text-navy">Ποιότητα ζωής:</strong> Το γεγονός ότι μια πάθηση σπάνια σκοτώνει δεν αναιρεί τη σημασία της για τον πάσχοντα. Η ανακούφιση από χρόνιο πόνο, φούσκωμα ή κόπωση διαδίδεται γρήγορα από στόμα σε στόμα.</li>
+          <li><strong class="font-semibold text-navy">Σύγχυση με άλλες ευαισθησίες (FODMAPs / φρουκτάνες):</strong> Πολλοί υγιείς ή ασθενείς με σύνδρομο ευερέθιστου εντέρου νιώθουν καλύτερα όταν περιορίζουν το σιτάρι. Ελεγχόμενες διπλά τυφλές μελέτες, ωστόσο, έχουν δείξει ότι σε άτομα με αυτοαναφερόμενη «ευαισθησία στη γλουτένη», τα συμπτώματα συχνά προκαλούνται όχι από την ίδια τη γλουτένη, αλλά από ζυμώσιμους υδατάνθρακες —κυρίως τις <strong class="font-semibold text-navy">φρουκτάνες</strong>— που συνυπάρχουν στο σιτάρι (Biesiekierski et al., 2013; Skodje et al., 2018).</li>
+          <li><strong class="font-semibold text-navy">Εμπορικό μάρκετινγκ και «φωτοστέφανο υγιεινότητας» (<em>health halo</em>):</strong> Η βιομηχανία τροφίμων και ευεξίας αξιοποίησε μια ειδική ιατρική ανάγκη ως γενικό σύμβολο «καθαρής» ή αδυνατιστικής διατροφής, ακολουθώντας ένα γνώριμο ιστορικό μοτίβο — από το <em>«χαμηλών λιπαρών»</em> του παρελθόντος, στο <em>«χωρίς γλουτένη»</em> και <em>«χωρίς λακτόζη»</em>, έως τα σημερινά <em>«χωρίς ζάχαρη»</em> σνακ, τα <em>detox</em> και τα <em>superfoods</em>.</li>
+        </ul>
+
+        <p class="leading-relaxed">Η υπερβολή αυτή έχει τρεις αρνητικές παρενέργειες:</p>
+        <ol class="list-decimal pl-5 space-y-2 my-2.5">
+          <li><strong class="font-semibold text-navy">Διατροφική παραπλάνηση:</strong> Για όσους δεν έχουν κοιλιοκάκη, τα υπερεπεξεργασμένα υποκατάστατα χωρίς γλουτένη δεν προσφέρουν συνήθως τεκμηριωμένο όφελος και συχνά περιέχουν περισσότερο άμυλο, ζάχαρη ή λιπαρά και λιγότερες φυτικές ίνες και μικροθρεπτικά συστατικά (Reilly, 2016; Niland &amp; Cash, 2018). Σε ορισμένες περιπτώσεις, το σήμα «χωρίς γλουτένη» προβάλλεται εμπορικά ακόμα και σε τρόφιμα που είναι εξαρχής φυσικά χωρίς γλουτένη.</li>
+          <li><strong class="font-semibold text-navy">Παραμόρφωση της αντίληψης κινδύνου:</strong> Η εστίαση σε ασήμαντες διατροφικές φοβίες αποσπά την προσοχή από τους κλασικούς, αποδεδειγμένους παράγοντες νοσηρότητας και θνησιμότητας — την αρτηριακή υπέρταση, τη δυσλιπιδαιμία, το κάπνισμα, την παχυσαρκία, την καθιστική ζωή και τον ανεπαρκή ύπνο.</li>
+          <li><strong class="font-semibold text-navy">Μπούμερανγκ για τους πραγματικούς ασθενείς:</strong> Όταν το <em>gluten-free</em> αντιμετωπίζεται κοινωνικά ως διατροφική ιδιοτροπία, ορισμένοι χώροι εστίασης υποτιμούν τη σημασία της αυστηρής αποφυγής επιμόλυνσης — παρότι ταυτόχρονα η μόδα αύξησε την ποικιλία προϊόντων στα ράφια.</li>
+        </ol>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">6. Το οικονομικό «καπέλο» στην ελληνική αγορά</h4>
+        <p class="leading-relaxed">Η διαφορά τιμής ανάμεσα στα συμβατικά και τα «free-from» προϊόντα είναι πολύ πιο έντονη στα υποκατάστατα χωρίς γλουτένη απ’ ό,τι στα γαλακτοκομικά χωρίς λακτόζη. Οι παρακάτω πίνακες συγκρίνουν ενδεικτικές τιμές ανά κιλό/λίτρο από μεγάλη ελληνική αλυσίδα σούπερ μάρκετ (Δεκέμβριος 2026), με τις συνήθεις διακυμάνσεις ανά αλυσίδα, συσκευασία και προσφορές.</p>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Προϊόντα χωρίς γλουτένη (υποκατάστατα δημητριακών)</h5>
+        <div class="overflow-x-auto my-3.5 rounded-lg border border-slate-200 bg-white">
+          <table class="w-full min-w-[540px] border-collapse text-xs sm:text-sm text-left">
+            <thead class="bg-slate-100 text-navy">
+              <tr class="even:bg-slate-50/60">
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Κατηγορία</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Συμβατικό προϊόν</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Αντίστοιχο χωρίς γλουτένη</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200 text-center whitespace-nowrap">Εκτιμώμενη διαφορά</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Ψωμί τοστ σε φέτες</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Κρις Κρις σταρένιο 350 g: <strong class="font-semibold text-navy">3,71 €/kg</strong> (προσφορά 3,00 €/kg)</td>
+                <td class="px-3.5 py-2.5 align-top">Schär χωριάτικο 240 g: <strong class="font-semibold text-navy">16,42 €/kg</strong> (ή κινόα 300 g: <strong class="font-semibold text-navy">13,90 €/kg</strong>)</td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">~3,7× έως 5,5×</strong><br>(+275% έως +447%)</td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Σπαγγέτι (ίδια μάρκα)</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Misko κλασικό 500 g: <strong class="font-semibold text-navy">2,36 €/kg</strong> (ειδικές σειρές έως ~3,50 €/kg)</td>
+                <td class="px-3.5 py-2.5 align-top">Misko καλαμποκιού 400 g: <strong class="font-semibold text-navy">8,58 €/kg</strong> (Barilla: 8,85 €/kg, προσφορά 6,10 €/kg)</td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">~2,5× έως 3,6×</strong><br>(+145% έως +264%)</td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Αλεύρι γενικής χρήσης</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Μύλοι Αγ. Γεωργίου 1 kg: <strong class="font-semibold text-navy">2,15–2,70 €/kg</strong> (3×1 kg προσφορά: 1,04 €/kg)</td>
+                <td class="px-3.5 py-2.5 align-top">Schär Mix It 500 g: <strong class="font-semibold text-navy">4,96 €/kg</strong> (εξειδικευμένα μείγματα έως 10,40 €/kg)</td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">~1,8× έως 4,8×</strong><br>(+84% έως +377%+)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="leading-relaxed">Στα συσκευασμένα σνακ και μπισκότα χωρίς γλουτένη οι τιμές κυμαίνονται συχνά στα <strong class="font-semibold text-navy">16–31 €/kg</strong>. Το μοτίβο αυτό συμφωνεί με τη διεθνή και ελληνική βιβλιογραφία: ευρωπαϊκές ανασκοπήσεις καταγράφουν αυξήσεις περίπου <strong class="font-semibold text-navy">+75% έως +560%</strong> ανάλογα με τη χώρα και την κατηγορία (ενώ ελβετική μελέτη του 2025 υπολόγισε μέσο καθαρό <em>premium</em> <strong class="font-semibold text-navy">+79%</strong> στο καλάθι), και ελληνική μελέτη του Χαροκοπείου Πανεπιστημίου (<em>Nutrition Bulletin</em>, 2025) επιβεβαιώνει ότι η επιβάρυνση προκύπτει κυρίως από τα βασικά επεξεργασμένα υποκατάστατα — τη στιγμή που τα φυσικά χωρίς γλουτένη τρόφιμα (κρέας, ψάρι, αυγά, φρούτα, λαχανικά, όσπρια) δεν έχουν διαφορά τιμής.</p>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Προϊόντα χωρίς λακτόζη (συγκρίσεις ίδιας μάρκας)</h5>
+        <div class="overflow-x-auto my-3.5 rounded-lg border border-slate-200 bg-white">
+          <table class="w-full min-w-[540px] border-collapse text-xs sm:text-sm text-left">
+            <thead class="bg-slate-100 text-navy">
+              <tr class="even:bg-slate-50/60">
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Προϊόν (1,5% – 2%)</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Κανονική εκδοχή</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200">Χωρίς λακτόζη</th>
+                <th class="px-3.5 py-2.5 font-semibold border-b border-slate-200 text-center whitespace-nowrap">Διαφορά</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Γάλα Όλυμπος (1 lt)</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Ζωής 1,7% (μικροφιλτρ.): <strong class="font-semibold text-navy">1,97 €/lt</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Freelact 1,5%: <strong class="font-semibold text-navy">2,78 €/lt</strong></td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">+41%</strong> (+0,81 €/lt)</td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Γάλα ΝΟΥΝΟΥ (1 lt)</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Family 1,5%: <strong class="font-semibold text-navy">1,98 €/lt</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Family Χωρίς Λακτόζη 1,5%: <strong class="font-semibold text-navy">2,60 €/lt</strong></td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">+31%</strong> (+0,62 €/lt)</td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Γάλα Μεβγάλ (1 lt)</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Love Milk 1,5%: <strong class="font-semibold text-navy">1,72 €/lt</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Only Χωρίς Λακτόζη 1,5%: <strong class="font-semibold text-navy">2,70 €/lt</strong></td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">+57%</strong> (+0,98 €/lt)</td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Γιαούρτι στραγγιστό ΝΟΥΝΟΥ 1,5%</strong></td>
+                <td class="px-3.5 py-2.5 align-top">1 kg: <strong class="font-semibold text-navy">4,70 €/kg</strong> (προσφορά 3,76 €/kg)</td>
+                <td class="px-3.5 py-2.5 align-top">900 g: <strong class="font-semibold text-navy">5,39 €/kg</strong> (προσφορά 4,31 €/kg)</td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">+15%</strong></td>
+              </tr>
+              <tr class="even:bg-slate-50/60">
+                <td class="px-3.5 py-2.5 align-top"><strong class="font-semibold text-navy">Γιαούρτι στραγγιστό Όλυμπος 2%</strong></td>
+                <td class="px-3.5 py-2.5 align-top">3×200 g: <strong class="font-semibold text-navy">6,63 €/kg</strong></td>
+                <td class="px-3.5 py-2.5 align-top">Freelact 2×170 g: <strong class="font-semibold text-navy">8,00 €/kg</strong></td>
+                <td class="px-3.5 py-2.5 align-top text-center whitespace-nowrap"><strong class="font-semibold text-navy">+21%</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h5 class="text-sm sm:text-[15px] font-semibold text-navy pt-2">Πραγματικό κόστος παραγωγής έναντι εμπορικού περιθωρίου</h5>
+        <p class="leading-relaxed">Εδώ φαίνεται καθαρά η ασυμμετρία. Στα προϊόντα <strong class="font-semibold text-navy">χωρίς γλουτένη</strong>, υπάρχει πράγματι αυξημένο κόστος παραγωγής: ακριβότερες πρώτες ύλες αντί του φθηνού σιταριού (ρύζι, καλαμπόκι, άμυλα, πυκνωτικά), ξεχωριστές γραμμές παραγωγής και αυστηροί καθαρισμοί, εργαστηριακοί έλεγχοι πιστοποίησης και μικρότεροι όγκοι πωλήσεων — πάνω στα οποία προστίθεται και ένα αξιοσημείωτο εμπορικό περιθώριο.</p>
+        <p class="leading-relaxed">Στα προϊόντα <strong class="font-semibold text-navy">χωρίς λακτόζη</strong>, αντίθετα, η τεχνολογική παρέμβαση είναι ιδιαίτερα απλή: προστίθεται το ένζυμο <strong class="font-semibold text-navy">λακτάση</strong> στο ίδιο γάλα ή γιαούρτι. Το γεγονός ότι ένα επώνυμο γάλα χωρίς λακτόζη (<strong class="font-semibold text-navy">2,60–2,78 €/lt</strong>) φτάνει να πωλείται <strong class="font-semibold text-navy">ακριβότερα ακόμα και από βιολογικό γάλα</strong> (π.χ. Όλυμπος βιολογικό στα <strong class="font-semibold text-navy">2,60 €/lt</strong>) και <strong class="font-semibold text-navy">πάνω από 2,5 φορές</strong> ακριβότερα από φρέσκα γάλατα ιδιωτικής ετικέτας (περίπου <strong class="font-semibold text-navy">1,05 €/lt</strong>), υποδηλώνει ότι ένα μεγάλο μέρος του καπέλου αντικατοπτρίζει την εμπορική τιμολόγηση μιας «ειδικής» κατηγορίας και όχι μόνο το κόστος παραγωγής.</p>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">Πού βρίσκεται η ισορροπία</h4>
+        <p class="leading-relaxed">Η ιατρικά ορθή στάση δεν βρίσκεται ούτε στην υποβάθμιση ούτε στη δραματοποίηση. Για το περίπου 1% του πληθυσμού με κοιλιοκάκη —και για όσους έχουν τεκμηριωμένη δυσανεξία στη λακτόζη— η έγκαιρη, στοχευμένη διάγνωση, η ασφαλής επισήμανση τροφίμων και η πρόσβαση σε προσιτά προϊόντα αποτελούν ουσιαστικό ζήτημα υγείας και ποιότητας ζωής. Για τον υπόλοιπο πληθυσμό, όμως, η αφαίρεση της γλουτένης ή της λακτόζης χωρίς ιατρικό λόγο δεν προσφέρει προστασία, κοστίζει αισθητά περισσότερο και αποσπά προσοχή από τα μέτρα που πράγματι καθορίζουν τη νοσηρότητα και το προσδόκιμο ζωής. Ο διαχωρισμός ανάμεσα στην τεκμηριωμένη κλινική ένδειξη και το εμπορικό <em>marketing</em> προστατεύει ταυτόχρονα τον προϋπολογισμό των καταναλωτών, τους πόρους του συστήματος υγείας και την αξιοπιστία της ίδιας της φροντίδας για τους πραγματικούς ασθενείς.</p>
+
+        <h4 class="text-base sm:text-lg font-bold text-navy pt-4 pb-1.5 border-b border-slate-200/80">Ενδεικτική Βιβλιογραφία και Πηγές</h4>
+        <ol class="list-decimal pl-5 space-y-1.5 text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+          <li>Al-Toma, A., et al. (2019). European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders. <em>United European Gastroenterology Journal</em>.</li>
+          <li>Biesiekierski, J. R., et al. (2013). No effects of gluten in patients with self-reported non-celiac gluten sensitivity after dietary reduction of fermentable, poorly absorbed, short-chain carbohydrates. <em>Gastroenterology</em>.</li>
+          <li>Green, P. H. R., &amp; Cellier, C. (2007). Celiac disease. <em>New England Journal of Medicine</em>.</li>
+          <li>Husby, S., Koletzko, S., et al. (2020). European Society Paediatric Gastroenterology, Hepatology and Nutrition Guidelines for Diagnosing Coeliac Disease 2020. <em>Journal of Pediatric Gastroenterology and Nutrition</em>.</li>
+          <li>Lebwohl, B., Sanders, D. S., &amp; Green, P. H. R. (2018). Coeliac disease. <em>The Lancet</em>.</li>
+          <li>Lebwohl, B., Green, P. H. R., et al. (2020). Association Between Celiac Disease and Mortality Risk in a Swedish Population. <em>JAMA</em>.</li>
+          <li>Misselwitz, B., et al. (2019). Update on lactose malabsorption and intolerance: pathogenesis, diagnosis and clinical management. <em>Gut</em>.</li>
+          <li>Niland, B., &amp; Cash, B. D. (2018). Health Benefits and Adverse Effects of a Gluten-Free Diet in Non–Celiac Disease Patients. <em>Gastroenterology &amp; Hepatology</em>.</li>
+          <li>Reilly, N. R. (2016). The Gluten-Free Diet: Recognizing Fact, Fiction, and Fad. <em>The Journal of Pediatrics</em>.</li>
+          <li>Rubio-Tapia, A., et al. (2023). American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease. <em>American Journal of Gastroenterology</em>.</li>
+          <li>Singh, P., et al. (2018). Global Prevalence of Celiac Disease: Systematic Review and Meta-analysis. <em>Clinical Gastroenterology and Hepatology</em>.</li>
+          <li>Skodje, G. I., et al. (2018). Fructan, Rather Than Gluten, Induces Symptoms in Patients With Self-Reported Non-Celiac Gluten Sensitivity. <em>Gastroenterology</em>.</li>
+          <li>Storhaug, C. L., Fosse, S. K., &amp; Fadnes, L. T. (2017). Country, regional, and global estimates for lactose malabsorption in adults: a systematic review and meta-analysis. <em>The Lancet Gastroenterology &amp; Hepatology</em>.</li>
+          <li>US Preventive Services Task Force (USPSTF) (2017). Screening for Celiac Disease: US Preventive Services Task Force Recommendation Statement. <em>JAMA</em>.</li>
+          <li>Ευρωπαϊκό Κοινοβούλιο &amp; Συμβούλιο (2011). <em>Κανονισμός (ΕΕ) αριθ. 1169/2011</em> σχετικά με την παροχή πληροφοριών για τα τρόφιμα στους καταναλωτές (επισήμανση αλλεργιογόνων).</li>
+          <li>ΕΟΠΥΥ — <em>Ενιαίος Κανονισμός Παροχών Υγείας (ΕΚΠΥ)</em>: Πλαίσιο μηνιαίας αποζημίωσης προϊόντων ειδικής διατροφής χωρίς γλουτένη για διαγνωσμένους ασθενείς με κοιλιοκάκη.</li>
+          <li>Ελληνική Στατιστική Αρχή (ΕΛΣΤΑΤ) — Στοιχεία οδικής ασφάλειας και θανατηφόρων τροχαίων ατυχημάτων στην Ελλάδα.</li>
+          <li>Μελέτη Χαροκοπείου Πανεπιστημίου (2025), <em>Nutrition Bulletin</em> (σύγκριση κόστους προϊόντων χωρίς γλουτένη στην ελληνική αγορά) και ελβετική μελέτη τιμών καλαθιού χωρίς γλουτένη (2025) — καθώς και ενδεικτικές τιμές λιανικής μεγάλης ελληνικής αλυσίδας σούπερ μάρκετ (Δεκέμβριος 2026).</li>
+        </ol>
+
+                <!-- Κουμπιά PDF & Αυτόνομης Σελίδας (κάτω) -->
+                <div class="flex flex-wrap items-center gap-2.5 p-3.5 rounded-xl bg-slate-50 border border-slate-200 mt-5">
+                  <a href="https://pikrosk-ctrl.github.io/arthra/koiliokaki-laktozi.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-navy hover:bg-crimson text-white text-xs sm:text-sm font-semibold transition-colors">
+                    📄 Λήψη του άρθρου σε PDF
+                  </a>
+                  <a href="https://pikrosk-ctrl.github.io/arthra/koiliokaki-laktozi.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white hover:bg-slate-100 text-navy border border-slate-300 text-xs sm:text-sm font-semibold transition-colors">
+                    Άνοιγμα σε ξεχωριστή σελίδα ↗
+                  </a>
+                </div>
+
+                <p class="mt-4 pt-3.5 border-t border-slate-200 text-xs text-slate-500 leading-relaxed">
+                  Σημείωση: Το κείμενο έχει ενημερωτικό και επιστημονικά τεκμηριωμένο χαρακτήρα· για εξατομικευμένη διάγνωση ή διατροφική αγωγή απαιτείται κλινική αξιολόγηση από ιατρό. Οι συγκρίσεις τιμών αντανακλούν στιγμιότυπο της ελληνικής λιανικής αγοράς τον Δεκέμβριο 2026 και υπόκεινται σε μεταβολές ανά κατάστημα και προσφορές.
+                </p>
+              </div>
+            </details>
+
+            <!-- 2. Αρτηριακή Υπέρταση -->
             <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span>Αρτηριακή Υπέρταση: Πώς να μετράτε σωστά την πίεση στο σπίτι</span>
@@ -346,7 +611,7 @@
               </div>
             </details>
 
-            <!-- 2. Πότε χρειάζεται προληπτικός καρδιολογικός έλεγχος -->
+            <!-- 3. Πότε χρειάζεται προληπτικός καρδιολογικός έλεγχος -->
             <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span>Πότε χρειάζεται προληπτικός καρδιολογικός έλεγχος</span>
@@ -361,7 +626,7 @@
               </div>
             </details>
 
-            <!-- 3. Προαθλητικός Έλεγχος στα Παιδιά -->
+            <!-- 4. Προαθλητικός Έλεγχος στα Παιδιά -->
             <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span>Προαθλητικός Έλεγχος στα Παιδιά: Τι Χρειάζεται και Πότε Γίνεται</span>
@@ -401,7 +666,7 @@
               </div>
             </details>
 
-            <!-- 4. Συμπτώματα που δεν πρέπει να αγνοείτε -->
+            <!-- 5. Συμπτώματα που δεν πρέπει να αγνοείτε -->
             <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention emergencies">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span>Συμπτώματα που δεν πρέπει να αγνοείτε</span>
@@ -416,8 +681,8 @@
               </div>
             </details>
 
-            <!-- 5. Καρδιοπροστατευτική διατροφή & καθημερινή άσκηση -->
-            <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention">
+            <!-- 6. Καρδιοπροστατευτική διατροφή & καθημερινή άσκηση -->
+            <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention nutrition">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span>Καρδιοπροστατευτική διατροφή &amp; καθημερινή άσκηση</span>
                 <span class="ml-4 text-xl font-light text-slate-400 group-open:rotate-45 transition-transform flex-shrink-0">+</span>
@@ -431,7 +696,7 @@
               </div>
             </details>
 
-            <!-- 6. Ανεύρυσμα Θωρακικής Αορτής -->
+            <!-- 7. Ανεύρυσμα Θωρακικής Αορτής -->
             <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="emergencies">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span>Ανεύρυσμα Θωρακικής Αορτής: Διάγνωση, Παρακολούθηση και Αντιμετώπιση</span>
@@ -482,7 +747,7 @@
               </div>
             </details>
 
-            <!-- 7. Επείγοντα στην Καρδιολογία -->
+            <!-- 8. Επείγοντα στην Καρδιολογία -->
             <details class="article-item group bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="emergencies">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span>Επείγοντα στην Καρδιολογία: Πώς αναγνωρίζονται, πώς διαγιγνώσκονται και πώς αντιμετωπίζονται</span>
@@ -567,7 +832,7 @@
   </main>
 
   <!-- ======================================================================
-       4. FOOTER
+4. FOOTER
        ====================================================================== -->
   <footer class="bg-navy-dark text-slate-300 py-10 mt-auto">
     <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
@@ -586,7 +851,7 @@
   </div>
 
   <!-- ======================================================================
-       5. JAVASCRIPT (MENUS, ATHENS HOURS, GENIKA SYNC & ARTICLES FILTER)
+5. JAVASCRIPT (MENUS, ATHENS HOURS, GENIKA SYNC & ARTICLES FILTER)
        ====================================================================== -->
   <script>
     (function () {
@@ -845,6 +1110,18 @@
             filterArticles();
           });
         });
+
+        // Αυτόματο άνοιγμα άρθρου αν το URL περιέχει #id (π.χ. #koiliokaki-laktozi)
+        if (window.location.hash) {
+          const targetId = window.location.hash.slice(1);
+          const targetEl = document.getElementById(targetId);
+          if (targetEl && targetEl.tagName === 'DETAILS') {
+            targetEl.open = true;
+            setTimeout(function () {
+              targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 120);
+          }
+        }
       })();
     })();
   </script>
