@@ -331,12 +331,13 @@
           <!-- Articles Accordion List -->
           <div id="articlesList" class="mt-6 space-y-3.5">
 
-            <!-- 1. Κοιλιοκάκη, λακτόζη και η οικονομία του «χωρίς» (Δεκέμβριος 2026) -->
-            <details id="koiliokaki-laktozi" class="article-item group scroll-mt-28 bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention nutrition">
+            <!-- 1. Κοιλιοκάκη, λακτόζη και η οικονομία του «χωρίς» (29/12/2026 • 16:13) -->
+            <details id="koiliokaki-laktozi" class="article-item group scroll-mt-28 bg-slate-50 rounded-xl border border-slate-200 open:bg-white open:border-crimson/50 open:shadow-sm transition-all" data-category="prevention nutrition" data-date="2026-12-29T16:13">
               <summary class="flex items-center justify-between cursor-pointer list-none px-5 sm:px-6 py-4 text-[15px] sm:text-base font-semibold text-navy group-open:text-crimson">
                 <span class="flex flex-wrap items-center gap-2 leading-snug">
                   <span>Κοιλιοκάκη, λακτόζη και η οικονομία του «χωρίς»: Πού τελειώνει η ιατρική επιστήμη και πού αρχίζει το μάρκετινγκ</span>
-                  <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-rose-100 text-crimson text-[11px] font-semibold whitespace-nowrap">Δεκ. 2026 • PDF</span>
+                  <time class="article-date-badge inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-700 text-[11px] font-medium whitespace-nowrap" datetime="2026-12-29T16:13+02:00">29/12/2026 • 16:13</time>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-rose-100 text-crimson text-[11px] font-semibold whitespace-nowrap">PDF</span>
                 </span>
                 <span class="ml-4 text-xl font-light text-slate-400 group-open:rotate-45 transition-transform flex-shrink-0">+</span>
               </summary>
@@ -351,8 +352,10 @@
                   >
                 </div>
 
-                <div class="text-xs font-medium text-slate-500">
-                  Καρδιολογικό Ιατρείο Κωνσταντίνος Πικρός • Δεκέμβριος 2026
+                <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-slate-500">
+                  <span>Καρδιολογικό Ιατρείο Κωνσταντίνος Πικρός</span>
+                  <span aria-hidden="true">•</span>
+                  <span>Δημοσιεύθηκε: <time class="article-date-full text-slate-600 font-semibold" datetime="2026-12-29T16:13+02:00">Τρίτη, 29 Δεκεμβρίου 2026, 16:13 (ώρα Ελλάδας)</time></span>
                 </div>
 
                 <!-- Κουμπιά PDF & Αυτόνομης Σελίδας (πάνω) -->
@@ -1065,6 +1068,134 @@
 
         updateHoursUI();
         setInterval(updateHoursUI, 60000);
+      })();
+
+      // Αυτόματη μορφοποίηση & ταξινόμηση λεπτομερούς ημερομηνίας/ώρας άρθρων (data-date)
+      (function initArticleTimestamps() {
+        const listEl = document.getElementById('articlesList');
+        if (!listEl) return;
+
+        const weekdaysEl = ['Κυριακή', 'Δευτέρα', 'Τρίτη', 'Τετάρτη', 'Πέμπτη', 'Παρασκευή', 'Σάββατο'];
+        const monthsGenEl = [
+          'Ιανουαρίου', 'Φεβρουαρίου', 'Μαρτίου', 'Απριλίου',
+          'Μαΐου', 'Ιουνίου', 'Ιουλίου', 'Αυγούστου',
+          'Σεπτεμβρίου', 'Οκτωβρίου', 'Νοεμβρίου', 'Δεκεμβρίου'
+        ];
+
+        function pad2(n) {
+          return String(n).padStart(2, '0');
+        }
+
+        function parseArticleDate(raw) {
+          if (!raw) return null;
+          const s = raw.trim();
+          // Μορφή με ζώνη ώρας (π.χ. 2026-12-29T16:13+02:00 ή Z) -> μετατροπή σε ώρα Ελλάδας
+          if (/(Z|[+-]\d{2}:\d{2})$/i.test(s)) {
+            const dt = new Date(s);
+            if (isNaN(dt.getTime())) return null;
+            const parts = new Intl.DateTimeFormat('en-US', {
+              timeZone: 'Europe/Athens',
+              year: 'numeric',
+              month: '2-digit',
+              day: '2-digit',
+              hour: '2-digit',
+              minute: '2-digit',
+              second: '2-digit',
+              hour12: false
+            }).formatToParts(dt);
+            const map = {};
+            parts.forEach(function (p) { map[p.type] = p.value; });
+            const y = Number(map.year);
+            const m = Number(map.month);
+            const d = Number(map.day);
+            const hh = Number(map.hour) % 24;
+            const mm = Number(map.minute);
+            const ss = Number(map.second);
+            const hasTime = /T\d{2}:\d{2}/i.test(s);
+            const hasSeconds = /T\d{2}:\d{2}:\d{2}/i.test(s);
+            const dow = new Date(Date.UTC(y, m - 1, d, 12, 0, 0)).getUTCDay();
+            return {
+              year: y, month: m, day: d, hour: hh, minute: mm, second: ss,
+              hasTime: hasTime, hasSeconds: hasSeconds, dow: dow,
+              isoAttr: s,
+              sortKey: Date.UTC(y, m - 1, d, hh, mm, ss)
+            };
+          }
+
+          // Τοπική ώρα Ελλάδας χωρίς offset (π.χ. 2026-12-29T16:13 ή 2026-12-29T16:13:45 ή 2026-12-29)
+          const match = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T\s](\d{2}):(\d{2})(?::(\d{2}))?)?$/);
+          if (!match) return null;
+          const y = Number(match[1]);
+          const m = Number(match[2]);
+          const d = Number(match[3]);
+          if (m < 1 || m > 12 || d < 1 || d > 31) return null;
+          const hasTime = match[4] !== undefined;
+          const hasSeconds = match[6] !== undefined;
+          const hh = hasTime ? Number(match[4]) : 0;
+          const mm = hasTime ? Number(match[5]) : 0;
+          const ss = hasSeconds ? Number(match[6]) : 0;
+          if (hh > 23 || mm > 59 || ss > 59) return null;
+          const checkDate = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+          if (checkDate.getUTCFullYear() !== y || checkDate.getUTCMonth() !== (m - 1) || checkDate.getUTCDate() !== d) {
+            return null;
+          }
+          const dow = checkDate.getUTCDay();
+          const isoAttr = y + '-' + pad2(m) + '-' + pad2(d) +
+            (hasTime ? ('T' + pad2(hh) + ':' + pad2(mm) + (hasSeconds ? (':' + pad2(ss)) : '')) : '');
+          // Υπολογισμός timestamp με UTC για σταθερή ταξινόμηση ανεξάρτητα από τη ζώνη ώρας του επισκέπτη
+          const sortKey = Date.UTC(y, m - 1, d, hh, mm, ss);
+          return {
+            year: y, month: m, day: d, hour: hh, minute: mm, second: ss,
+            hasTime: hasTime, hasSeconds: hasSeconds, dow: dow,
+            isoAttr: isoAttr,
+            sortKey: sortKey
+          };
+        }
+
+        const items = Array.from(listEl.querySelectorAll('.article-item'));
+        const entries = items.map(function (el, idx) {
+          const parsed = parseArticleDate(el.getAttribute('data-date') || '');
+          if (parsed) {
+            const shortDate = pad2(parsed.day) + '/' + pad2(parsed.month) + '/' + parsed.year;
+            const timeStr = parsed.hasTime
+              ? (pad2(parsed.hour) + ':' + pad2(parsed.minute) + (parsed.hasSeconds ? (':' + pad2(parsed.second)) : ''))
+              : '';
+            const badgeText = parsed.hasTime ? (shortDate + ' • ' + timeStr) : shortDate;
+            const fullText = weekdaysEl[parsed.dow] + ', ' + parsed.day + ' ' + monthsGenEl[parsed.month - 1] + ' ' + parsed.year +
+              (parsed.hasTime ? (', ' + timeStr + ' (ώρα Ελλάδας)') : '');
+
+            const badgeEl = el.querySelector('.article-date-badge');
+            if (badgeEl) {
+              badgeEl.textContent = badgeText;
+              if (badgeEl.tagName === 'TIME') badgeEl.setAttribute('datetime', parsed.isoAttr);
+            }
+            const fullEl = el.querySelector('.article-date-full');
+            if (fullEl) {
+              fullEl.textContent = fullText;
+              if (fullEl.tagName === 'TIME') fullEl.setAttribute('datetime', parsed.isoAttr);
+            }
+          }
+          return { el: el, idx: idx, sortKey: parsed ? parsed.sortKey : null };
+        });
+
+        // Ταξινόμηση: νεότερα άρθρα με data-date πρώτα· τα υπόλοιπα μένουν με την αρχική τους σειρά
+        entries.sort(function (a, b) {
+          if (a.sortKey !== null && b.sortKey !== null) {
+            return b.sortKey - a.sortKey || a.idx - b.idx;
+          }
+          if (a.sortKey !== null) return -1;
+          if (b.sortKey !== null) return 1;
+          return a.idx - b.idx;
+        });
+
+        const noMsg = document.getElementById('noArticlesMsg');
+        entries.forEach(function (entry) {
+          if (noMsg) {
+            listEl.insertBefore(entry.el, noMsg);
+          } else {
+            listEl.appendChild(entry.el);
+          }
+        });
       })();
 
       // Αναζήτηση & Φίλτρο Κατηγοριών στα Ιατρικά Άρθρα
